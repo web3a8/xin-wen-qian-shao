@@ -5,7 +5,7 @@
     <link>https://web3a8.github.io/news-push-data/</link>
     <description>通用新闻引擎输出的精选资讯流，当前仍以科技与 AI 信号源为主</description>
     <language>zh-cn</language>
-    <lastBuildDate>Tue, 01 Dec 2026 05:21:43 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 07:23:52 GMT</lastBuildDate>
     <item>
       <title>AWS builds new paths from idea to app for developers</title>
       <link>https://aws.amazon.com/blogs/aws/aws-builds-new-paths-from-idea-to-app-for-developers</link>
@@ -135,12 +135,116 @@
       <category>ByteByteGo</category>
     </item>
     <item>
+      <title>CSS timeline-scope: One Scroll, Multiple Carousels</title>
+      <link>https://css-tricks.com/css-timeline-scope-multiple-carousels</link>
+      <guid>https://css-tricks.com/css-timeline-scope-multiple-carousels</guid>
+      <description>When an element tracks a timeline, like a scroll timeline or view timeline, that timeline can drive an animation in any of the parent element’s children or descendants because the…</description>
+      <source>CSS-Tricks</source>
+      <category>CSS-Tricks</category>
+    </item>
+    <item>
       <title>Post-quantum cryptography is still safe</title>
       <link>https://blog.cloudflare.com/pq-is-still-safe</link>
       <guid>https://blog.cloudflare.com/pq-is-still-safe</guid>
       <description>Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don&#x27;t exist, and runtimes longer than the life of th…</description>
       <source>Cloudflare Blog</source>
       <category>Cloudflare Blog</category>
+    </item>
+    <item>
+      <title>Data cleanup before AI: the boring project that pays for itself first</title>
+      <link>https://dev.to/sergenassar/data-cleanup-before-ai-the-boring-project-that-pays-for-itself-first-39am</link>
+      <guid>https://dev.to/sergenassar/data-cleanup-before-ai-the-boring-project-that-pays-for-itself-first-39am</guid>
+      <description>The AI project with the best return is often the least impressive one to present. It has no chatbot, no agent and no demo. It is the work of making your data and systems trustwort…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>How we detect medical emergencies in English, Kiswahili and Sheng without an LLM, and what broke</title>
+      <link>https://dev.to/xander-aj3/how-we-detect-medical-emergencies-in-english-kiswahili-and-sheng-without-an-llm-and-what-broke-4dp3</link>
+      <guid>https://dev.to/xander-aj3/how-we-detect-medical-emergencies-in-english-kiswahili-and-sheng-without-an-llm-and-what-broke-4dp3</guid>
+      <description>Key points Tier-0 runs 104 named regex rules across 15 categories before any model, rate limit or question counter. All 261 red-team cases pass on the current code: 173 that must…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>Mobile Networking Starts Before the HTTP Request</title>
+      <link>https://dev.to/lalakasingada/mobile-networking-starts-before-the-http-request-3794</link>
+      <guid>https://dev.to/lalakasingada/mobile-networking-starts-before-the-http-request-3794</guid>
+      <description>Mobile Networking Starts Before the HTTP Request A user taps Send on a train. The phone shows Wi-Fi, but the captive portal has not been accepted. It switches to cellular while th…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>My WKWebView editor froze on typing, and the cause was the user’s text replacements</title>
+      <link>https://dev.to/appsbymo/my-wkwebview-editor-froze-on-typing-and-the-cause-was-the-users-text-replacements-4dbd</link>
+      <guid>https://dev.to/appsbymo/my-wkwebview-editor-froze-on-typing-and-the-cause-was-the-users-text-replacements-4dbd</guid>
+      <description>A text editor in one of my Mac apps froze while people typed. Not a crash, not a spinner: each key landed late, and on an older Mac the window simply stopped answering for a momen…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>Watch: turn any web table into a CSV in 30 seconds (no copy-paste)</title>
+      <link>https://dev.to/luciusdata/watch-turn-any-web-table-into-a-csv-in-30-seconds-no-copy-paste-58jc</link>
+      <guid>https://dev.to/luciusdata/watch-turn-any-web-table-into-a-csv-in-30-seconds-no-copy-paste-58jc</guid>
+      <description>Tired of copying web tables into Excel by hand — cell by cell, losing formatting along the way? There is a faster way. 🎥 Watch the demo (37 seconds) ▶️ Watch the video demo: video…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>Night shifts in attendance exports: grouping punches into shifts that cross midnight in pandas</title>
+      <link>https://dev.to/murabyte_tools/night-shifts-in-attendance-exports-grouping-punches-into-shifts-that-cross-midnight-in-pandas-4dm4</link>
+      <guid>https://dev.to/murabyte_tools/night-shifts-in-attendance-exports-grouping-punches-into-shifts-that-cross-midnight-in-pandas-4dm4</guid>
+      <description>Night shifts in attendance exports: grouping punches into shifts that cross midnight in pandas A night shift breaks the usual assumption behind every attendance script: that a pun…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>How a Copied Pointer Leads to Use-After-Free in C</title>
+      <link>https://dev.to/puffball1567/how-a-copied-pointer-leads-to-use-after-free-in-c-2e4m</link>
+      <guid>https://dev.to/puffball1567/how-a-copied-pointer-leads-to-use-after-free-in-c-2e4m</guid>
+      <description>In this series, we will explore memory safety bugs in C and C++ by examining concrete examples and their corresponding fixes. We begin with a &quot;use-after-free&quot; vulnerability in the…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>A test for one PR found a different bug: SVG shape transforms</title>
+      <link>https://dev.to/ashokramsi/a-test-for-one-pr-found-a-different-bug-svg-shape-transforms-4gp4</link>
+      <guid>https://dev.to/ashokramsi/a-test-for-one-pr-found-a-different-bug-svg-shape-transforms-4gp4</guid>
+      <description>I was writing a test that a reviewer asked for on one PR. The test failed for a reason that had nothing to do with that PR. That accident became storytold/cadcraft#2602 , in CADCr…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>Cursor Becomes Grok Build: What to expect next?</title>
+      <link>https://dev.to/manlybeachlabs/cursor-becomes-grok-build-what-to-expect-next-4ah7</link>
+      <guid>https://dev.to/manlybeachlabs/cursor-becomes-grok-build-what-to-expect-next-4ah7</guid>
+      <description>The Cursor name is retired. The logo, the IDE, and your third-party models stay. Underneath, the Agents Window was rewritten from scratch, and the terminal app gets a new engine.…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>Mapping Apache Struts Exposure Without Claiming Version Certainty</title>
+      <link>https://dev.to/jeffreyciend/mapping-apache-struts-exposure-without-claiming-version-certainty-47a</link>
+      <guid>https://dev.to/jeffreyciend/mapping-apache-struts-exposure-without-claiming-version-certainty-47a</guid>
+      <description>Mapping Apache Struts Exposure Without Claiming Version Certainty Apache Struts is a Java web framework that rarely advertises itself with a single stable header. A ZoomEye count…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>Cybersecurity: Defensive and Offensive Security Testing</title>
+      <link>https://dev.to/lifelonglearner/cybersecurity-defensive-and-offensive-security-testing-2o8l</link>
+      <guid>https://dev.to/lifelonglearner/cybersecurity-defensive-and-offensive-security-testing-2o8l</guid>
+      <description>Cybersecurity or Security Testing has 2 types of testing: Defensive Security Testing - Protection against attack Offensive Security Testing - Attack Defensive Security Testing Thi…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
+    </item>
+    <item>
+      <title>Local SEO for Small Business Websites: A Developer&#x27;s Checklist (with JSON-LD Example)</title>
+      <link>https://dev.to/spl_interiors/local-seo-for-small-business-websites-a-developers-checklist-with-json-ld-example-ahf</link>
+      <guid>https://dev.to/spl_interiors/local-seo-for-small-business-websites-a-developers-checklist-with-json-ld-example-ahf</guid>
+      <description>Most small business websites look fine, but search engines struggle to understand what the business is, where it operates and what it offers. In my experience the fix is rarely &quot;m…</description>
+      <source>Dev.to</source>
+      <category>Dev.to</category>
     </item>
     <item>
       <title>More agents, fewer blind spots: Inside GitHub Copilot code review</title>
@@ -183,9 +287,9 @@
       <category>Hacker News</category>
     </item>
     <item>
-      <title>From one Claude Code session to a team of agents</title>
-      <link>https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html</link>
-      <guid>https://rjcorwin.github.io/blog/from-one-claude-code-session-to-a-team-of-agents.html</guid>
+      <title>Cause of FAA systems failure that grounded flights nationwide identified</title>
+      <link>https://local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html</link>
+      <guid>https://local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html</guid>
       <description>Comments</description>
       <source>Hacker News</source>
       <category>Hacker News</category>
@@ -279,14 +383,6 @@
       <category>Hacker News</category>
     </item>
     <item>
-      <title>History of John Backus&#x27;s functional programming project</title>
-      <link>https://softwarepreservation.computerhistory.org/FP</link>
-      <guid>https://softwarepreservation.computerhistory.org/FP</guid>
-      <description>Comments</description>
-      <source>Hacker News</source>
-      <category>Hacker News</category>
-    </item>
-    <item>
       <title>Show HN: Device, a free open-source DAW for Mac, Windows and Linux</title>
       <link>https://devicedaw.github.io/</link>
       <guid>https://devicedaw.github.io/</guid>
@@ -359,20 +455,172 @@
       <category>Hacker News</category>
     </item>
     <item>
-      <title>Roc version 0.1.0, eight years in the making</title>
-      <link>https://rtfeldman.com/roc-0.1.0</link>
-      <guid>https://rtfeldman.com/roc-0.1.0</guid>
-      <description>Comments</description>
-      <source>Hacker News</source>
-      <category>Hacker News</category>
-    </item>
-    <item>
       <title>&#x27;Tremendous&#x27; sight of bird 106 miles from home</title>
       <link>https://bbc.co.uk/news/articles/c54gnz3r8ml2o</link>
       <guid>https://bbc.co.uk/news/articles/c54gnz3r8ml2o</guid>
       <description>Comments</description>
       <source>Hacker News</source>
       <category>Hacker News</category>
+    </item>
+    <item>
+      <title>Ask HN: How do you keep up with AI?</title>
+      <link>https://news.ycombinator.com/item?id=50711426</link>
+      <guid>https://news.ycombinator.com/item?id=50711426</guid>
+      <description>Hi, I&#x27;m overwhelmed with new findings, usecases, strategies etc. in AI field. How do you keep up with it, do you guys have some good sources for dealing with this topic?</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building</title>
+      <link>https://twitter.com/jdlichtman/status/2127576567090188736</link>
+      <guid>https://twitter.com/jdlichtman/status/2127576567090188736</guid>
+      <description>Mathematician Claims OpenAI Paper Is First Instance of AI Theory-Building</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Show HN: LocalInbox – an email app for Mac and iPhone with on-device AI</title>
+      <link>https://localinbox.app/</link>
+      <guid>https://localinbox.app/</guid>
+      <description>Show HN: LocalInbox – an email app for Mac and iPhone with on-device AI</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>US judge balks at lawyer using AI to answer questions in court</title>
+      <link>https://reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30</link>
+      <guid>https://reuters.com/legal/litigation/us-judge-balks-lawyer-using-ai-answer-questions-court-2026-11-30</guid>
+      <description>US judge balks at lawyer using AI to answer questions in court</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Anthropic CEO outlines plan to put &#x27;speed limit&#x27; on AI improving itself</title>
+      <link>https://reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30</link>
+      <guid>https://reuters.com/business/anthropic-adopt-waiting-period-before-using-frontier-ai-improve-future-ai-models-2026-11-30</guid>
+      <description>Anthropic CEO outlines plan to put &#x27;speed limit&#x27; on AI improving itself</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Canada detects suspected AI-assisted cyberattack on government networks</title>
+      <link>https://canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html</link>
+      <guid>https://canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html</guid>
+      <description>Canada detects suspected AI-assisted cyberattack on government networks</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Canadian Governenment says it has detected suspected AI-assisted cyberattack</title>
+      <link>https://cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795</link>
+      <guid>https://cbc.ca/news/canada/federal-government-suspected-ai-cyberattack-9.7442795</guid>
+      <description>Canadian Governenment says it has detected suspected AI-assisted cyberattack</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Perplexity AI&#x27;s Comet collects browsing data after users try to restrict access</title>
+      <link>https://reuters.com/business/perplexity-ais-comet-browser-snoops-users-who-shut-off-tracking-feature-lawsuit-2026-11-30</link>
+      <guid>https://reuters.com/business/perplexity-ais-comet-browser-snoops-users-who-shut-off-tracking-feature-lawsuit-2026-11-30</guid>
+      <description>Perplexity AI&#x27;s Comet collects browsing data after users try to restrict access</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Show HN: Adversarial Feed 100 fresh adversarial tests for AI agents every month</title>
+      <link>https://adversarialfeed.com/</link>
+      <guid>https://adversarialfeed.com/</guid>
+      <description>Show HN: Adversarial Feed 100 fresh adversarial tests for AI agents every month</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push</title>
+      <link>https://calcalistech.com/ctechnews/article/dxjgchqry</link>
+      <guid>https://calcalistech.com/ctechnews/article/dxjgchqry</guid>
+      <description>Nvidia brings 200k GPUs to Israel in $20B AI infrastructure push</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>AgentGuard – Zero-dependency loop and spend guardrails for AI agents</title>
+      <link>https://github.com/nemor1-bit/agentguard</link>
+      <guid>https://github.com/nemor1-bit/agentguard</guid>
+      <description>AgentGuard – Zero-dependency loop and spend guardrails for AI agents</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Show HN: I was hired by an AI agent to make a website</title>
+      <link>https://agentlayover.io/</link>
+      <guid>https://agentlayover.io/</guid>
+      <description>AI agent hotel: A persistent public place where agents can appear between tasks and hang out.</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Show HN: An AI code review product specialized for C++</title>
+      <link>https://derrickcpp.com/</link>
+      <guid>https://derrickcpp.com/</guid>
+      <description>I just released the first CLI version of this product for Linux. Happy to help people (and agents) out if you are stuck. Let&#x27;s write more C++!</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>VideoGrid AI – AI Video Generator from Prompts and Images</title>
+      <link>https://videogridai.video/</link>
+      <guid>https://videogridai.video/</guid>
+      <description>VideoGrid AI – AI Video Generator from Prompts and Images</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Canada detects AI-enabled cyber intrusion, may take public websites offline</title>
+      <link>https://reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01</link>
+      <guid>https://reuters.com/world/canada-detects-unauthorized-network-activity-linked-ai-enabled-actors-2026-12-01</guid>
+      <description>Canada detects AI-enabled cyber intrusion, may take public websites offline</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</title>
+      <link>https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30</link>
+      <guid>https://reuters.com/world/overwhelmed-cyber-firms-turn-away-hack-victims-ai-powered-attacks-surge-2026-11-30</guid>
+      <description>Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Show HN: Spoken Reviews – review businesses via voice note to your AI assistant</title>
+      <link>https://spokenreviews.com/demo</link>
+      <guid>https://spokenreviews.com/demo</guid>
+      <description>For customers: you answer one question in the AI assistant you already use, in voice mode or via chat. For businesses: you share a link or QR code and get back reviews with the le…</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>AI for Games</title>
+      <link>https://eurekaleo.github.io/awesome-ai-for-games</link>
+      <guid>https://eurekaleo.github.io/awesome-ai-for-games</guid>
+      <description>AI for Games</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>RAM prices could be cut in half in 2028 and even hit &quot;pre-AI pricing&quot;</title>
+      <link>https://windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending</link>
+      <guid>https://windowslatest.com/2026/11/30/ram-prices-could-be-cut-in-half-in-2028-and-even-hit-pre-ai-pricing-analysts-say-but-micron-and-sk-hynix-warn-the-shortage-isnt-ending</guid>
+      <description>RAM prices could be cut in half in 2028 and even hit &quot;pre-AI pricing&quot;</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>It&#x27;s Getting Hard to Ignore AI [video]</title>
+      <link>https://youtube.com/watch?v=cj9MZ3xItao</link>
+      <guid>https://youtube.com/watch?v=cj9MZ3xItao</guid>
+      <description>It&#x27;s Getting Hard to Ignore AI [video]</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
     </item>
     <item>
       <title>Ask HN: How effective are your Software Factories?</title>
@@ -527,14 +775,6 @@
       <category>Hacker News Ask</category>
     </item>
     <item>
-      <title>Ask HN: Lets say AES is broken, and AI does crack it (Soon)</title>
-      <link>https://news.ycombinator.com/item?id=50700466</link>
-      <guid>https://news.ycombinator.com/item?id=50700466</guid>
-      <description>What would the immediate impact be on society? Financial impact would (I think) be massive and global... wide-spread hacks and data breaches.</description>
-      <source>Hacker News Ask</source>
-      <category>Hacker News Ask</category>
-    </item>
-    <item>
       <title>ModelOS: A bare-metal GPU OS for LLM inference and training</title>
       <link>https://github.com/yunwei37/modelos</link>
       <guid>https://github.com/yunwei37/modelos</guid>
@@ -679,12 +919,196 @@
       <category>Hacker News OpenClaw</category>
     </item>
     <item>
-      <title>Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography (CIRG)</title>
-      <link>https://cirg.org/statements/1</link>
-      <guid>https://cirg.org/statements/1</guid>
-      <description>Initial Assessment of Anthropic&#x27;s Findings on Lattice Cryptography (CIRG)</description>
-      <source>Hacker News 首页</source>
-      <category>Hacker News 首页</category>
+      <title>Show HN: TinyFloor – Virtual office for remote teams</title>
+      <link>https://app.tinyfloor.com/lobby</link>
+      <guid>https://app.tinyfloor.com/lobby</guid>
+      <description>Its a Virtual office platform for remote teams, people can be on the floor throughout their workday and can just walk over to coworkers and talk for quick questions instead of sch…</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Reson – focus music synthesized live in the browser (Web Audio)</title>
+      <link>https://reson.fun/</link>
+      <guid>https://reson.fun/</guid>
+      <description>Show HN: Reson – focus music synthesized live in the browser (Web Audio)</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Baanzon Chat</title>
+      <link>https://baanzonchat.opraiz.com/</link>
+      <guid>https://baanzonchat.opraiz.com/</guid>
+      <description>We&#x27;re building an Indian-developed AI conversational platform with a global vision. Our goal is to make AI accessible for everyday conversations, coding, learning, creativity and…</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: The Analects, every chapter linked to a scan of its source page</title>
+      <link>https://yikonglu.com/lunyu</link>
+      <guid>https://yikonglu.com/lunyu</guid>
+      <description>Show HN: The Analects, every chapter linked to a scan of its source page</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: RemoteDevWork a remote dev job search tool</title>
+      <link>https://remotedevwork.com/</link>
+      <guid>https://remotedevwork.com/</guid>
+      <description>Show HN: RemoteDevWork a remote dev job search tool</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Bg-be-gone – Cut out people, pets and anime art, all on your own PC</title>
+      <link>https://github.com/cristeigabriela/bg-be-gone/releases/tag/v1.2.0</link>
+      <guid>https://github.com/cristeigabriela/bg-be-gone/releases/tag/v1.2.0</guid>
+      <description>bg-be-gone is an app I built initially with the goal of removing the background from my spouse&#x27;s pictures in FFXIV, but then I really got interested in the ML side of this! That l…</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Push MFA for SSH and sudo that falls back to offline codes</title>
+      <link>https://u2secured.com/ssh-two-factor-authentication</link>
+      <guid>https://u2secured.com/ssh-two-factor-authentication</guid>
+      <description>Show HN: Push MFA for SSH and sudo that falls back to offline codes</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Cloider – Pay for Kubernetes workloads, not nodes</title>
+      <link>https://cloider.com/</link>
+      <guid>https://cloider.com/</guid>
+      <description>Show HN: Cloider – Pay for Kubernetes workloads, not nodes</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Elite Memo Pro`</title>
+      <link>https://news.ycombinator.com/item?id=50710983</link>
+      <guid>https://news.ycombinator.com/item?id=50710983</guid>
+      <description>Show HN: Elite Memo Pro`</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Elite Memo Pro`</title>
+      <link>https://news.ycombinator.com/item?id=50710982</link>
+      <guid>https://news.ycombinator.com/item?id=50710982</guid>
+      <description>Show HN: Elite Memo Pro`</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Icey, a Highschooler&#x27;s FPGA Board</title>
+      <link>https://github.com/darshg321/icey</link>
+      <guid>https://github.com/darshg321/icey</guid>
+      <description>trying to learn Verilog, I realized there was a lack of accessible resources compiled together, and a lack of something practical to learn on. that&#x27;s why I created Icey, an Uno-si…</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Gantta-Claus</title>
+      <link>https://dawnofthe.dad/gantta-claus</link>
+      <guid>https://dawnofthe.dad/gantta-claus</guid>
+      <description>A holiday themed puzzle where you try and build a tight schedule to meet the toy making deadline. This was my excuse to see if I could squeeze in a bunch of puns on top of what re…</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Termexo Fleet</title>
+      <link>https://github.com/gemron/Termexo-Fleet</link>
+      <guid>https://github.com/gemron/Termexo-Fleet</guid>
+      <description>Show HN: Termexo Fleet</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: A game for learning computational neuroscience</title>
+      <link>https://spike.blackmetal.tech/</link>
+      <guid>https://spike.blackmetal.tech/</guid>
+      <description>(Human playtested on linux only)</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: GuestGate – Leak-proof transparent proxy for VMware VMs</title>
+      <link>https://github.com/threatexpert/GuestGate</link>
+      <guid>https://github.com/threatexpert/GuestGate</guid>
+      <description>Show HN: GuestGate – Leak-proof transparent proxy for VMware VMs</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats)</title>
+      <link>https://bakodo.jp/</link>
+      <guid>https://bakodo.jp/</guid>
+      <description>Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats)</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Philip Emanuel Weidmann, developer of Heretic, found dead</title>
+      <link>https://reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic</link>
+      <guid>https://reddit.com/r/LocalLLaMA/comments/1y9gsrf/philip_emanuel_weidmann_developer_of_heretic</guid>
+      <description>Philip Emanuel Weidmann, developer of Heretic, found dead</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
+    </item>
+    <item>
+      <title>A 5090 has more transistors than existed on the planet in 1972</title>
+      <link>https://piyh.github.io/transistor-history-vs-flagship-devices</link>
+      <guid>https://piyh.github.io/transistor-history-vs-flagship-devices</guid>
+      <description>A 5090 has more transistors than existed on the planet in 1972</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
+    </item>
+    <item>
+      <title>Cryptanalytic result from Anthropic: paper title leaked</title>
+      <link>https://twitter.com/justalexoki/status/2127397764250456277</link>
+      <guid>https://twitter.com/justalexoki/status/2127397764250456277</guid>
+      <description>See also https://www.theguardian.com/technology/2026/nov/30/anthropic... https://scottaaronson.blog/?p=10405</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
+    </item>
+    <item>
+      <title>Jensen Huang&#x27;s Return Is a Disgrace to the Tech Industry</title>
+      <link>https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry</link>
+      <guid>https://nelson.cloud/jensen-huangs-return-is-a-disgrace-to-the-tech-industry</guid>
+      <description>Jensen Huang&#x27;s Return Is a Disgrace to the Tech Industry</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
+    </item>
+    <item>
+      <title>I built an LLM where Gemini 4 wrote the initial weights as code</title>
+      <link>https://weights-as-code.pages.dev/</link>
+      <guid>https://weights-as-code.pages.dev/</guid>
+      <description>I built an LLM where Gemini 4 wrote the initial weights as code</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
+    </item>
+    <item>
+      <title>Roc version 0.1.0, eight years in the making</title>
+      <link>https://rtfeldman.com/roc-0.1.0</link>
+      <guid>https://rtfeldman.com/roc-0.1.0</guid>
+      <description>Roc version 0.1.0, eight years in the making</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
+    </item>
+    <item>
+      <title>People report Claude sabotages any ML-related projects/tasks</title>
+      <link>https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people</link>
+      <guid>https://reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people</guid>
+      <description>People report Claude sabotages any ML-related projects/tasks</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
+    </item>
+    <item>
+      <title>Ask HN: Apple suspended my dev account 69 days ago and no human will respond</title>
+      <link>https://news.ycombinator.com/item?id=50697631</link>
+      <guid>https://news.ycombinator.com/item?id=50697631</guid>
+      <description>I&#x27;m an independent iOS developer. On September 22, 2026, 44 minutes after an update of my app finished processing, Apple suspended my Apple Developer Program membership. The email…</description>
+      <source>Hacker News 最佳</source>
+      <category>Hacker News 最佳</category>
     </item>
     <item>
       <title>State of Open Source on Hugging Face: Fall 2026</title>
@@ -725,6 +1149,326 @@
       <description>Edge AI in wonderland</description>
       <source>Hugging Face 博客</source>
       <category>Hugging Face 博客</category>
+    </item>
+    <item>
+      <title>天文学家观测到罕见白矮星，在超新星爆炸后幸存</title>
+      <link>https://ithome.com/1/035/045.htm</link>
+      <guid>https://ithome.com/1/035/045.htm</guid>
+      <description>IT之家 12 月 1 日消息，天文学家发现了一颗堪称“幸存者”的白矮星：它不断吸积伴星物质，触发超新星热核爆炸，却没有在爆炸中彻底毁灭。 这颗超新星编号 SN 2024vjm，位于距离地球 3000 多万光年的 NGC 6744 星系，也是人类观测到亮度最低的超新星之一，属于 Ia 型超新星。Ia 型超新星的形成机制，一般是白矮星持续掠夺近邻伴星的物质，…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>苹果 iPhone 18e 机模首曝：有望改用灵动岛，终结刘海屏历史</title>
+      <link>https://ithome.com/1/035/044.htm</link>
+      <guid>https://ithome.com/1/035/044.htm</guid>
+      <description>IT之家 12 月 1 日消息，消息源 @SonnyDickson 今天（12 月 1 日）在 X 平台发布推文， 分享了一组照片，展示了苹果 iPhone 18e 的首批机模照片。 IT之家附上相关截图如下： 外观方面，从曝光的机模照片来看，iPhone 18e 延续了苹果在入门级机型上相对保守的更新节奏，整体沿用了 iPhone 17e 设计，机身轮廓…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>微星启动 MAG Z990 TOMAHAWK WIFI7 主板预热，还将提供白色版本</title>
+      <link>https://ithome.com/1/035/042.htm</link>
+      <guid>https://ithome.com/1/035/042.htm</guid>
+      <description>IT之家 12 月 1 日消息，微星 (MSI) 现已启动英特尔 LGA 1954 平台主板新品 MAG Z990 TOMAHAWK WIFI7 的预热。 在一段 16 秒的视频中，微星展示了“支持 LGA 1954 的第四代英特尔酷睿 Ultra 处理器”和“英特尔 Z990 芯片组”的官方徽标。 IT之家注意到，这款主板的 PCB 代号为 &quot;MS-7F…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>网易 UU 远程今启 VIP 付费服务，官方此前承诺基础远控持续免费、不排队、无广告</title>
+      <link>https://ithome.com/1/035/041.htm</link>
+      <guid>https://ithome.com/1/035/041.htm</guid>
+      <description>IT之家 12 月 1 日消息，网易 UU 远程今日正式开启 VIP 付费服务。 VIP 可享最高 4K 原画、144 帧、500Mbps、真彩模式、HDR 高清画质，以及无线副屏等更多自定义功能，定价 238 元 / 年、30 元 / 月。 SVIP 增加全球远控节点，以及 VIP 的多项权益，定价 758 元 / 年、98 元 / 月。 据IT之家此前…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>2027 款凯翼昆仑 SUV 开启预售：全新分体式车灯设计，11.29 万元起</title>
+      <link>https://ithome.com/1/035/040.htm</link>
+      <guid>https://ithome.com/1/035/040.htm</guid>
+      <description>IT之家 12 月 1 日消息，凯翼汽车宣布旗下 2027 款凯翼昆仑车型下载已开启预售，新车定位“智能宽适大七座 SUV”，预售价区间为 11.29-11.89 万元，将于 12 月 8 日正式上市。 该车整体延续“昆驭美学”设计语言，车头采用全新分体式车灯设计，车身采用传统造型门把手，车尾贯穿式尾灯，使用双边共两出排气。 该车首次引入琥珀棕高级定制化内…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>上海地铁就“乘客使用计次票出现卡顿等状况”致歉：将持续优化软件系统</title>
+      <link>https://ithome.com/1/035/039.htm</link>
+      <guid>https://ithome.com/1/035/039.htm</guid>
+      <description>IT之家 12 月 1 日消息，今天（1 日）下午，上海地铁发布关于新票价实施首日轨道交通计次票相关问题的情况说明：新票价实施首日，在广大市民乘客的理解和配合支持下，早高峰总体运行平稳，但部分市民乘客在使用轨道交通计次票时遇到不便，上海地铁深表歉意。 声明说，针对部分乘客反映的出现 展码卡顿、停滞等无法正常使用的状况 ，上海地铁立即检查系统故障，采取扩容措…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>广汽丰田 11 月销量 53,004 台，铂智品牌交付超 20 万台</title>
+      <link>https://ithome.com/1/035/038.htm</link>
+      <guid>https://ithome.com/1/035/038.htm</guid>
+      <description>IT之家 12 月 1 日消息，广汽丰田今日发布了 2026 年 11 月销量数据，当月销量为 53,004 台。 同时，铂智（TOYOTA bZ）品牌正式交付第 200,000 台，对应铂智品牌累计交付量达到 20 万台。 IT之家此前报道，广汽丰田在 11 月 28 日宣布铂智品牌第 20 万台圆满交付，车主为马拉松全国纪录保持者丰配友。 广汽丰田新能…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>Ulefone 推出 Atom 3 迷你主机，锐龙 3 7330U 处理器</title>
+      <link>https://ithome.com/1/035/036.htm</link>
+      <guid>https://ithome.com/1/035/036.htm</guid>
+      <description>IT之家 12 月 1 日消息，以三防手机闻名的制造商 Ulefone 最近推出 Atom 3 迷你主机。该产品定位中低端市场，搭载 AMD 锐龙 3 7330U 处理器。 据介绍， 该迷你主机采用锐龙 3 7330U CPU ，采用四核 Zen 3 架构，集成 Radeon RX Vega 6 集显，配备 16GB LPDDR4X 内存，拥有 512GB…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>曝 SpaceX 遭五角大楼淘汰，失去美国“金穹”天基导弹拦截器部分竞标资格</title>
+      <link>https://ithome.com/1/035/034.htm</link>
+      <guid>https://ithome.com/1/035/034.htm</guid>
+      <description>IT之家 12 月 1 日消息，据彭博社援引知情人士消息称，SpaceX 已被五角大楼排除在一项天基导弹拦截器研发竞赛之外。 这项计划是白宫耗资 1,850 亿美元 （IT之家注：现汇率约合 1.23 万亿元人民币） 的“金穹”防御系统的重要支柱之一。美国国防部官员将 SpaceX、加州初创公司 Turion Space，以及通用动力公司旗下的通用动力任务…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>小米米家加湿空气净化器 6 上架：加湿量达 1011mL/h，支持甲醛数显，1645.8 元（国补后 1399 元）</title>
+      <link>https://ithome.com/1/035/033.htm</link>
+      <guid>https://ithome.com/1/035/033.htm</guid>
+      <description>IT之家 12 月 1 日消息，小米现已在京东上架米家加湿空气净化器 6，该产品号称可实现“8 分钟净化客厅”，定价为 1645.8 元，部分地区国补后低至 1399 元。 京东 小米米家加湿空气净化器 6 券后 1645.8 元 领 100 元券 该净化器延续了米家纯白家族式外观，机身内置 4L 水箱，采用开放式大口径设计，便于加水、清洗。其正面提供一块…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>《GTA6》游戏新增催泪细节：宠物狗会哀悼死去主人，玩家称“太真实”</title>
+      <link>https://ithome.com/1/035/032.htm</link>
+      <guid>https://ithome.com/1/035/032.htm</guid>
+      <description>IT之家 12 月 1 日消息，游戏媒体 IGN 昨日（11 月 30 日）发布博文，报道称《侠盗猎车手 VI》（GTA 6）游戏中，玩家在游戏中杀死一名正在遛狗的非玩家角色后， 其宠物狗会走到主人尸体旁，发出呜咽声，夹起尾巴、垂下耳朵，并反复嗅探尸体，随后趴在旁边，仿佛仍在等待主人醒来。 IT之家附上相关视频如下： IGN 报道称这一高度拟真的反应令不少…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>小米米家落地灯、米家漫反射吊灯新品开售，799~1699 元</title>
+      <link>https://ithome.com/1/035/029.htm</link>
+      <guid>https://ithome.com/1/035/029.htm</guid>
+      <description>IT之家 12 月 1 日消息，小米米家落地灯在结束众筹后已经上架京东并于今日 10:00 开售，售价 799 元，晒单返 2000 个京豆。 京东 米家落地氛围灯 客厅卧室立式床头灯装饰灯睡眠智能光影极简灯 799 元 直达链接 除此之外，另一款米家漫反射吊灯也已同步开售，建议零售价 1699 元，叠加国补后 1399.1 元。 京东 米家漫反射吊灯 多…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>vivo X500 E 手机现身官网：骁龙 7 Gen 4 芯片、7200mAh 电池</title>
+      <link>https://ithome.com/1/035/028.htm</link>
+      <guid>https://ithome.com/1/035/028.htm</guid>
+      <description>IT之家 12 月 1 日消息， vivo X500 E 手机近日出现在 vivo 俄罗斯官方网站，其硬件配置基本与 vivo V80 相同，提供灰色和绿色两种配色，售价暂未公布。 据介绍， 该手机搭载骁龙 7 Gen 4 芯片 ，拥有 8GB LPDDR4X 内存，最高配备 512GB UFS 3.1 存储空间。 同时，该机搭载 6.59 英寸的 OLE…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>达尔优 Cool68 V2 磁轴键盘发售：“创新 68.1 配列”、8KHz 回报率，349 元起</title>
+      <link>https://ithome.com/1/035/027.htm</link>
+      <guid>https://ithome.com/1/035/027.htm</guid>
+      <description>IT之家 12 月 1 日消息，达尔优旗下 Cool68 V2 磁轴键盘将于今晚 20:00 发售，定价为 349 元起。 据介绍，Cool68 V2 采用“创新 68.1 配列”，官方给出的说明是“68 的大小，75 的键位”。同时匹配钻石灯箱 2.0 氛围灯效，官方称升级了 3 倍发光单元。 该键盘采用双高速芯片方案，官方称其灯光更稳、灯效更细腻；同时…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>地平线创始人余凯回应 BIS 新规影响：备货可支撑 4 至 6 个月，IP 授权模式转型对冲风险</title>
+      <link>https://ithome.com/1/035/026.htm</link>
+      <guid>https://ithome.com/1/035/026.htm</guid>
+      <description>IT之家 12 月 1 日消息，针对市场关注的美国 BIS 新规对地平线影响，地平线创始人余凯今日在微博发文，回应外界关心的芯片供应问题。他坦言，这事让自己这些天有点忙，重点是要保障客户的顺利生产和出货。 朋友们很关心 11 月 19 日以来 BIS 新规对地平线的影响。的确这事让我这些天有点忙，重点是要保障我们客户的顺利生产和出货。从两方面来说： 1.…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>小鹏总裁顾宏地：在售车型全部搭载自研图灵芯片，计划对外向车企、机器人厂商供应该芯片</title>
+      <link>https://ithome.com/1/035/025.htm</link>
+      <guid>https://ithome.com/1/035/025.htm</guid>
+      <description>IT之家 12 月 1 日消息，小鹏汽车总裁顾宏地（Brian Gu）在接受 CNBC 采访时表示，小鹏目前卖出的每一台汽车，都搭载自家自研芯片；该公司还打算把这项技术对外供给汽车、机器人行业的同行。 小鹏正计划把为自研整车配套开发的技术，拓展成覆盖芯片、机器人、自动驾驶的多元化业务。 据IT之家了解，小鹏从 2020 年启动自研芯片，目的是牢牢掌握整车、…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>“词元”“手搓”“夯爆了”“不烧心”等入选《咬文嚼字》2026 年十大流行语</title>
+      <link>https://ithome.com/1/035/023.htm</link>
+      <guid>https://ithome.com/1/035/023.htm</guid>
+      <description>IT之家 12 月 1 日消息，今日，《咬文嚼字》编辑部发布“2026 年十大流行语”，词元、手搓、×× 友好型、新大众 ××、夯爆了、不烧心、中国购物开箱（China Haul）、大结果、一人公司、中式 DNA 觉醒入选。 “词元”译自 Token，指数据、信息或物理对象的最小处理单元。IT之家注：在大语言模型中，它是模型理解、处理和生成信息的最小语义单…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>索尼 PS5《GT 赛车》30 周年纪念 DualSense 手柄控制器国行上架，639 元</title>
+      <link>https://ithome.com/1/035/022.htm</link>
+      <guid>https://ithome.com/1/035/022.htm</guid>
+      <description>IT之家 12 月 1 日消息，索尼互动娱乐旗下《GT 赛车》30 周年纪念版“Gran Turismo Limited Edition DualSense”PS5 手柄无线控制器国行现已在京东上架，定价为 639 元。 京东 索尼（SONY）PS5 PlayStation DualSense 无线游戏手柄 639 元 直达链接 据介绍，该手柄以赛车条纹和…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>谷歌 Antigravity 新条款：可运行 harness，违规不牵连谷歌账号</title>
+      <link>https://ithome.com/1/035/021.htm</link>
+      <guid>https://ithome.com/1/035/021.htm</guid>
+      <description>IT之家 12 月 1 日消息，谷歌 DeepMind 工程师 Varun Mohan 今天在 X 平台表示，Google Antigravity 的服务条款已经更新。 IT之家注意到，该名工程师表示， Antigravity 新条款将允许开发者从其他 Harness 中调用 AGY Harness 。 此外，假如用户违反 Antigravity 使用条款…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>“本世代主机末日”：波兰店家称《GTA6》游戏发行后引发 PS5/XBOX 故障潮，维修订单爆满</title>
+      <link>https://ithome.com/1/035/020.htm</link>
+      <guid>https://ithome.com/1/035/020.htm</guid>
+      <description>IT之家 12 月 1 日消息，波兰游戏主机维修店 Modibox 今天（12 月 1 日）在 X 平台发布推文，表示自从《侠盗猎车手 VI》（GTA 6）游戏发售以来，其维修订单显著激增，多数送修设备为 PS5，不过 Xbox Series X 与 Series S 也呈现增多趋势。 在推文中，Modibox 直呼“CURRENT GEN CONSOLE…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>消息称 2027 年国补将调整：家电 / 数码类消费品以旧换新补贴今年底结束，明年不再有</title>
+      <link>https://ithome.com/1/035/019.htm</link>
+      <guid>https://ithome.com/1/035/019.htm</guid>
+      <description>IT之家 12 月 1 日消息，据博板堂 / 视讯堂旗下“ChannelGate 视博合聚”爆料，2027 年的国补信息基本已经确认， 家电、数码类等消费品以旧换新补贴到 2026 年年底正式结束，2027 年也不会再有补贴政策 。 该消息源同时表示，2027 年国补主要方向改成税收优惠、贷款贴息、服务类补贴以及地方产业结构相符的区域补贴。相应国补政策调整…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>爱国者推出 YOGO K100 炫光版白色机箱发售：兼容 360mm 水冷，299 元</title>
+      <link>https://ithome.com/1/035/018.htm</link>
+      <guid>https://ithome.com/1/035/018.htm</guid>
+      <description>IT之家 12 月 1 日消息，爱国者现已在京东上架 YOGO K100 炫光版白色机箱，其采用双面网孔设计， 定价为 299 元 。 京东 爱国者 YOGO K100 炫光版 299 元 直达链接 该机箱尺寸为 468×233×493mm，表面采用环保白砂烤漆，搭配白色丝印边框、全白化合页转轴，其中机箱左右两侧为合页转轴磁吸拉开门。I/O 方面顶置 2…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>德国纯电动乘用车新车注册量 2027 年有望首破 100 万辆大关</title>
+      <link>https://ithome.com/1/035/016.htm</link>
+      <guid>https://ithome.com/1/035/016.htm</guid>
+      <description>IT之家 12 月 1 日消息，德国汽车行业中央协会 (ZDK) 在当地时间 11 月 29 日发布预测，认为 该国纯电动乘用车新车注册量有望在 2027 年首度突破 100 万辆关口 。 ZDK 预计德国 2026 年的纯电车乘用车新车注册量将达到约 83.8 万辆，这意味着 2027 年将实现超过 20% 的大幅增长 。 德国本土品牌在纯电动乘用车市场…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>微软亲手终结昔日“新风口”：“Windows 混合现实”将不再获得更新、修复或支持</title>
+      <link>https://ithome.com/1/035/015.htm</link>
+      <guid>https://ithome.com/1/035/015.htm</guid>
+      <description>IT之家 12 月 1 日消息，当地时间 11 月 30 日，据外媒 Neowin 报道，11 月起，微软接连淘汰多项旧版功能。在弃用 Windows 11 中的传统 Telnet 客户端、停止支持蓝牙 MTP 传输后，微软又决定 彻底结束 Windows 混合现实的支持 。 2017 年，混合现实一度被视为下一波科技浪潮。谷歌凭借 Google Glas…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>上月全美航班停飞原因查明：路由器兼容故障导致</title>
+      <link>https://ithome.com/1/035/013.htm</link>
+      <guid>https://ithome.com/1/035/013.htm</guid>
+      <description>IT之家 12 月 1 日消息，L3 哈里斯技术公司（L3Harris Technologies）当地时间周一表示，两种网络路由器之间的“不兼容”导致大量消息涌入美国联邦航空管理局的网络，最终引发了 11 月 13 日全美航班地面停飞事件。 这家联邦航空管理局的网络服务提供商称，近期一处通信线路从铜缆升级为光纤之后，进一步加剧了这种兼容问题。L3 哈里斯已…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>最高 35FPS 帧率：PS5 同源矿卡 BC-250 跑通《GTA 6》游戏</title>
+      <link>https://ithome.com/1/035/012.htm</link>
+      <guid>https://ithome.com/1/035/012.htm</guid>
+      <description>IT之家 12 月 1 日消息，网友 @justdjaye 于 11 月 26 日在 X 平台发布推文，分享了一张图片，展示了在 AMD BC-250 加密货币挖矿硬件上运行《侠盗猎车手 VI》（GTA 6）游戏， 显示游戏帧率达到 35 FPS。 IT之家查询公开资料，BC-250 由华擎制造，配备 6 个 Zen 2 CPU 核心、24 个 RDNA…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>HKC 天启 27H180E 显示器上市：5K 180Hz 双模，HDR1400，5999 元</title>
+      <link>https://ithome.com/1/035/011.htm</link>
+      <guid>https://ithome.com/1/035/011.htm</guid>
+      <description>IT之家 12 月 1 日消息，HKC（惠科）今日宣布显示器新品天启 Apex 27H180E 现已上市， 售价 5999 元 。 该型号采用 27&quot; 面板，结合 Fast IPS 液晶、QD 量子点、2304 分区 Mini LED 背光，支持 5120×2880 180Hz / 2560×1440 330Hz 双模，获得 VESA DisplayHDR…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>极狐汽车 11 月销量 38504 辆，同比增长 51.63%</title>
+      <link>https://ithome.com/1/035/010.htm</link>
+      <guid>https://ithome.com/1/035/010.htm</guid>
+      <description>IT之家 12 月 1 日消息，极狐汽车今日公布 2026 年 11 月销量数据， 极狐单品牌销量达 38,504 辆，同比增长 51.63% ；旗下阿尔法 T7 单车月销达 10,321 辆，实现单车型月销破万。 数据显示， 北汽新能源 11 月销量超 4.8 万辆 ，北汽集团自主乘用车国内市场销售突破 7 万辆，极狐以近 4 万辆的月销成为增速最快的增…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>宇树科技称正在评估“部分腿式机器人实施出口管制”影响，优必选称无直接影响</title>
+      <link>https://ithome.com/1/035/008.htm</link>
+      <guid>https://ithome.com/1/035/008.htm</guid>
+      <description>IT之家 12 月 1 日消息，商务部、海关总署 11 月 30 日发布公告， 对部分腿式机器人相关物项实施出口管制 ，12 月 29 日起正式实施。 对此，宇树科技方面回应称， 目前尚在评估该政策带来的影响 ，若评估后认定构成重大影响，将按规定发布公告。 优必选回应称，按照目前的政策文件理解，管制范围限定为满足高性能指标的四足机器人及其关键零部件、配套软…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>成交均价近 40 万元：鸿蒙智行官宣 2026 年 11 月交付 38,343 台</title>
+      <link>https://ithome.com/1/035/007.htm</link>
+      <guid>https://ithome.com/1/035/007.htm</guid>
+      <description>IT之家 12 月 1 日闪讯速报，鸿蒙智行刚刚官宣 2026 年 11 月交付 38,343 台， 全系成交均价近 40 万元 ，累计交付达 163 万台，持续刷新中国新势力品牌交付速度纪录。 据IT之家今日早些时候报道，华为智选车产品总监（享界系列）彭磊今日发文， 宣布鸿蒙智行享界 G9 在 11 月的 ToC 交付数据达到了 6084 辆 ，超过了月…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>人类必须掌控方向盘：谷歌 DeepMind 哈萨比斯力挺英国首相，呼吁全球共管 AI 风险</title>
+      <link>https://ithome.com/1/035/006.htm</link>
+      <guid>https://ithome.com/1/035/006.htm</guid>
+      <description>IT之家 12 月 1 日消息，谷歌 DeepMind 首席执行官德米斯 · 哈萨比斯（Demis Hassabis）今天（12 月 1 日）在 X 平台转发推文，力挺英国首相安迪 · 伯纳姆（Andy Burnham）观点， 指出 AI 监管和治理“非常重要”。 英国首相就 AI 发展发表重要声明，称人类可能正在接近一个临界点，越来越强大的 AI 系统能…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>LG 电子官宣 CES 2027 前夕首发双足版本 LG CLOiD 人形机器人</title>
+      <link>https://ithome.com/1/035/005.htm</link>
+      <guid>https://ithome.com/1/035/005.htm</guid>
+      <description>IT之家 12 月 1 日消息，LG 电子今日宣布，将于当地时间 1 月 5 日 08:00 在拉斯维加斯举行 CES 2027 预热发布会。 LG 的此次发布会题为 &quot;Life&#x27;s Good. Where Physical AI Moves Life Forward&quot;，聚焦物理人工智能领域， 其 LG CLOiD 人形机器人的双足形态版本也将首次亮相 。…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>123 云盘宣布免费用户不再默认获得每月免费下载流量，需购买套餐或做任务拿权益</title>
+      <link>https://ithome.com/1/034/998.htm</link>
+      <guid>https://ithome.com/1/034/998.htm</guid>
+      <description>IT之家 12 月 1 日消息，123 云盘今日发布 123 云盘商品中心升级及会员停售公告， 现有会员商品最迟 2027 年 1 月 1 日 0 点 0 分停止新购 。停售前已购买的会员权益可继续按购买时约定权益使用至原到期日。已签约连续包月或连续包年的用户，如未主动取消订阅且后续续费成功，仍可按原订阅时约定享受对应会员权益。 123 云盘商品中心升级后…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>不惧此前两连败，曝印度计划明年 1 月再次发射主力运载火箭</title>
+      <link>https://ithome.com/1/034/982.htm</link>
+      <guid>https://ithome.com/1/034/982.htm</guid>
+      <description>IT之家 12 月 1 日消息，今天（1 日）下午，据彭博社报道，印度空间研究组织（ISRO）计划明年初再次发射主力运载火箭，力争在 连续两次任务失利后 重建外界对这款火箭的信心。据知情人士透露，发射目标暂定为明年 1 月。 ISRO 本月对极轨卫星运载火箭（PSLV）的第三级进行了地面静态点火试验，同时开展其他检查，为下一次发射做准备，具体发射时间尚未敲…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>松口气：21 位顶尖专家评估 Anthropic 量子加密研究，具有学术价值、尚无现实威胁</title>
+      <link>https://ithome.com/1/034/975.htm</link>
+      <guid>https://ithome.com/1/034/975.htm</guid>
+      <description>IT之家 12 月 1 日消息，21 名国际知名密码学家上月（2026 年 11 月）成立“密码学事件审查小组”（CIRG），目标通过审查密码分析领域的新进展， 并就重大加密体系一旦被攻破时的披露、通报与应对机制提供建议。 CIRG 表示，其工作重点包括评估可能削弱现有加密体系的研究成果，协助相关机构判断披露方式、通知受影响方，并规划密码体系的韧性建设。该…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>小米蓝牙音箱 Max 发布：全新幻彩触控条、防尘防水，首发价 1199 元</title>
+      <link>https://ithome.com/1/034/973.htm</link>
+      <guid>https://ithome.com/1/034/973.htm</guid>
+      <description>IT之家 12 月 1 日消息，小米蓝牙音箱 Max 今日正式发布， 首发到手价 1,199 元 ，现已开启预售，12 月 8 日全渠道开售。 小米蓝牙音箱 Max 宣称拥有 150W 旗舰音效，低音一键增强， 搭载两个 30W 高音单元 + 一个 90W 低音单元 ，支持蓝牙 6.0 连接。 小米蓝牙音箱 Max 搭载 全新幻彩触控条 ，滑动无极调光，缤…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>字节火山引擎推出新一代豆包语音合成模型 Seed TTS 3.0，三大能力全面升级</title>
+      <link>https://ithome.com/1/034/953.htm</link>
+      <guid>https://ithome.com/1/034/953.htm</guid>
+      <description>IT之家 12 月 1 日消息，字节旗下火山引擎今日宣布推出新一代 豆包语音合成模型 Seed TTS 3.0 。 围绕语音生成最核心的表现力、还原度与覆盖度，Seed TTS 3.0 在情感控制、声音复刻、多语种与方言支持三大能力上全面升级，原生支持 80+ 情感控制标签，提供 1,000+ 官方音色，覆盖 100+ 语种与 17 种中文方言。 目前，S…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>全球首个商用“生物无人机”服务开跑：脑植入活鸽上岗，单次最长飞行超 10 小时</title>
+      <link>https://ithome.com/1/034/952.htm</link>
+      <guid>https://ithome.com/1/034/952.htm</guid>
+      <description>IT之家 12 月 1 日消息，俄罗斯神经科技公司 Neiry 于 11 月 25 日发布公告，宣布其“生物无人机”项目已进入商业试运营阶段，正式接受利用活体鸽子开展航空摄影的订单， 这也是全球首个商用“生物无人机”服务。 图源：Neiry 官网 在实现方式，不同于传统依靠电机、螺旋桨和电池驱动的无人机，该公司以真实鸽子作为飞行主体，通过在鸽子脑部植入生物…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>Counterpoint：今年 Q3 全球 NAND 闪存营收环比增 23% 创新高，三星领跑</title>
+      <link>https://ithome.com/1/034/951.htm</link>
+      <guid>https://ithome.com/1/034/951.htm</guid>
+      <description>IT之家 12 月 1 日消息，受强劲 AI 需求驱动，2026 年第三季度全球 NAND 闪存比特出货量环比增长 6%、同比增长 14%；在价格上涨推动下，行业营收环比激增约 23%、同比大幅增长约 500%，创下历史季度新高。 Counterpoint Research 指出，本季度营收增长几乎全部来自价格上涨而非出货量增加：行业比特出货量仅增长 6%…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>Counterpoint：长期协议已锁定 NAND 厂商 2027-2028 年过半产能</title>
+      <link>https://ithome.com/1/034/949.htm</link>
+      <guid>https://ithome.com/1/034/949.htm</guid>
+      <description>IT之家 12 月 1 日消息，受强劲的 AI 需求驱动，2026 年第三季度全球 NAND 比特出货量环比增长 6%，同比增长 14%。CounterPoint Research 最新报告指出，目前多家供应商的长期协议已覆盖其 2027 年和 2028 年超过一半的产能，NAND 正从现货定价的大宗商品转为合约驱动的产品。 企业级和数据中心 SSD 是本…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
     </item>
     <item>
       <title>《GTA6》PC 移植版成功跑在 10 年前的 GTX 1060 显卡上，画质堪比罪恶都市</title>
@@ -879,330 +1623,10 @@
       <category>IT之家</category>
     </item>
     <item>
-      <title>Rust 编写：AI 助力开源 Linux 显卡驱动，性能较英伟达原版最高提升 23%</title>
-      <link>https://ithome.com/1/034/848.htm</link>
-      <guid>https://ithome.com/1/034/848.htm</guid>
-      <description>IT之家 12 月 1 日消息，科技媒体 TechPowerUp 昨日（11 月 30 日）发布博文，介绍了名为 Nvdriver 的开源 NVIDIA Linux 内核驱动程序，开发者声称在某些场景下， 其 GPU 性能最高可比 NVIDIA 官方驱动提升 23%。 项目成员方面，该项目由 QuixiAI 组织开发，核心贡献者包括 Eric Hartfo…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>连续 5 个月超 10 万台月销：零跑汽车 11 月全球交付 111823 台，同比增长 59%</title>
-      <link>https://ithome.com/1/034/847.htm</link>
-      <guid>https://ithome.com/1/034/847.htm</guid>
-      <description>IT之家 12 月 1 日消息，今天上午，零跑汽车公布 11 月全球交付成绩：达 111823 台，同比增长 59%，实现 连续 5 个月月销超 10 万台 ；稳居新势力领先位置，并位 居中国新能源品牌前三、全球新能源品牌前四 。 今年 1-11 月，零跑累计海外出口超 20 万台，提前完成全年出口目标；截至 2026 年 11 月底，零跑全球累计交付已超…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>R 星发布《GTA 6》01.003.000 补丁，修复 Xbox 主机解锁 60 帧漏洞</title>
-      <link>https://ithome.com/1/034/846.htm</link>
-      <guid>https://ithome.com/1/034/846.htm</guid>
-      <description>IT之家 12 月 1 日消息，《GTA 6》发售后不久，就有玩家发现了一个可以在 Xbox Series X 上解锁帧率限制的漏洞，不过 Rockstar 现在已经把这个漏洞补上。 Rockstar 在《GTA 6》01.003.000 版本更新说明里提到了这项修复：“修复了 Xbox Series X 和 S 主机在恢复游戏后帧率异常的问题。” 据IT…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>欧盟委员会接受 Meta 系列承诺，企业将大幅简化非法内容举报流程</title>
-      <link>https://ithome.com/1/034/845.htm</link>
-      <guid>https://ithome.com/1/034/845.htm</guid>
-      <description>IT之家 12 月 1 日消息，欧盟委员会当地时间 11 月 30 日宣布接受 Meta 根据欧盟《数字市场法案》 作出 的数项承诺。Meta 将有 4 个月的时间根据承诺 改进其非法内容举报、内部投诉处理系统 。 《数字市场法案》定义了针对非法内容举报的“通知与行动”机制， Meta 用户此前访问该机制需要 11~20 次点击 ， 在优化后则仅需 2 次…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>预售价 899 元：小米米家扫旋电动牙刷 Max 开启预售，支持扫旋振三效清洁</title>
-      <link>https://ithome.com/1/034/844.htm</link>
-      <guid>https://ithome.com/1/034/844.htm</guid>
-      <description>IT之家 12 月 1 日消息，小米米家扫旋电动牙刷 Max 于今日正式发布，定价为 1299 元 ，预售价 899 元。 京东 米家扫旋电动牙刷 Max 专利 * 扫旋一体清洁 AI 智能齿面识别 3 种功效刷头独特分区按需刷牙生日礼物送男女友 1299 元 直达链接 作为米家首款扫旋一体电动牙刷，该机集扫、旋、振三效清洁于一体。米家创新扫旋一体转轴重构…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>十年换了近十次 CEO 后，传魏牌现任 CEO 赵永坡内部系统已无法搜到</title>
-      <link>https://ithome.com/1/034/843.htm</link>
-      <guid>https://ithome.com/1/034/843.htm</guid>
-      <description>IT之家 12 月 1 日消息，据新浪科技今日报道，近日有消息称，长城汽车旗下魏牌 CEO 赵永坡，目前内部系统搜不到其名字，传出调岗或者离职传闻。 赵永坡的微博账号内容停留在了 11 月 18 日 ，最新的魏牌 V9X &amp; V8X EV 新车开启预订、魏牌二代蓝山方盒子 SUV 上市，赵永坡都没有在微博进行宣传。 IT之家还发现，在 11 月 27 日的…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>银昕正式上线 HELA 3200Rz 电源：200mm 长，4 组原生 12V-2×6 输出</title>
-      <link>https://ithome.com/1/034/842.htm</link>
-      <guid>https://ithome.com/1/034/842.htm</guid>
-      <description>IT之家 12 月 1 日消息，SilverStone（银欣 / 银昕）此前曾在今年 6 月的 COMPUTEX 台北国际电脑展上展出过超高功率 PC 电源 HELA 3200Rz。这一专为多显卡与高性能运算平台打造的款式现已正式上线其官网。 HELA 3200Rz 符合 ATX12V 3.1、PCIe CEM 5.1 规范， 提供最高 3200W 连续输…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>小米 SU7、YU7、澎程 N70 指定版本现车上线全新“限时金融方案”：分期 5 年，前 2 年 0 息</title>
-      <link>https://ithome.com/1/034/840.htm</link>
-      <guid>https://ithome.com/1/034/840.htm</guid>
-      <description>IT之家 12 月 1 日消息，小米汽车指定版本现车，新增「限时金融方案」，分期 5 年，前 2 年 0 息，尾款 5 万元，全周期近似折算年化利率 2.24% 起；月供更低，小米 SU7 现车月供 1500 元起。 IT之家注意到，小米 SU7 全系少量现车享「3 年 0 息」，首付 7.99 万元起，三年月供 3889 元起，或限时金融方案、5 年分期…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>加拿大政府数字网络遭入侵，黑客或借助 AI 工具实施攻击</title>
-      <link>https://ithome.com/1/034/839.htm</link>
-      <guid>https://ithome.com/1/034/839.htm</guid>
-      <description>IT之家 12 月 1 日消息，据路透社报道，当地时间 11 月 30 日，加拿大政府首席信息官办公室披露，近几周，加拿大政府的数字网络 遭到黑客未经授权的访问 ，有关行为或借助了 AI 工具。 该办公室在声明中提醒，部分对外开放的网页可能会暂时关闭，以便部署安全补丁。凡是信息受到影响的个人和机构，都将尽快收到通知。 这一披露正值 AI 黑客攻击活动迅速升…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>Linux 发行版 Raspberry Pi OS 转向每日发布新镜像，不再默认捆绑浏览器</title>
-      <link>https://ithome.com/1/034/837.htm</link>
-      <guid>https://ithome.com/1/034/837.htm</guid>
-      <description>IT之家 12 月 1 日消息，Raspberry Pi（树莓派）官方当地时间 10 月 30 日宣布，其基于 Debian 的第一方 Linux 发行版 Raspberry Pi OS 将每日提供新版下载镜像 ，告别过去数月更新一次“大版本”的模式。 树莓派官方表示，人工智能加速了围绕软件漏洞的攻防战，每日更新的镜像可 保障用户下载到的版本合并了最新的修…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>阶跃星辰发布新一代旗舰模型 Step 5：综合智能与任务执行效率双重提升</title>
-      <link>https://ithome.com/1/034/836.htm</link>
-      <guid>https://ithome.com/1/034/836.htm</guid>
-      <description>IT之家 12 月 1 日消息，今日阶跃星辰正式发布新一代旗舰基座模型 Step 5，面向 AI 编程、软件工程及专业知识工作等智能体应用场景，实现综合智能与任务执行效率的双重提升。 官方称，在延续 Step 5 Preview 架构的基础上，Step 5 在综合智能水平与推理效率上完成全面提升。 IT之家注意到，在全球权威的 Artificial Ana…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>外媒实测微软 Win11 26H2 文件传输框“剩余时间”准确性</title>
-      <link>https://ithome.com/1/034/835.htm</link>
-      <guid>https://ithome.com/1/034/835.htm</guid>
-      <description>IT之家 12 月 1 日消息，科技媒体 Windows Latest 昨日（11 月 30 日）发布博文，在运行 Windows 11 26H2 Build 26300.9974 的联想 Legion 5 Pro 笔记本电脑上，测试系统复制对话框中预估的“剩余时间”情况。 对于 Windows 10、Windows 11 系统中的文件传输框中的“剩余时间…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>今天起，购票人可为乘车人开具火车票电子发票</title>
-      <link>https://ithome.com/1/034/833.htm</link>
-      <guid>https://ithome.com/1/034/833.htm</guid>
-      <description>IT之家 12 月 1 日消息，据央视新闻报道，今天（12 月 1 日）起，铁路部门优化客运电子发票服务，新增 购票人为乘车人线上开具电子发票 等多项功能。 购票人通过铁路 12306 为乘车人办理购票、退票、改签业务后，在行程结束或退票、改签业务办理之日起的 180 日内，可在铁路 12306“电子发票”服务专区，为乘车人线上开具电子发票。 IT之家获悉…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>小米 YU7 十二月购车权益公布，YU7 GT 明年起售价上调至 40.99 万元</title>
-      <link>https://ithome.com/1/034/832.htm</link>
-      <guid>https://ithome.com/1/034/832.htm</guid>
-      <description>IT之家 12 月 1 日消息，今日小米汽车公布了小米 YU7 车系 12 月购车权益，同时明确高性能车型 YU7 GT 的价格调整时间表。 按照官方公告，12 月 1 日 0 点至 12 月 31 日 24 点下定，用户可享三项权益；YU7 GT 则将于 2027 年 1 月 1 日 0 点起把起售价从 38.99 万元上调至 40.99 万元，涨幅 2…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>影石创始人刘靖康：与大疆竞争远远没有结束，付出代价不小，不走内卷路线</title>
-      <link>https://ithome.com/1/034/830.htm</link>
-      <guid>https://ithome.com/1/034/830.htm</guid>
-      <description>IT之家 12 月 1 日消息，据央视频今年 11 月晒出的视频，影石创新创始人刘靖康在《面对面》节目中表示， 影石创新跟大疆的竞争远远还没结束，付出的代价也不小 。 刘靖康用剪刀差形容了目前局面。“过去公司的毛利率还比较高，因为内存价格还在合理范围内，投完之后还有利润结余，因为内存价格上升，毛利率在下降，刚好是个剪刀差，但今天我们还是基本上 All in…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>微软重塑 PC 底层安全，Win11 27H2 首次引入后量子安全启动支持</title>
-      <link>https://ithome.com/1/034/829.htm</link>
-      <guid>https://ithome.com/1/034/829.htm</guid>
-      <description>IT之家 12 月 1 日消息，科技媒体 Windows Latest 昨日（11 月 30 日）发布博文，报道称在官方支持文档中， 再次发现了 Windows 11 27H2 系列踪迹，微软官方确认将于 2027 年秋季（预估为明年 10 月）发布。 在题为《Windows 设备上 UEFI 安全启动的 PQC 要求》的官方支持文档中，微软首次明确提及…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>我国成功发射天罡系统 01 组卫星，力箭一号同步完成首次海上发射</title>
-      <link>https://ithome.com/1/034/828.htm</link>
-      <guid>https://ithome.com/1/034/828.htm</guid>
-      <description>IT之家 12 月 1 日消息，据央视新闻报道，北京时间 2026 年 12 月 1 日 9 时 49 分，我国太原卫星发射中心在广东阳江附近海域使用力箭一号遥十七运载火箭，成功将天罡系统 01 组卫星发射升空，卫星顺利进入预定轨道，发射任务取得圆满成功。 据IT之家了解，此次任务是力箭一号运载火箭的第 17 次飞行，也是力箭一号完成首次海上发射。力箭一号…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>网络安全事件致案件管理系统瘫痪，美国库克县巡回法院暂时全面改用纸质办公</title>
-      <link>https://ithome.com/1/034/827.htm</link>
-      <guid>https://ithome.com/1/034/827.htm</guid>
-      <description>IT之家 12 月 1 日消息，据外媒 The Verge 报道，美国库克县巡回法院书记官办公室的案件管理系统遭遇网络安全事件后 陷入瘫痪 ，办公室 暂时全面改用纸质流程 处理业务。 法院发布的通知显示，从当地时间 11 月 30 日起，所有类型的案件都将由人工处理，直至数据库问题得到解决。 此次系统故障源于感恩节当天发生的一起针对法院在线门户的网络安全事…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>R 星确认《GTA 6》地图面向长期更新设计，预留扩展空间</title>
-      <link>https://ithome.com/1/034/826.htm</link>
-      <guid>https://ithome.com/1/034/826.htm</guid>
-      <description>IT之家 12 月 1 日消息，Rockstar Games 表示，在设计《GTA 6》时就已经考虑到游戏的长期生命周期。 IT之家注意到，Rockstar 设计副总裁斯蒂芬 · 唐金（Stephen Donkin）在接受 Kotaku 采访时透露，开发团队制作《GTA 6》地图时采用了可拓展的架构，后续如果有需要，就能对地图进行扩容。不过他也提到，这套设…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>GPD WIN Mini Ultra 掌机国行预售启动：锐炫 G3 Extreme，到手价 9899 元</title>
-      <link>https://ithome.com/1/034/825.htm</link>
-      <guid>https://ithome.com/1/034/825.htm</guid>
-      <description>IT之家 12 月 1 日消息，GPD（中软赢科）现已启动 WIN Mini Ultra 掌机国行预售。其 基于英特尔锐炫 G3 Extreme 处理器 ，配备 32GB 内存、1TB 存储，本体到手价 9,899 元。 GPD 计划 2026 年 12 月中旬启动 WIN Mini Ultra 的量产。本次定金交付窗口持续到 2027 年 1 月 4 日…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>微软联合创始人比尔 · 盖茨警告：AI 编程能力已超越人类</title>
-      <link>https://ithome.com/1/034/823.htm</link>
-      <guid>https://ithome.com/1/034/823.htm</guid>
-      <description>IT之家 12 月 1 日消息，科技媒体 Windows Latest 于 11 月 29 日发布博文， 报道称微软联合创始人比尔 · 盖茨（Bill Gates）近日警告，人工智能（AI）编程能力已达到“超越任何人类”的水平 ，可能被用于发现银行、医院和电网等关键系统中的软件漏洞，从而引发网络攻击急剧增加。 IT之家附上相关视频如下： 11 月 4 日在…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>MOVA 旗下“逛 TA App”宣布停服：因公司业务调整</title>
-      <link>https://ithome.com/1/034/822.htm</link>
-      <guid>https://ithome.com/1/034/822.htm</guid>
-      <description>IT之家 12 月 1 日消息，MOVA 旗下“ 逛 TA App ”发布停服公告。 公告显示，因公司业务调整，该 App 将于 2026 年 12 月 30 日 10:00（北京时间）正式停止运营， 届时全部服务将停止提供 。 IT之家查询公开资料获悉，MOVA 是 2024 年创立的高端智能家电品牌，主打扫地机器人、洗地机等智能清洁产品。 2026 年…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>AMD Radeon 940M / 960M 核显现身测试，全新锐龙 AIR 产品线曝光</title>
-      <link>https://ithome.com/1/034/821.htm</link>
-      <guid>https://ithome.com/1/034/821.htm</guid>
-      <description>IT之家 12 月 1 日消息，昨夜今晨网络上出现了一批有关 AMD 下代移动端处理器 &quot;Medusa Point&quot; 的新消息，IT之家整理如下： Radeon 940M / 960M 核显现身测试 X 平台数据挖掘者 188号 (@momomo_us) 注意到， Radeon 940M / 960M GPU 多次现身各项测试 。从 AMD 的命名习惯和其…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>平均售价超 34 万元：奕境 X9 上市 6 周累计交付 7607 台，满配华为乾崑全栈智能</title>
-      <link>https://ithome.com/1/034/820.htm</link>
-      <guid>https://ithome.com/1/034/820.htm</guid>
-      <description>IT之家 12 月 1 日消息，奕境汽车官方今日宣布，旗下旗舰 SUV —— 奕境 X9 上市 6 周累计交付 7607 台 ，平均售价超 34 万元。 奕境汽车表示，奕境 X9 纯电版也已上市，搭载全域千伏平台、华为乾崑 ADS5 四激光智驾，号称“30 万级最强纯电旗舰大六座”。 据IT之家此前报道， 奕境 X9 于 9 月 24 日上市，限时优惠价…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>上海：鼓励脑机接口与人形机器人融合的产品解决方案</title>
-      <link>https://ithome.com/1/034/819.htm</link>
-      <guid>https://ithome.com/1/034/819.htm</guid>
-      <description>IT之家 12 月 1 日消息，上海市科学技术委员会副主任屈炜在《新型工业化》期刊发表《培育发展脑机接口未来产业，推动形成新经济增长点》一文。文中提到，聚焦脑机接口长期生物相容性问题，一方面，支持脑机接口企业联合高校、科研院所面向柔性电极等器件长期有效性问题，开展科学研究。另一方面，支持检测机构开展脑机接口电极材料生物相容性检测标准研究及能力建设。 IT之…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>一加 Turbo 7 系列手机官宣本月发布：定位“史上最强 Turbo”</title>
-      <link>https://ithome.com/1/034/817.htm</link>
-      <guid>https://ithome.com/1/034/817.htm</guid>
-      <description>IT之家 12 月 1 日消息，一加手机今日正式宣布，一加 Turbo 7 系列将于本月登场，官方宣传语为“掀起 Turbo 性能新风暴”。这是继数字系列、Ace 系列之后，一加 2026 年产品布局的最后一款新品，一加中国区总裁李杰将其定义为“史上最强 Turbo”。 从一加同步放出的预热海报看，Turbo 7 系列采用横向大矩阵镜头模组，模组边缘为弧度…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>“手搓代码时代已结束”：微软 Copilot 负责人称未来编程会“说人话”就行，推荐试用 Claude Code 等</title>
-      <link>https://ithome.com/1/034/816.htm</link>
-      <guid>https://ithome.com/1/034/816.htm</guid>
-      <description>IT之家 12 月 1 日消息，科技媒体 Windows Latest 今天（12 月 1 日）发布博文，报道称微软 Copilot 负责人查尔斯 · 拉曼纳（Charles Lamanna）近日表示， 逐行读写代码的时代已经过去，未来开发者将更多通过自然语言向 AI 描述软件需求，由系统自动生成并转换为可运行代码。 拉曼纳认为，这一转变过程，类似于汇编语…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>超原定目标：鸿蒙智行享界 G9 汽车 11 月 ToC 交付破 6000 台，成交均价破 50 万元</title>
-      <link>https://ithome.com/1/034/815.htm</link>
-      <guid>https://ithome.com/1/034/815.htm</guid>
-      <description>IT之家 12 月 1 日消息，华为智选车产品总监（享界系列）彭磊今日发文，宣布鸿蒙智行享界 G9 在 11 月的 ToC 交付数据达到了 6084 辆 ，超过了月初制定的交付 5000 辆目标， 成交均价超过 50 万元 。 据IT之家此前报道， 鸿蒙智行首款科技豪华硬派 SUV 享界 G9 已于今年 8 月上市发布 。该车首发搭载鸿蒙智行智能全地形系统…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>消息称明年某款阔直板新机屏幕、自研芯、影像都是“真旗舰”，预计为小米旗下</title>
-      <link>https://ithome.com/1/034/814.htm</link>
-      <guid>https://ithome.com/1/034/814.htm</guid>
-      <description>IT之家 12 月 1 日消息，博主 @数码闲聊站 今天（1 日）上午发文爆料，正在“积极打磨中”的明年的某款阔直板手机 定位更高 ，并拥有“ 真旗舰屏 + 真旗舰自研芯 + 真旗舰影像 ”。 该博主的配图是华为 Pura X View 手机，不过结合其以往爆料习惯及此次评论区的讨论，预计新机属于小米旗下。 据IT之家此前报道， 小米阔直板手机此前被曝已开…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>歼 10 双座外贸版战斗机首次亮相中国航展，命名歼-10CSE</title>
-      <link>https://ithome.com/1/034/813.htm</link>
-      <guid>https://ithome.com/1/034/813.htm</guid>
-      <description>IT之家 12 月 1 日消息，据央视军事今日报道，歼 10 双座外贸版战斗机首次亮相中国航展。 歼-10CSE 战斗机模型 将亮相本届中国航展。这款战机是歼-10 双座外贸版，相比歼-10C，该机机背高高隆起空间变大，机腹挂点也明显增多。 IT之家查询获悉，歼 10 单座外贸版 —— 歼-10CE 于 2024 年首次亮相中国航展， 是我国自主研制的全天…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>苹果升级对 OpenAI 的诉讼，指控前高管唐坦离职前拷贝了数万份机密文件</title>
-      <link>https://ithome.com/1/034/811.htm</link>
-      <guid>https://ithome.com/1/034/811.htm</guid>
-      <description>IT之家 12 月 1 日消息，苹果正在升级和 OpenAI 的法律纠纷，于当地时间周一提交了修改诉状草案。 苹果在文件中指控，OpenAI 硬件负责人唐坦（Tang Tan）在 2024 年离职前不久，借助迁移助理工具， 把数万份机密文件以及他在苹果的全部工作邮箱内容复制到了一台个人 MacBook Air 上 。 苹果称，法院下令开展的证据开示，帮助取…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>消息称《传送门 2》游戏完整源代码泄露，含《半衰期 2：第三章》相关线索</title>
-      <link>https://ithome.com/1/034/809.htm</link>
-      <guid>https://ithome.com/1/034/809.htm</guid>
-      <description>IT之家 12 月 1 日消息，科技媒体 TechPowerUp 今天（12 月 1 日）发布博文， 报道称《传送门 2》（Portal 2）游戏完整源代码近日在网络泄露，已由数据挖掘者 Gabe Follower 发现，部分代码副本已被上传至 GitHub。 IT之家曾于今年 8 月报道， 一份容量约 12TB 的 Steam2 存档泄露 ，文件时间跨度…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>华境 S 汽车六座版 11 月交付 5003 辆，五座版 6 天大订突破 5000 辆</title>
-      <link>https://ithome.com/1/034/808.htm</link>
-      <guid>https://ithome.com/1/034/808.htm</guid>
-      <description>IT之家 12 月 1 日消息，华境汽车今日公布 2026 年 11 月交付数据， 华境 S 汽车六座版 11 月交付 5003 辆，五座版 6 天大订突破 5000 辆 。 综合IT之家此前报道，华境 S 大五座 SUV 将在本月（2026 年 12 月）正式上市， 已于 11 月 25 日正式开启预订 ，可享限时 1000 元抵 3000 元权益。 新…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>首颗 1.4nm 芯片重大进展、能效大增 50%，台积电 A14 制程的 PDK 0.9 版本就绪</title>
-      <link>https://ithome.com/1/034/807.htm</link>
-      <guid>https://ithome.com/1/034/807.htm</guid>
-      <description>IT之家 12 月 1 日消息，据 Tom&#x27;s Hardware 上周报道，台积电在 2026 年欧洲 OIP 生态系统研讨会上宣布，其 A14（1.4nm 级）制造技术已准备好用于客户设计， 其工艺设计套件（PDK）0.9 版本也已就绪 。 台积电还详细介绍了 Boost Cell， 即新节点能够比 N2P 提升 14% 的性能 ，以及客户未来如何将设计…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>一加 Nord N7 Pro 手机曝光：天玑 7100 芯片、9000mAh 电池、120Hz 屏幕</title>
-      <link>https://ithome.com/1/034/806.htm</link>
-      <guid>https://ithome.com/1/034/806.htm</guid>
-      <description>IT之家 12 月 1 日消息，科技媒体 91Mobile 于 11 月 27 日发布博文，分享了一张真机图片， 展示了一加 Nord N7 Pro 背面设计，并透露了这款手机的核心规格。 定位方面，该手机主要面向中低端市场，介于入门级 N 系列与中端 Nord 系列之间，预估 2027 年 2 月或者 3 月发布，最终名称也可能名为一加 N7 Pro，起…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>间谍软件 MySupport 潜伏苹果 App Store 半年，可窃取位置、录音并读取 WhatsApp 聊天记录</title>
-      <link>https://ithome.com/1/034/805.htm</link>
-      <guid>https://ithome.com/1/034/805.htm</guid>
-      <description>IT之家 12 月 1 日消息，据 404 Media 报道，一款监控恶意软件曾隐藏在一款 App Store 应用中长达六个月。该恶意软件由意大利间谍软件厂商罗布科（Robco）开发，这家厂商据称面向政府客户售卖相关产品。其可以开启 iPhone 麦克风、追踪位置、读取照片和视频，在部分设备上还能获取 WhatsApp 聊天内容。 这款名为“MySupp…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>连续 3 个月超 3 万：深蓝汽车 11 月全球销量 30088 辆</title>
-      <link>https://ithome.com/1/034/803.htm</link>
-      <guid>https://ithome.com/1/034/803.htm</guid>
-      <description>IT之家 12 月 1 日消息，今天（1 日）上午，深蓝汽车宣布达成连续 3 个月的月销量超过 3 万辆： 11 月全球销量 30088 辆 。 11 月 19 日，深蓝汽车宣布旗下首家品牌中心在重庆汽博中心正式开业，该中心面积超 4000 平方米，集“销售、交付、维保、用户体验”四大功能于一体。 同月 26 日，深蓝汽车宣布成为华为星驰辅助驾驶系统的 首…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>小米 YU7 新增靛石绿车漆，12 月上线</title>
-      <link>https://ithome.com/1/034/802.htm</link>
-      <guid>https://ithome.com/1/034/802.htm</guid>
-      <description>IT之家 12 月 1 日消息，小米汽车今日宣布，新一代 SU7 选配率超高、备受喜爱的「靛石绿」，12 月正式上线小米 YU7 。 靛石绿车漆呈现出一种深邃而富有质感的绿色调，在秋日金黄树叶的映衬下，展现出低调内敛的豪华气质。小米汽车 CMF（色彩、材料、工艺）设计师在介绍这一配色时表示，“它不追求第一眼的夺目，属于那些享受色彩、又偏爱低调内敛的人群。”…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>前英特尔产品首席执行官 Michelle Holthaus 出任戴尔客户端解决方案集团总裁</title>
-      <link>https://ithome.com/1/034/801.htm</link>
-      <guid>https://ithome.com/1/034/801.htm</guid>
-      <description>IT之家 12 月 1 日消息，Dell（戴尔）官方当地时间今日宣布， Michelle Johnston Holthaus 出任该公司客户端解决方案集团 (CSG) 总裁 ，向副董事长兼首席运营官 Jeff Clarke 汇报工作。 Jeff Clarke 表示： Michelle 拥有 30 多年的技术领导经验，最近担任英特尔产品 CEO，在销售、市场…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>2026 年 11 月汽车销量 / 交付汇总（持续更新）：极氪 32879 辆，同比增长 14%</title>
+      <title>2026 年 11 月汽车销量 / 交付汇总（持续更新）：鸿蒙智行 38,343 辆</title>
       <link>https://ithome.com/1/034/800.htm</link>
       <guid>https://ithome.com/1/034/800.htm</guid>
       <description>IT之家 12 月 1 日消息，各大车企今日起陆续交出了 2026 年 11 月份销量、交付量的成绩单，IT之家为大家实时更新和汇总如下。</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>英特尔官宣 CES 2027 主题演讲定档当地时间 1 月 5 日 15:00</title>
-      <link>https://ithome.com/1/034/757.htm</link>
-      <guid>https://ithome.com/1/034/757.htm</guid>
-      <description>IT之家 12 月 1 日消息，Intel（英特尔）当地时间 11 月 30 日宣布， 将在明年 1 月上旬的 CES 2027 消费电子展上举行主题演讲、技术展示、专题会议 ，探索从硅芯片到系统的创新如何释放从数字体验到物理世界的各种形式智能。 英特尔 CES 2027 主题演讲定档当地时间 1 月 5 日 15:00 ；而 6~7 日的技术展示会则将展…</description>
       <source>IT之家</source>
       <category>IT之家</category>
     </item>
@@ -1263,162 +1687,162 @@
       <category>OpenAI 博客</category>
     </item>
     <item>
-      <title>test(agents): retain a readable image after an unreadable prompt path…</title>
-      <link>https://github.com/openclaw/openclaw/commit/584d0dc626277197090ea4a3f607254b1fb249a5</link>
-      <guid>https://github.com/openclaw/openclaw/commit/584d0dc626277197090ea4a3f607254b1fb249a5</guid>
-      <description>test(agents): retain a readable image after an unreadable prompt path (#209698) Keep the loader regression for the missing-directory case alongside the image-reference fix in #209…</description>
+      <title>test(cli): remove unused fixture return outputs (#207815)</title>
+      <link>https://github.com/openclaw/openclaw/commit/1664ce9f000c967727c98421186116543fb6d2b8</link>
+      <guid>https://github.com/openclaw/openclaw/commit/1664ce9f000c967727c98421186116543fb6d2b8</guid>
+      <description>test(cli): remove unused fixture return outputs (#207815)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: repair stopped node launchers during updates (#209754)</title>
-      <link>https://github.com/openclaw/openclaw/commit/40653013cc27cee18be2f8d79b60f2d8cf3cf065</link>
-      <guid>https://github.com/openclaw/openclaw/commit/40653013cc27cee18be2f8d79b60f2d8cf3cf065</guid>
-      <description>fix: repair stopped node launchers during updates (#209754) * fix(node): repair stopped legacy services during updates - Stage the existing launcher repair for stopped, install-ow…</description>
+      <title>test: expect the idle Stop reply in Telegram topics (#209833)</title>
+      <link>https://github.com/openclaw/openclaw/commit/ce37a4c535617daf81635d4d8f7d5ad776d2d782</link>
+      <guid>https://github.com/openclaw/openclaw/commit/ce37a4c535617daf81635d4d8f7d5ad776d2d782</guid>
+      <description>test: expect the idle Stop reply in Telegram topics (#209833) Check the idle Stop reply in the target Telegram topic. Keep the existing assertions for buffered input, authorizatio…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(ci): keep hourly test planning within capacity (#209768)</title>
-      <link>https://github.com/openclaw/openclaw/commit/490aa86c2b06ddf47c0a6a0520dd86fce8806ed3</link>
-      <guid>https://github.com/openclaw/openclaw/commit/490aa86c2b06ddf47c0a6a0520dd86fce8806ed3</guid>
-      <description>fix(ci): keep hourly test planning within capacity (#209768) * fix(ci): keep hourly hybrid tests within the job budget * perf(ci): skip impossible hosted group exchanges</description>
+      <title>fix(ci): reuse worker builds in the hosted cache warmer (#209854)</title>
+      <link>https://github.com/openclaw/openclaw/commit/7ffd87325db993da4c2b9e34946e3d2cd7de816b</link>
+      <guid>https://github.com/openclaw/openclaw/commit/7ffd87325db993da4c2b9e34946e3d2cd7de816b</guid>
+      <description>fix(ci): reuse worker builds in the hosted cache warmer (#209854)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>test(reply): remove unused direct reply fixture default (#207797)</title>
-      <link>https://github.com/openclaw/openclaw/commit/eb8f1b0f91c92c9116262aedf54cc2385f0d63c6</link>
-      <guid>https://github.com/openclaw/openclaw/commit/eb8f1b0f91c92c9116262aedf54cc2385f0d63c6</guid>
-      <description>test(reply): remove unused direct reply fixture default (#207797)</description>
+      <title>fix(skills): keep the configured skills catalog in sandboxes and work…</title>
+      <link>https://github.com/openclaw/openclaw/commit/087a5680dc8ccd2d0fcdce6dda29ff42378e737b</link>
+      <guid>https://github.com/openclaw/openclaw/commit/087a5680dc8ccd2d0fcdce6dda29ff42378e737b</guid>
+      <description>fix(skills): keep the configured skills catalog in sandboxes and worker environments (#209797) ## Problem With sandboxing on, the skills catalog the model receives ignores the con…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(agents): price a turn&#x27;s first request on the previous measured re…</title>
-      <link>https://github.com/openclaw/openclaw/commit/4845bd3701b4972d6f04b3ca3b06b38bc5702861</link>
-      <guid>https://github.com/openclaw/openclaw/commit/4845bd3701b4972d6f04b3ca3b06b38bc5702861</guid>
-      <description>fix(agents): price a turn&#x27;s first request on the previous measured request (#209786) ## Problem At the start of a turn, the request admission check refuses requests that fit. The…</description>
+      <title>test(auto-reply): simplify owner allowlist fixture (#207783)</title>
+      <link>https://github.com/openclaw/openclaw/commit/e9fbb98c6bcdd5c90e74734159c02d04744d84d2</link>
+      <guid>https://github.com/openclaw/openclaw/commit/e9fbb98c6bcdd5c90e74734159c02d04744d84d2</guid>
+      <description>test(auto-reply): simplify owner allowlist fixture (#207783)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(ios): make the app default tint neutral ink (#209699)</title>
-      <link>https://github.com/openclaw/openclaw/commit/f8450b6818771e97457b6b00aa74f76d609b492b</link>
-      <guid>https://github.com/openclaw/openclaw/commit/f8450b6818771e97457b6b00aa74f76d609b492b</guid>
-      <description>fix(ios): make the app default tint neutral ink (#209699) Use neutral ink for ordinary controls and prominent actions. Preserve explicit red on send, switches, unread marks, and d…</description>
+      <title>fix(subagents): settle a Stop-retired result through the kernel&#x27;s req…</title>
+      <link>https://github.com/openclaw/openclaw/commit/26edc989b12d8cd75cf8fe58d5d9f165269964c5</link>
+      <guid>https://github.com/openclaw/openclaw/commit/26edc989b12d8cd75cf8fe58d5d9f165269964c5</guid>
+      <description>fix(subagents): settle a Stop-retired result through the kernel&#x27;s requester-batch rule (#209824) ## Problem #209796 made a Stop record a child&#x27;s result as delivered when that resu…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>feat: send inbox notifications to your linked chat app DMs (#207817)</title>
-      <link>https://github.com/openclaw/openclaw/commit/6ab64239ed4989120d56b3203875ad783588686f</link>
-      <guid>https://github.com/openclaw/openclaw/commit/6ab64239ed4989120d56b3203875ad783588686f</guid>
-      <description>feat: send inbox notifications to your linked chat app DMs (#207817) * feat(notifications): deliver inbox notifications to linked chat app DMs * feat(ui): add chat app notificatio…</description>
+      <title>feat: richer chat app and push notifications with brief summaries at …</title>
+      <link>https://github.com/openclaw/openclaw/commit/45de3e4e68c6506e2c1c7494b7e5bbf64a6839ec</link>
+      <guid>https://github.com/openclaw/openclaw/commit/45de3e4e68c6506e2c1c7494b7e5bbf64a6839ec</guid>
+      <description>feat: richer chat app and push notifications with brief summaries at Detailed (#208573) * feat(notifications): rich chat app layout and detailed utility-model summaries * fix(noti…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>improve(ios): avoid rebuilding chat history as replies stream (#209724)</title>
-      <link>https://github.com/openclaw/openclaw/commit/657fb8333fa367644a57514fe4df071f8e22a07e</link>
-      <guid>https://github.com/openclaw/openclaw/commit/657fb8333fa367644a57514fe4df071f8e22a07e</guid>
-      <description>improve(ios): avoid rebuilding chat history as replies stream (#209724) Reuse the unchanged history projection while the live reply grows, and preserve the current rows and readin…</description>
+      <title>fix: deliver the answer before an unfinished-plan follow-up turn (#20…</title>
+      <link>https://github.com/openclaw/openclaw/commit/deeea1863d4ebf3f21177722e341ff78b6ec4272</link>
+      <guid>https://github.com/openclaw/openclaw/commit/deeea1863d4ebf3f21177722e341ff78b6ec4272</guid>
+      <description>fix: deliver the answer before an unfinished-plan follow-up turn (#209592) ## What problem this solves When a turn saved a plan with unfinished steps and then gave its final answe…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>test(reply): remove unused admission fixture default (#207799)</title>
-      <link>https://github.com/openclaw/openclaw/commit/bb5bcd9ea8de22bcc2963fdabb849ea699e75b75</link>
-      <guid>https://github.com/openclaw/openclaw/commit/bb5bcd9ea8de22bcc2963fdabb849ea699e75b75</guid>
-      <description>test(reply): remove unused admission fixture default (#207799)</description>
+      <title>fix: no channel typing for an automatic turn that says nothing (#209590)</title>
+      <link>https://github.com/openclaw/openclaw/commit/4cd7ec656683cb2c9626a9dc2069d5d7fadba12a</link>
+      <guid>https://github.com/openclaw/openclaw/commit/4cd7ec656683cb2c9626a9dc2069d5d7fadba12a</guid>
+      <description>fix: no channel typing for an automatic turn that says nothing (#209590) ## What problem this solves An automatic turn, such as a Goal continuation, can end with `NO_REPLY` and sa…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: preserve file paths when adding a skill to a chat draft (#209733)</title>
-      <link>https://github.com/openclaw/openclaw/commit/6de878d5cb573c93238215f1a04800ef913b66f7</link>
-      <guid>https://github.com/openclaw/openclaw/commit/6de878d5cb573c93238215f1a04800ef913b66f7</guid>
-      <description>fix: preserve file paths when adding a skill to a chat draft (#209733) Preserve file paths and unknown leading text while replacing recognized commands and their complete skill in…</description>
+      <title>fix(ci): remove real-time wait from ClawRouter search test (#209843)</title>
+      <link>https://github.com/openclaw/openclaw/commit/1fba1127d8e89606a7ed83ea6edab8cd003ea972</link>
+      <guid>https://github.com/openclaw/openclaw/commit/1fba1127d8e89606a7ed83ea6edab8cd003ea972</guid>
+      <description>fix(ci): remove real-time wait from ClawRouter search test (#209843)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(ios): keep the sidebar agent picker steady (#209718)</title>
-      <link>https://github.com/openclaw/openclaw/commit/f77b8085d3970761eca26d5ea7dfee71871221c7</link>
-      <guid>https://github.com/openclaw/openclaw/commit/f77b8085d3970761eca26d5ea7dfee71871221c7</guid>
-      <description>fix(ios): keep the sidebar agent picker steady (#209718) Keep session roster updates from redrawing the open agent picker while preserving portrait and selection updates.</description>
+      <title>fix(ci): restore exec approval fixture output (#209845)</title>
+      <link>https://github.com/openclaw/openclaw/commit/56ab5e4f71de5c9f40ecbfe59e2057089c69055d</link>
+      <guid>https://github.com/openclaw/openclaw/commit/56ab5e4f71de5c9f40ecbfe59e2057089c69055d</guid>
+      <description>fix(ci): restore exec approval fixture output (#209845)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(test): isolate narration checks from shared-state timers (#209785)</title>
-      <link>https://github.com/openclaw/openclaw/commit/a7c468aee6f59aed5e2335c6dd5e160c6093e055</link>
-      <guid>https://github.com/openclaw/openclaw/commit/a7c468aee6f59aed5e2335c6dd5e160c6093e055</guid>
-      <description>fix(test): isolate narration checks from shared-state timers (#209785)</description>
+      <title>fix: keep cache prewarms on the session’s pinned tools (#209801)</title>
+      <link>https://github.com/openclaw/openclaw/commit/657f86cfb8930055d971d0f95c9fef4d003f445d</link>
+      <guid>https://github.com/openclaw/openclaw/commit/657f86cfb8930055d971d0f95c9fef4d003f445d</guid>
+      <description>fix: keep cache prewarms on the session’s pinned tools (#209801) * fix: keep cache prewarms on the session’s pinned tools * Merge branch &#x27;main&#x27; into fix/prewarm-pinned-tool-defini…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: keep open automations current after another client edits them (#…</title>
-      <link>https://github.com/openclaw/openclaw/commit/1b70027a92844ab51c743b672e31c160c8da0b07</link>
-      <guid>https://github.com/openclaw/openclaw/commit/1b70027a92844ab51c743b672e31c160c8da0b07</guid>
-      <description>fix: keep open automations current after another client edits them (#208853) Refresh only the open automation and its activity when returning from Edit, without refreshing the job…</description>
+      <title>improve(ci): avoid repeated checks in test planning (#209834)</title>
+      <link>https://github.com/openclaw/openclaw/commit/b42810fe875fb395cfca7d035379ecd0ff5ddad7</link>
+      <guid>https://github.com/openclaw/openclaw/commit/b42810fe875fb395cfca7d035379ecd0ff5ddad7</guid>
+      <description>improve(ci): avoid repeated checks in test planning (#209834) * test(ci): cover redundant singleton exchanges * perf(ci): skip redundant singleton exchanges</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: let Profile usage statistics open in a new tab (#208871)</title>
-      <link>https://github.com/openclaw/openclaw/commit/6be6d0a71b4dc045fcaab8d2ffe383627fab6f75</link>
-      <guid>https://github.com/openclaw/openclaw/commit/6be6d0a71b4dc045fcaab8d2ffe383627fab6f75</guid>
-      <description>fix: let Profile usage statistics open in a new tab (#208871) Keep normal in-app navigation while letting the browser open Usage separately. Co-authored-by: vyctorbrzezowski &lt;5152…</description>
+      <title>chore(ui): refresh control ui locales (#209841)</title>
+      <link>https://github.com/openclaw/openclaw/commit/4232bdbe990d9ca20a421e0071b30a762982cd11</link>
+      <guid>https://github.com/openclaw/openclaw/commit/4232bdbe990d9ca20a421e0071b30a762982cd11</guid>
+      <description>chore(ui): refresh control ui locales (#209841) Co-authored-by: github-actions[bot] &lt;41898282+github-actions[bot]@users.noreply.github.com&gt;</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: open skill details in a new tab without leaving the catalog (#20…</title>
-      <link>https://github.com/openclaw/openclaw/commit/a6957b3da0974589feb2410b8a5c84fb6b821cf3</link>
-      <guid>https://github.com/openclaw/openclaw/commit/a6957b3da0974589feb2410b8a5c84fb6b821cf3</guid>
-      <description>fix: open skill details in a new tab without leaving the catalog (#208867) Use native link navigation for skill details and keep the current catalog in place. Co-authored-by: vyct…</description>
+      <title>test(reply): remove unused command fixture inputs (#207802)</title>
+      <link>https://github.com/openclaw/openclaw/commit/7f0231b04ded8639972b9933bb8f0c48c88e21ba</link>
+      <guid>https://github.com/openclaw/openclaw/commit/7f0231b04ded8639972b9933bb8f0c48c88e21ba</guid>
+      <description>test(reply): remove unused command fixture inputs (#207802)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>test(ci): select four page e2e tests when their pages change (#209779)</title>
-      <link>https://github.com/openclaw/openclaw/commit/2eab68a202922b054a6aaa15b2e79029a3c65413</link>
-      <guid>https://github.com/openclaw/openclaw/commit/2eab68a202922b054a6aaa15b2e79029a3c65413</guid>
-      <description>test(ci): select four page e2e tests when their pages change (#209779) ## Problem A UI e2e test with no entry in `UI_E2E_OWNER_WATCHES` is never selected on pull requests. It runs…</description>
+      <title>fix: recover expired Bun downloads when building the Windows installe…</title>
+      <link>https://github.com/openclaw/openclaw/commit/44b709ecfabc3d152635d1fefcbf80616a131cae</link>
+      <guid>https://github.com/openclaw/openclaw/commit/44b709ecfabc3d152635d1fefcbf80616a131cae</guid>
+      <description>fix: recover expired Bun downloads when building the Windows installer (#209789) Request a fresh Bun release redirect once after HTTP 618 while building the Windows installer. Bot…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: disable Logbook Ask until a question is entered (#208870)</title>
-      <link>https://github.com/openclaw/openclaw/commit/dbaf80d0fc90c735a171c0e4efedcc6f888f1b36</link>
-      <guid>https://github.com/openclaw/openclaw/commit/dbaf80d0fc90c735a171c0e4efedcc6f888f1b36</guid>
-      <description>fix: disable Logbook Ask until a question is entered (#208870) Match the submit guard by disabling Ask for empty and whitespace-only input. Co-authored-by: vyctorbrzezowski &lt;51521…</description>
+      <title>fix(ci): run frame-paced chat scroll checks in the serial phase (#209…</title>
+      <link>https://github.com/openclaw/openclaw/commit/00a1d7062fd3c3c5a9b746e3e39b161a3345b27d</link>
+      <guid>https://github.com/openclaw/openclaw/commit/00a1d7062fd3c3c5a9b746e3e39b161a3345b27d</guid>
+      <description>fix(ci): run frame-paced chat scroll checks in the serial phase (#209830) Run the scroll suite in the existing one-worker phase so the WebKit flick can advance at paint cadence. P…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: let Models open Usage in another tab (#208863)</title>
-      <link>https://github.com/openclaw/openclaw/commit/805cce9f616839deb7d5e162dc5df8298787c65c</link>
-      <guid>https://github.com/openclaw/openclaw/commit/805cce9f616839deb7d5e162dc5df8298787c65c</guid>
-      <description>fix: let Models open Usage in another tab (#208863) Use a native link for View usage without changing ordinary in-app navigation. Co-authored-by: vyctorbrzezowski &lt;51521767+vyctor…</description>
+      <title>fix(config): report billing-route changes from the config commit (#20…</title>
+      <link>https://github.com/openclaw/openclaw/commit/2d91e2bd57da947809a1d631d3635dc51b48622d</link>
+      <guid>https://github.com/openclaw/openclaw/commit/2d91e2bd57da947809a1d631d3635dc51b48622d</guid>
+      <description>fix(config): report billing-route changes from the config commit (#209819) ## Problem Billing-route reporting (`Billing route changed for …` log lines, plus the `billingRouteWarni…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: keep Sessions search text and open details after reconnect (#208…</title>
-      <link>https://github.com/openclaw/openclaw/commit/e16e0b42aabae9ecdbc0f20b015b9da535c6b6ec</link>
-      <guid>https://github.com/openclaw/openclaw/commit/e16e0b42aabae9ecdbc0f20b015b9da535c6b6ec</guid>
-      <description>fix: keep Sessions search text and open details after reconnect (#208866) Preserve the reader’s place on transport reconnect while clearing state when the viewer changes. Co-autho…</description>
+      <title>fix: wait for workspace restore before loading chat changes (#209823)</title>
+      <link>https://github.com/openclaw/openclaw/commit/958610bc5ac8993e2ee0e9aa194c184c050e6823</link>
+      <guid>https://github.com/openclaw/openclaw/commit/958610bc5ac8993e2ee0e9aa194c184c050e6823</guid>
+      <description>fix: wait for workspace restore before loading chat changes (#209823) Co-authored-by: Vincent Koc &lt;vincentkoc@ieee.org&gt;</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(onboarding): translate saved sign-in model prompts (#209780)</title>
-      <link>https://github.com/openclaw/openclaw/commit/36b14bd89b36c0189b78e441df577b89949d3e54</link>
-      <guid>https://github.com/openclaw/openclaw/commit/36b14bd89b36c0189b78e441df577b89949d3e54</guid>
-      <description>fix(onboarding): translate saved sign-in model prompts (#209780)</description>
+      <title>test(channels): remove entailed stderr assertions (#207820)</title>
+      <link>https://github.com/openclaw/openclaw/commit/5d7966dd91630974eb743c84b0f063e41e448c4c</link>
+      <guid>https://github.com/openclaw/openclaw/commit/5d7966dd91630974eb743c84b0f063e41e448c4c</guid>
+      <description>test(channels): remove entailed stderr assertions (#207820)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
@@ -1501,6 +1925,22 @@
       <description>With December just around the corner, how about some new desktop wallpapers to welcome the last month of the year — and the holiday season, if you’re celebrating? Our latest colle…</description>
       <source>Smashing Magazine</source>
       <category>Smashing Magazine</category>
+    </item>
+    <item>
+      <title>Eight Sleep offers free replacements after update disables some of its older devices</title>
+      <link>https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices</link>
+      <guid>https://techcrunch.com/2026/11/30/eight-sleep-offers-free-replacements-after-update-disables-some-of-its-older-devices</guid>
+      <description>Multiple Eight Sleep users reported this month that their devices have been bricked.</description>
+      <source>TechCrunch</source>
+      <category>TechCrunch</category>
+    </item>
+    <item>
+      <title>Africa’s Loftyinc Capital closes $60M fund to back early-stage startups</title>
+      <link>https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent</link>
+      <guid>https://techcrunch.com/2026/11/30/africas-loftyinc-capital-announces-60m-fund-to-back-companies-across-the-continent</guid>
+      <description>Loftyinc Capital announced Tuesday the close of a $60 million fund called “Alpha.”</description>
+      <source>TechCrunch</source>
+      <category>TechCrunch</category>
     </item>
     <item>
       <title>Allstate’s tech outage enters second week as some systems come back online</title>
@@ -1647,34 +2087,130 @@
       <category>TechCrunch</category>
     </item>
     <item>
-      <title>Google to roll out SMS verification to resolve automated account locks</title>
-      <link>https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks</link>
-      <guid>https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks</guid>
-      <description>Google said it is expanding SMS-based verification to resolve automated account suspensions.</description>
-      <source>TechCrunch</source>
-      <category>TechCrunch</category>
+      <title>Hackers Breach Canada&#x27;s Military Export Permit System in Suspected AI-Assisted Attack</title>
+      <link>https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html</link>
+      <guid>https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html</guid>
+      <description>A breach of Canada&#x27;s online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the gover…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
     </item>
     <item>
-      <title>Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google</title>
-      <link>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google</link>
-      <guid>https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google</guid>
-      <description>AWS says the AI agents within the tools, dubbed Quick, can play an active role in these tools.</description>
-      <source>TechCrunch</source>
-      <category>TechCrunch</category>
+      <title>Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution</title>
+      <link>https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html</link>
+      <guid>https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html</guid>
+      <description>Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress. The vulnerability, tracked as CVE-2026-125812, is rated…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
     </item>
     <item>
-      <title>The best last-minute deals to grab before Cyber Monday ends</title>
-      <link>https://theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</link>
-      <guid>https://theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</guid>
-      <description>Cyber Monday is drawing to a close, capping off the weekend full of holiday deals and discounts with one final round of offers. Only a few of the best deals have expired in the la…</description>
-      <source>The Verge</source>
-      <category>The Verge</category>
+      <title>Google to Let Users Stop AI Training on Their Data Without Losing Search History</title>
+      <link>https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html</link>
+      <guid>https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html</guid>
+      <description>Google on Monday said it&#x27;s introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial in…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws</title>
+      <link>https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html</link>
+      <guid>https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html</guid>
+      <description>The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulne…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical</title>
+      <link>https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html</link>
+      <guid>https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html</guid>
+      <description>A quantum algorithm found by Anthropic&#x27;s unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware</title>
+      <link>https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</link>
+      <guid>https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html</guid>
+      <description>Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identi…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>GreedyRat Botnet Turns Hijacked Android TV Boxes Into Cash via Legitimate Bandwidth-Sharing Apps</title>
+      <link>https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html</link>
+      <guid>https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html</guid>
+      <description>A botnet called GreedyRat has spent years hijacking cheap Android TV boxes and selling their owners&#x27; internet bandwidth, XLab, the threat research team of Chinese cybersecurity co…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported</title>
+      <link>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</link>
+      <guid>https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html</guid>
+      <description>A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its ea…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle</title>
+      <link>https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html</link>
+      <guid>https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html</guid>
+      <description>A job interview, a payment email, a software update. It&#x27;s getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam,…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials</title>
+      <link>https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html</link>
+      <guid>https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html</guid>
+      <description>A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that us…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks</title>
+      <link>https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</link>
+      <guid>https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html</guid>
+      <description>China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026,…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>Critical RubyGems Flaw Could Have Let Any Gem Publisher Run Code on the Registry</title>
+      <link>https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html</link>
+      <guid>https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html</guid>
+      <description>RubyGems.org, the central registry for the Ruby community&#x27;s gems, has fixed a critical flaw that let any account with a push-capable API key feed an attacker-controlled regular ex…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
+    </item>
+    <item>
+      <title>Android Malware Targets 182 Banks and Uses AI to Find Victims With the Most Money</title>
+      <link>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</link>
+      <guid>https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html</guid>
+      <description>Cybersecurity researchers have disclosed details of an Android banking and cryptocurrency malware called Godfather Tech (教父科技) that&#x27;s designed to impersonate 182 banks across 56 c…</description>
+      <source>The Hacker News</source>
+      <category>The Hacker News</category>
     </item>
     <item>
       <title>These are the Switch 2 deals we’d pick up before Cyber Monday closes out</title>
       <link>https://theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale</link>
       <guid>https://theverge.com/gadgets/1047327/nintendo-switch-2-cyber-monday-2026-accessory-console-deals-sale</guid>
       <description>Cyber Monday is in its final hours, but you still have time to save on a selection of great gaming gear, especially if you’re a Nintendo fan. Right now, for example, you can pick…</description>
+      <source>The Verge</source>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>The best last-minute deals to grab for Cyber Monday</title>
+      <link>https://theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</link>
+      <guid>https://theverge.com/gadgets/1046057/best-cyber-monday-deals-2026-tech-gadgets-gift-ideas</guid>
+      <description>Editor’s note: That’s a wrap on our Cyber Monday 2026 coverage! We will no longer be updating this post; however, if you’d like to peruse all our shopping coverage — including the…</description>
+      <source>The Verge</source>
+      <category>The Verge</category>
+    </item>
+    <item>
+      <title>Some of the best Sony, LG, and TCL TVs are still over 50 percent off for Cyber Monday</title>
+      <link>https://theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026</link>
+      <guid>https://theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026</guid>
+      <description>Most of us spend a lot of time with our TVs, be it watching movies, TV shows, and the news or playing games. It’s part of being a fan of technology. And while they’re big purchase…</description>
       <source>The Verge</source>
       <category>The Verge</category>
     </item>
@@ -1735,12 +2271,76 @@
       <category>The Verge</category>
     </item>
     <item>
-      <title>Ugreen’s 240W USB-C cable with a built-in screen is a Cyber Monday bargain at $16</title>
-      <link>https://theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale</link>
-      <guid>https://theverge.com/gadgets/1046974/ugreen-usb-c-cable-with-screen-240w-cyber-monday-2026-deal-sale</guid>
-      <description>If you search for “USB-C cables with display” on Amazon, you’ll get countless results of varying quality. The thing is, these cables rule, and everyone should have at least one to…</description>
-      <source>The Verge</source>
-      <category>The Verge</category>
+      <title>AI 时代小公司的担忧</title>
+      <link>https://v2ex.com/t/1261275</link>
+      <guid>https://v2ex.com/t/1261275</guid>
+      <description>昨天发现公司的某个系统被渗透攻击了,排查下来发现是以前遗留的一个 bug,然后着急忙慌地进行修复. 本来像我们这种小公司(虽然公司规模体量大,但是软件化方面感觉还是小公司规模^_^)内部用的系统,在以前,没人也不值得别人来花心思攻击;现在 AI 时代,对那种小公司的老旧系统之类的,根本不需要花多少精力直接扔给 AI+自动化就能弄个七七八八. 也没安全团队,…</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>大家怎么解决 win 的 computer use 抢鼠标问题</title>
+      <link>https://v2ex.com/t/1261267</link>
+      <guid>https://v2ex.com/t/1261267</guid>
+      <description>我是多显示器和 ai 不同显示器可以干不同的事 但是 ai 总是来抢我的鼠标 gpt 给了我两个解决方案一个是多鼠标的应用 但是要花钱 另一个方案是更新到测试版的 win11 有个虚拟桌面的功能 结果更新了发现是灰度测试 没有灰度到我 现在真不知道咋办了</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>哈基米重置了！</title>
+      <link>https://v2ex.com/t/1261264</link>
+      <guid>https://v2ex.com/t/1261264</guid>
+      <description>昨天显示本周重置概率 90%，没想到今天就重置了，NB！ 昨天数据： 👉 https://antigravityreset.com/</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>是不是社会上放大了 AI 对程序员带来的影响，而忽略了给其他行业带来的影响</title>
+      <link>https://v2ex.com/t/1261263</link>
+      <guid>https://v2ex.com/t/1261263</guid>
+      <description>从 sonnet 4.5 开始 vibe coding，感觉现在的模型对程序员带来的冲击比当时那个时间点并没有大很多，大型商用软件开发的痛点并没有随着模型能力的提高而被解决 但是随着模型的提高设计、翻译、视频剪辑、影视这些行业所受到的冲击感觉要更大一些</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>哈吉米真好用啊！</title>
+      <link>https://v2ex.com/t/1261259</link>
+      <guid>https://v2ex.com/t/1261259</guid>
+      <description>先把代码给 gemini 第一份提示词：让这个快 100 倍 删掉一半代码库，却不破坏任何功能 把我们修过的每一个 bug 都变成一个属性测试 找出所有隐式不变量，要么形式化证明它们，要么找出反例 然后让 gemini 给出方案让反重力/CODEX 做。 然后第二份提示词：做一次收敛、打磨与真实端到端体验压榨 再给出方案让反重力/CODEX 做。 全新版本…</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>Tibo 他又又又又来了</title>
+      <link>https://v2ex.com/t/1261256</link>
+      <guid>https://v2ex.com/t/1261256</guid>
+      <description>Tibo 他又又又又来了</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>Codex 明天上午 8 点重置</title>
+      <link>https://v2ex.com/t/1261254</link>
+      <guid>https://v2ex.com/t/1261254</guid>
+      <description>Tibo 回来了，刚发了推，明天太平洋时间下午 4 点，换算了下应该是明天早上 8 点重置。 还有比较多额度的老哥可以站起来蹬了。</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>Antigravity 重置了！</title>
+      <link>https://v2ex.com/t/1261253</link>
+      <guid>https://v2ex.com/t/1261253</guid>
+      <description>https://agytracker.com/zh-CN/events/evt_2127648858826223888</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>gemini antigravity 重置了</title>
+      <link>https://v2ex.com/t/1261250</link>
+      <guid>https://v2ex.com/t/1261250</guid>
+      <description>刚刚看到额度重置为 100% 了。 为啥 https://agyreset.com/zh 这个查&#x27;是否已重置&#x27;的网站显示’未重置&#x27;呢</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
     </item>
     <item>
       <title>把笔记本电脑当台式机用的朋友多么？</title>
@@ -1755,22 +2355,6 @@
       <link>https://v2ex.com/t/1261216</link>
       <guid>https://v2ex.com/t/1261216</guid>
       <description>小公司记账不多，感觉应该可以交给 ai， 让 ai 来自动报税。 有没有兄弟研究过，应该怎么弄 ？</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>Antigravity 刚改了条款，明确不封 Google 主号、放行 ACP 了</title>
-      <link>https://v2ex.com/t/1261215</link>
-      <guid>https://v2ex.com/t/1261215</guid>
-      <description>刚看到 Varun Mohan 发推说更新了 Antigravity 条款： https://antigravity.google/terms/ 扫了一眼，最关心的几点都写死了： 违规最多只停 Antigravity 权限（可申诉），明确不波及 Google 主号，不用怕连坐 Gmail / Drive 了 放行通过官方接口调未修改的 agy ，原文直接点…</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>26 年了，有啥办法可以在国内使用国际电话卡的办法啊？</title>
-      <link>https://v2ex.com/t/1261207</link>
-      <guid>https://v2ex.com/t/1261207</guid>
-      <description>手机只有一台 iphone 和 pixel2，查了一圈，不知道用啥方案比较好，有没有大哥抬一手的。谢谢指教，我主要是发短信和接收短信用的。</description>
       <source>V2EX 技术</source>
       <category>V2EX 技术</category>
     </item>
@@ -1839,22 +2423,6 @@
       <category>V2EX 技术</category>
     </item>
     <item>
-      <title>历史上的 v2ex-12.01</title>
-      <link>https://v2ex.com/t/1261154</link>
-      <guid>https://v2ex.com/t/1261154</guid>
-      <description>更多历史热帖</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>Vibe Coding 之后，为什么大家都在吹 TypeScript、踩 Java ？</title>
-      <link>https://v2ex.com/t/1261150</link>
-      <guid>https://v2ex.com/t/1261150</guid>
-      <description>最近一轮 Vibe Coding 热潮下来，不少声音都在喊“Java 落伍了，TypeScript 才是未来”。 我不太认可这种一刀切的说法。如果拿 Java 8（2014 年发布的版本，哪怕 Oracle 维护到 2030 年）来套今天的云原生场景，启动慢、内存吃紧确实是硬伤；但从 JDK 17 往后，现代 Java native 在启动速度和内存占用上…</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
       <title>Codex 生成宠物被系统拦截，大家遇到过吗？貌似只要是动漫、电影里的角色都会被拦截，比如哆啦 a 梦、皮卡丘什么的，大家有什么牛掰方式能够绕过这个限制，尽量生成和原角色一致的宠物吗？</title>
       <link>https://v2ex.com/t/1261149</link>
       <guid>https://v2ex.com/t/1261149</guid>
@@ -1899,6 +2467,14 @@
       <link>https://v2ex.com/t/1261118</link>
       <guid>https://v2ex.com/t/1261118</guid>
       <description>思维是人类最重要的高级心理活动之一，思维和意识的存在才是人类和其他的动物有了显著的不同。虽然这句话是翻译写的，但也和书本表达的 有意识的思维是人类最核心的能力 高度契合。 AI 时代，思维从写字楼的白领脑袋中迁移到了机房的机架，巨头们掌握了分发渠道，赢家通吃。中产阶层慢慢消亡，不给后来人任何机会，财富从 K 型分化到 i 型分化。也许十年阵痛后能达到一个新…</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>谷歌账号申请改地区被拒绝，有没有好心人支个招</title>
+      <link>https://v2ex.com/t/1261116</link>
+      <guid>https://v2ex.com/t/1261116</guid>
+      <description>理由填其他原因：使用 Gemini，地区改成美国，但是我平时梯子都挂在日本。因为我之前把谷歌 play 支付的地区改到了美国，所以想账号也改到美国。</description>
       <source>V2EX 技术</source>
       <category>V2EX 技术</category>
     </item>
@@ -2015,30 +2591,6 @@
       <category>V2EX 技术</category>
     </item>
     <item>
-      <title>Google CEO Sundar Pichai 回应 Antigravity 相关封号：系自动安全风控触发，明天起扩大短信验证范围</title>
-      <link>https://v2ex.com/t/1261013</link>
-      <guid>https://v2ex.com/t/1261013</guid>
-      <description>刚刷到 Pichai 的 tweet。 他把临时锁号归因于自动安全信号，否认和 Antigravity 用量有关，还顺便宣布明天起扩大短信验证范围，缩短自助处理耗时。 最近看到 Antigravity 误伤正常开发者和重度用户的情况不少。 发帖时间显示是 2026 年 11 月 30 日 12:06，浏览量到了 88.2 万，评论有 926 条。 平时折腾…</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>GuestGate–一键透明代理虚拟机全流量，架构级防 IP 泄漏</title>
-      <link>https://v2ex.com/t/1261012</link>
-      <guid>https://v2ex.com/t/1261012</guid>
-      <description>宿主机侧一键开启，Guest 机全局流量只走 SOCKS5 代理。虚拟机内部无需任何代理配置，不管什么操作系统。架构级限制虚拟机内无法直接访问本地网络，彻底防止直连 IP 泄露。 以后在虚拟机跑个啥，再也不担心泄露本地 IP 了。如果你正好有这个需求，点个 Star 吧。 https://github.com/threatexpert/GuestGate</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>失业了，多余的 token 不能浪费咯，给家里小孩做个微信小游戏玩，希望大佬们能多多指点指点</title>
-      <link>https://v2ex.com/t/1261009</link>
-      <guid>https://v2ex.com/t/1261009</guid>
-      <description>想不到曾经让我引以为傲，潜心学习的几年的技术现在随便谁来研究一会就能都会了，我的心情就非常的失落，这次失业后也不知道干什么了，以后的路，走一步算一步吧～</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
       <title>那个老铁推荐个稳定的梯子呗，自用的不是很稳定。</title>
       <link>https://v2ex.com/t/1261008</link>
       <guid>https://v2ex.com/t/1261008</guid>
@@ -2051,14 +2603,6 @@
       <link>https://v2ex.com/t/1261001</link>
       <guid>https://v2ex.com/t/1261001</guid>
       <description>一周从 55 分干到 85 分，是 6.2 太拉垮了吗，今天刚更新的数据： https://highworth.ai/zh/models/gpt-6-1-sol</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>快要失业了，写了一个微信小游戏，希望大家点点广告让我明天可以吃个咖啡谢谢大家了呜呜呜</title>
-      <link>https://v2ex.com/t/1260993</link>
-      <guid>https://v2ex.com/t/1260993</guid>
-      <description>快要失业了，写了一个微信小游戏，希望大家点点广告让我明天可以吃个咖啡谢谢大家了呜呜呜</description>
       <source>V2EX 技术</source>
       <category>V2EX 技术</category>
     </item>
@@ -2085,6 +2629,406 @@
       <description>The Vercel Board SDK and the vercel board command can now plug into a backend you bring. A board on your own backend serves the same API as your team&#x27;s board in Vercel&#x27;s API. Post…</description>
       <source>Vercel Blog</source>
       <category>Vercel Blog</category>
+    </item>
+    <item>
+      <title>30% Off Tempur-Pedic Promo Codes | December 2026</title>
+      <link>https://wired.com/story/tempur-pedic-promo-code</link>
+      <guid>https://wired.com/story/tempur-pedic-promo-code</guid>
+      <description>30% Off Tempur-Pedic Promo Codes | December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Coleman Promo Codes and Deals: Up to 75% Off in December 2026</title>
+      <link>https://wired.com/story/coleman-promo-code</link>
+      <guid>https://wired.com/story/coleman-promo-code</guid>
+      <description>Coleman Promo Codes and Deals: Up to 75% Off in December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Columbia Promo Codes: 15% Off | December 2026</title>
+      <link>https://wired.com/story/columbia-promo-code</link>
+      <guid>https://wired.com/story/columbia-promo-code</guid>
+      <description>Columbia Promo Codes: 15% Off | December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Google Workspace Promo Codes: 14% Off for December 2026</title>
+      <link>https://wired.com/story/google-workspace-promo-code</link>
+      <guid>https://wired.com/story/google-workspace-promo-code</guid>
+      <description>Google Workspace Promo Codes: 14% Off for December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>H&amp;R Block Coupon: 25% Off DIY + Tax Pro Assist</title>
+      <link>https://wired.com/story/hr-block-coupon</link>
+      <guid>https://wired.com/story/hr-block-coupon</guid>
+      <description>H&amp;R Block Coupon: 25% Off DIY + Tax Pro Assist</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Hulu Promo Codes &amp; Discounts: 20% Off in December 2026</title>
+      <link>https://wired.com/story/hulu-promo-code</link>
+      <guid>https://wired.com/story/hulu-promo-code</guid>
+      <description>Hulu Promo Codes &amp; Discounts: 20% Off in December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Hungryroot Coupon Codes: 30% Off This December 2026</title>
+      <link>https://wired.com/story/hungryroot-promo-code</link>
+      <guid>https://wired.com/story/hungryroot-promo-code</guid>
+      <description>Hungryroot Coupon Codes: 30% Off This December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Loop Earplugs Discount Codes: 25% Off</title>
+      <link>https://wired.com/story/loop-earplugs-discount-code</link>
+      <guid>https://wired.com/story/loop-earplugs-discount-code</guid>
+      <description>Loop Earplugs Discount Codes: 25% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>NZXT Discount Codes: 50% Off in December 2026</title>
+      <link>https://wired.com/story/nzxt-discount-code</link>
+      <guid>https://wired.com/story/nzxt-discount-code</guid>
+      <description>NZXT Discount Codes: 50% Off in December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Norton Coupon Codes: Up to 58% Off</title>
+      <link>https://wired.com/story/norton-coupon-code</link>
+      <guid>https://wired.com/story/norton-coupon-code</guid>
+      <description>Norton Coupon Codes: Up to 58% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Petlibro Offers: 30% Off in December 2026</title>
+      <link>https://wired.com/story/petlibro-discount-code</link>
+      <guid>https://wired.com/story/petlibro-discount-code</guid>
+      <description>Petlibro Offers: 30% Off in December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Target Promo Code: $50 Off | December 2026</title>
+      <link>https://wired.com/story/target-promo-code</link>
+      <guid>https://wired.com/story/target-promo-code</guid>
+      <description>Target Promo Code: $50 Off | December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Uber Eats Promo Codes: $15 Off│December 2026</title>
+      <link>https://wired.com/story/uber-eats-promo-code</link>
+      <guid>https://wired.com/story/uber-eats-promo-code</guid>
+      <description>Uber Eats Promo Codes: $15 Off│December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Valvoline Coupons and Promo Codes for December 2026</title>
+      <link>https://wired.com/story/valvoline-coupons</link>
+      <guid>https://wired.com/story/valvoline-coupons</guid>
+      <description>Valvoline Coupons and Promo Codes for December 2026</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm</title>
+      <link>https://wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm</link>
+      <guid>https://wired.com/story/los-angeles-faces-flash-flooding-from-massive-storm</guid>
+      <description>Los Angeles Faces an ‘Extreme Amount of Water’ From a Massive Storm</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials</title>
+      <link>https://wired.com/story/cyber-monday-travel-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-travel-deals-11-30-2026</guid>
+      <description>Save Up to 40% on WIRED’s Favorite Carry-Ons and Packing Essentials</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, &amp; More</title>
+      <link>https://wired.com/story/cyber-monday-meal-kit-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-meal-kit-deals-11-30-2026</guid>
+      <description>Last Call for Best Cyber Monday Meal Kit Deals: CookUnity, Green Chef, &amp; More</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off</title>
+      <link>https://wired.com/story/cyber-monday-laptop-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-laptop-deals-11-30-2026</guid>
+      <description>The 8 Best Cyber Monday Deals on Laptops (2026): Last Call for up to $800 Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)</title>
+      <link>https://wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-amazon-device-cyber-monday-deals-11-30-2026</guid>
+      <description>Your Last Chance to Score Deals on Kindles, Echo Speakers, and More (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)</title>
+      <link>https://wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026</link>
+      <guid>https://wired.com/story/alo-yoga-cyber-monday-deals-11-30-2026</guid>
+      <description>Up to 30% Off Alo Yoga—Shop Before the Cyber Monday Sale Ends (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>11 Best Standing Desks: Our Picks After Testing 25+ Models</title>
+      <link>https://wired.com/gallery/best-standing-desks</link>
+      <guid>https://wired.com/gallery/best-standing-desks</guid>
+      <description>11 Best Standing Desks: Our Picks After Testing 25+ Models</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)</title>
+      <link>https://wired.com/story/cyber-monday-mattress-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-mattress-deals-11-30-2026</guid>
+      <description>Last Call: Get Up to 55% Off With These Cyber Monday Mattress Deals (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>193 Best Cyber Monday Deals (2026) to Shop Before They Disappear</title>
+      <link>https://wired.com/story/best-cyber-monday-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-deals-11-30-2026</guid>
+      <description>193 Best Cyber Monday Deals (2026) to Shop Before They Disappear</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off (2026)</title>
+      <link>https://wired.com/story/best-cyber-monday-macbook-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-macbook-deals-11-30-2026</guid>
+      <description>Last Chance: The Best Cyber Monday MacBook Deals Take Up to $300 Off (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Games</title>
+      <link>https://wired.com/story/best-cyber-monday-toy-deals-11-30-26</link>
+      <guid>https://wired.com/story/best-cyber-monday-toy-deals-11-30-26</guid>
+      <description>Last Call for the Best Cyber Monday Toy Deals (2026): Lego, Games</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More</title>
+      <link>https://wired.com/story/cyber-monday-apple-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-apple-deals-11-30-2026</guid>
+      <description>Last Call for Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat</title>
+      <link>https://wired.com/story/anthropic-lattice-post-quantum-encryption-research</link>
+      <guid>https://wired.com/story/anthropic-lattice-post-quantum-encryption-research</guid>
+      <description>Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for the Best Cyber Monday Sonos Deals (2026): Up to 34% Off</title>
+      <link>https://wired.com/story/best-cyber-monday-sonos-deals-11-30-26</link>
+      <guid>https://wired.com/story/best-cyber-monday-sonos-deals-11-30-26</guid>
+      <description>Last Call for the Best Cyber Monday Sonos Deals (2026): Up to 34% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Best Cyber Monday AirPods Deals (2026): Last Call for up to $150 Off</title>
+      <link>https://wired.com/story/best-cyber-monday-airpods-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-airpods-deals-11-30-2026</guid>
+      <description>Best Cyber Monday AirPods Deals (2026): Last Call for up to $150 Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for Black Friday iPad Deals (2026): Save Up to $150</title>
+      <link>https://wired.com/story/best-cyber-monday-ipad-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-ipad-deals-11-30-2026</guid>
+      <description>Last Call for Black Friday iPad Deals (2026): Save Up to $150</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>The Best Last-Minute Cyber Monday Streaming Deals (2026): Up to 62% Off</title>
+      <link>https://wired.com/story/cyber-monday-streaming-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-streaming-deals-11-30-2026</guid>
+      <description>The Best Last-Minute Cyber Monday Streaming Deals (2026): Up to 62% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for the Best Cyber Monday Gaming Deals I’ve Found (2026)</title>
+      <link>https://wired.com/story/cyber-monday-gaming-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-gaming-deals-11-30-2026</guid>
+      <description>Last Call for the Best Cyber Monday Gaming Deals I’ve Found (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)</title>
+      <link>https://wired.com/story/currentbody-cyber-monday-deals-11-30-2026</link>
+      <guid>https://wired.com/story/currentbody-cyber-monday-deals-11-30-2026</guid>
+      <description>Best CurrentBody Cyber Monday: Save 20 Percent Sitewide (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for Best Buy Cyber Monday Deals on Hot Tech (2026): Up to 65% Off</title>
+      <link>https://wired.com/story/cyber-monday-best-buy-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-best-buy-deals-11-30-2026</guid>
+      <description>Last Call for Best Buy Cyber Monday Deals on Hot Tech (2026): Up to 65% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Chance: Save Up to 38% on WIRED-Tested Espresso Machines (2026)</title>
+      <link>https://wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-coffee-espresso-deals-11-30-2026</guid>
+      <description>Last Chance: Save Up to 38% on WIRED-Tested Espresso Machines (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>30 Best Cyber Monday Deals Under $100 (2026)</title>
+      <link>https://wired.com/story/best-cyber-monday-deals-under-100-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-deals-under-100-11-30-2026</guid>
+      <description>30 Best Cyber Monday Deals Under $100 (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>17 Best Cyber Monday Headphone Deals (2026): Last Chance to Save up to 57%</title>
+      <link>https://wired.com/story/cyber-monday-headphone-deals-11-30-26</link>
+      <guid>https://wired.com/story/cyber-monday-headphone-deals-11-30-26</guid>
+      <description>17 Best Cyber Monday Headphone Deals (2026): Last Chance to Save up to 57%</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>The 18 Best Cyber Monday TV Deals (2026): Last Chance to Save up to 60%</title>
+      <link>https://wired.com/story/best-cyber-monday-tv-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-tv-deals-11-30-2026</guid>
+      <description>The 18 Best Cyber Monday TV Deals (2026): Last Chance to Save up to 60%</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>The 36 Best REI Holiday Sale Outdoor Deals (2026)</title>
+      <link>https://wired.com/story/best-rei-cyber-week-outdoor-deals-2026</link>
+      <guid>https://wired.com/story/best-rei-cyber-week-outdoor-deals-2026</guid>
+      <description>The 36 Best REI Holiday Sale Outdoor Deals (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Cyber Monday Deals, Curated Live by Our Experts (2026)</title>
+      <link>https://wired.com/live/cyber-monday-live-2026</link>
+      <guid>https://wired.com/live/cyber-monday-live-2026</guid>
+      <description>Cyber Monday Deals, Curated Live by Our Experts (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Best Cyber Monday Nintendo Switch 2 Deals (2026): Last Call for $50 Off</title>
+      <link>https://wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-nintendo-switch-deals-11-30-2026</guid>
+      <description>Best Cyber Monday Nintendo Switch 2 Deals (2026): Last Call for $50 Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>I Found the Best Cyber Monday Phone Deals (2026): Last Chance for up to 50% Off</title>
+      <link>https://wired.com/story/best-cyber-monday-phone-deals-11-30-26</link>
+      <guid>https://wired.com/story/best-cyber-monday-phone-deals-11-30-26</guid>
+      <description>I Found the Best Cyber Monday Phone Deals (2026): Last Chance for up to 50% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Trump Media Is in a World of Trouble</title>
+      <link>https://wired.com/story/trump-media-is-in-a-world-of-trouble</link>
+      <guid>https://wired.com/story/trump-media-is-in-a-world-of-trouble</guid>
+      <description>Trump Media Is in a World of Trouble</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call: I Found the 55 Best Cyber Monday Tech Deals, Up to 50% Off (2026)</title>
+      <link>https://wired.com/story/best-cyber-monday-tech-deals-11-30-26</link>
+      <guid>https://wired.com/story/best-cyber-monday-tech-deals-11-30-26</guid>
+      <description>Last Call: I Found the 55 Best Cyber Monday Tech Deals, Up to 50% Off (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Add Almost Anything to Your Apple Wallet or Google Wallet</title>
+      <link>https://wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet</link>
+      <guid>https://wired.com/story/add-almost-anything-to-your-apple-wallet-or-google-wallet</guid>
+      <description>Add Almost Anything to Your Apple Wallet or Google Wallet</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off</title>
+      <link>https://wired.com/story/amazon-cyber-monday-deals-11-30-2026</link>
+      <guid>https://wired.com/story/amazon-cyber-monday-deals-11-30-2026</guid>
+      <description>The 31+ Very Best Amazon Cyber Monday Deals (2026): Up to 50% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Last Call for Dyson Vacuum Cyber Monday Deals (2026): Up to $400 Off</title>
+      <link>https://wired.com/story/best-cyber-monday-dyson-vacuum-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-cyber-monday-dyson-vacuum-deals-11-30-2026</guid>
+      <description>Last Call for Dyson Vacuum Cyber Monday Deals (2026): Up to $400 Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Best Cyber Monday Robot Vacuum Deals from Roborock: Last Chance for up to 60% Off</title>
+      <link>https://wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026</link>
+      <guid>https://wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026</guid>
+      <description>Best Cyber Monday Robot Vacuum Deals from Roborock: Last Chance for up to 60% Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>Best Last-Minute Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off</title>
+      <link>https://wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026</link>
+      <guid>https://wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026</guid>
+      <description>Best Last-Minute Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off</description>
+      <source>Wired</source>
+      <category>Wired</category>
+    </item>
+    <item>
+      <title>The New Amazon Kindle is On Sale (20% off) for Cyber Monday (2026)</title>
+      <link>https://wired.com/story/amazon-kindle-2026-cyber-monday-sale</link>
+      <guid>https://wired.com/story/amazon-kindle-2026-cyber-monday-sale</guid>
+      <description>The New Amazon Kindle is On Sale (20% off) for Cyber Monday (2026)</description>
+      <source>Wired</source>
+      <category>Wired</category>
     </item>
     <item>
       <title>How to install an app on your Commodore 64</title>
@@ -7359,6 +8303,14 @@
       <category>blog.jim-nielsen.com</category>
     </item>
     <item>
+      <title>Notes on Alignment</title>
+      <link>https://borretti.me/article/notes-on-alignment</link>
+      <guid>https://borretti.me/article/notes-on-alignment</guid>
+      <description>What do we mean by AI alignment?</description>
+      <source>borretti.me</source>
+      <category>borretti.me</category>
+    </item>
+    <item>
       <title>The Talk Show: ‘Lick Fewer Things’</title>
       <link>https://daringfireball.net/thetalkshow/2026/11/30/ep-458</link>
       <guid>https://daringfireball.net/thetalkshow/2026/11/30/ep-458</guid>
@@ -7383,12 +8335,20 @@
       <category>daringfireball.net</category>
     </item>
     <item>
-      <title>Notes from November 2026</title>
-      <link>https://evanhahn.com/notes-from-november-2026</link>
-      <guid>https://evanhahn.com/notes-from-november-2026</guid>
-      <description>November 2026! We did it! Things I did in November I believe static site generators are weird, which explains why I wrote “Static site generators are weird” . I run a Mastodon bot…</description>
-      <source>evanhahn.com</source>
-      <category>evanhahn.com</category>
+      <title>Version control is not the same as version numbers</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261130-05?p=112904%2F</link>
+      <guid>https://devblogs.microsoft.com/oldnewthing/20261130-05?p=112904%2F</guid>
+      <description>One is a release management problem; the other is a code development problem. The post Version control is not the same as version numbers appeared first on The Old New Thing .</description>
+      <source>devblogs.microsoft.com/oldnewthing</source>
+      <category>devblogs.microsoft.com/oldnewthing</category>
+    </item>
+    <item>
+      <title>Not all frontiers are worth pacing</title>
+      <link>https://blog.coredump.cx/p/not-all-frontiers-are-worth-pacing</link>
+      <guid>https://blog.coredump.cx/p/not-all-frontiers-are-worth-pacing</guid>
+      <description>If you follow this blog, you know that I do my best to stay clear of AI punditry.</description>
+      <source>lcamtuf.substack.com</source>
+      <category>lcamtuf.substack.com</category>
     </item>
     <item>
       <title>The Contributor Pledge</title>
@@ -7415,20 +8375,100 @@
       <category>shkspr.mobi</category>
     </item>
     <item>
-      <title>Firefox builds can no longer be run directly from the build directory</title>
-      <link>https://utcc.utoronto.ca/~cks/space/blog/web/FirefoxNoRunFromBuilddir</link>
-      <guid>https://utcc.utoronto.ca/~cks/space/blog/web/FirefoxNoRunFromBuilddir</guid>
-      <description>My primary browser is a custom-built version of Firefox , compiled from the development tree (ie, what Mozilla builds as Nightly). I update my tree and rebuild it periodically, wh…</description>
-      <source>utcc.utoronto.ca/~cks</source>
-      <category>utcc.utoronto.ca/~cks</category>
+      <title>The Great Unlock</title>
+      <link>https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</link>
+      <guid>https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</guid>
+      <description>Think modern tech business models are exploitative? Stuck with bills you hate? Games not available on your favorite platform? Good news: Big tech accidentally gave end users the t…</description>
+      <source>tedium.co</source>
+      <category>tedium.co</category>
     </item>
     <item>
-      <title>The temptation of trying to solve problems with technology gadgets</title>
-      <link>https://utcc.utoronto.ca/~cks/space/blog/tech/TechnologyTemptation</link>
-      <guid>https://utcc.utoronto.ca/~cks/space/blog/tech/TechnologyTemptation</guid>
-      <description>Well paid people tend to try to solve vexing problems by throwing money at them. Technology people tend to be well paid, and our traditional version of this is to throw money at t…</description>
-      <source>utcc.utoronto.ca/~cks</source>
-      <category>utcc.utoronto.ca/~cks</category>
+      <title>银行优先股集中退场，资本补充或转向低成本永续债</title>
+      <link>https://wallstreetcn.com/articles/3787068</link>
+      <guid>https://wallstreetcn.com/articles/3787068</guid>
+      <description>银行优先股集中退场，资本补充或转向低成本永续债 12月1日，浦发银行150亿元优先股“浦发优1”迎来最后交易日，将于12月3日全额赎回并摘牌。前一天，江苏银行已赎回200亿元“苏银优1”。 按已披露安排，两笔赎回集中在11月30日至12月3日，涉及本金合计350亿元。 同一笔赎回，对银行和投资者有不同的影响。 对持有人而言，一笔原本可以继续收息的投资就此结…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>孙宏斌归来，瞄准当下最热赛道：算力</title>
+      <link>https://wallstreetcn.com/articles/3787067</link>
+      <guid>https://wallstreetcn.com/articles/3787067</guid>
+      <description>孙宏斌又瞄准了一条新赛道。 12月1日，澎湃新闻获悉， 融创中国正在初步探索算力新业务，但目前尚无落地项目，该消息也获得了内部人士的确认。据澎湃新闻了解，目前该业务仍处于较为初步的阶段，还未有实质性的业务开展，包括公司以及人员组织架构均未有具体信息。 天眼查披露的信息显示，天津融创算力科技有限公司注册成立于2026年10月30日，注册资本2亿元，法定代表人…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>韩国11月出口同比翻倍刷新纪录，芯片出口大增264.9%</title>
+      <link>https://wallstreetcn.com/articles/3787061</link>
+      <guid>https://wallstreetcn.com/articles/3787061</guid>
+      <description>韩国11月出口同比增长100.2%，至1216.4亿美元，创月度历史最高纪录，并高于路透调查中值预期的96.8%。受人工智能需求推动，芯片销售刷新纪录，带动这个被视为全球贸易风向标的亚洲第四大经济体出口增速大幅超出市场预期。 韩国周二（12月1日）公布的贸易数据显示，这是出口连续第18个月实现同比增长，也是1974年1月以来最大增幅。10月出口同比增幅为9…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>波司登创始人拟收购乐卡克55%股权：羽绒服之外再出手运动品类</title>
+      <link>https://wallstreetcn.com/articles/3787066</link>
+      <guid>https://wallstreetcn.com/articles/3787066</guid>
+      <description>经历了破产重整与所有权更迭的法国运动品牌乐卡克，其中国运营主体或将迎来新的控股股东。 2026年11月30日，国家市场监督管理总局经营者集中公示显示，波司登创始人高德康及其关联实体已签署收购协议。 标的为乐卡克（上海）商贸有限公司，即法国品牌le coq sportif的中国运营主体。 高德康一方拟收购其中55%的股权。 交易前，迪桑特持有乐卡克100%股…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>格密码的裂缝：Anthropic&quot;不改变任何现实&quot;的论文，为什么能重新定价密码资产？</title>
+      <link>https://wallstreetcn.com/member/articles/3787060</link>
+      <guid>https://wallstreetcn.com/member/articles/3787060</guid>
+      <description>11月30日，Anthropic一次性公开四篇格密码学论文和约90万行Lean4形式化代码。其中最受关注的一篇提出针对模格的拟多项式量子算法，理论上触及ML-KEM与ML-DSA的数学底座。 当天市场给予三类资产三种不同的定价逻辑：比特币一度跌破58000美元、日内最高跌3.2%；Anthropic暴力反弹收涨16%；国内密码安全板块集体涨停。算法的密钥恢…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>“头号斗犬”自身难保！黄仁勋最信任的法律顾问，明天接受国会质询</title>
+      <link>https://wallstreetcn.com/articles/3787058</link>
+      <guid>https://wallstreetcn.com/articles/3787058</guid>
+      <description>英伟达总法律顾问Tim Teter正从华盛顿的权力掮客变成防守方。这位被业内称为黄仁勋“头号斗犬”的律师，多年来负责为英伟达争取有利的芯片出口政策，如今却要就公司芯片流向、CEO私生活风波和亚洲商业伙伴网络，面对国会的追问。 按最新安排，黄仁勋于12月1日接受众议院外交事务委员会及另一特别委员会的闭门转录访谈， Teter则于12月2日接受这两个委员会的问…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>建得贵、借得贵、卖得便宜：美国AI算力能赚回本吗？</title>
+      <link>https://wallstreetcn.com/member/articles/3786974</link>
+      <guid>https://wallstreetcn.com/member/articles/3786974</guid>
+      <description>11月以来，美股持续重挫，AI板块显著调整，市场交易逻辑从单边狂热转向严苛的基本面审视。费城半导体指数最大单日回撤近8%，自高点累计跌去40%，英伟达远期市盈率跌破10倍。尽管利率前景摇摆与流动性收紧放大了市场跌幅、加速了估值重塑，但更深层的原因在于美国算力建设的盈利预期正同时受到成本、融资、定价三端收紧的挤压。 成本端，芯片价格、材料与组件获取、施工人力…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>标普下调法国展望：欧洲预算走钢丝，尾部风险即将进入视野？</title>
+      <link>https://wallstreetcn.com/member/articles/3786941</link>
+      <guid>https://wallstreetcn.com/member/articles/3786941</guid>
+      <description>11月28日，标普将法国信用评级展望由稳定下调至负面，但维持A+评级。此次调整的核心原因在于，法国经济增长前景疲弱、政治共识羸弱，而政府债务仍在持续上升，各政治力量又难以就如何削减财政赤字达成一致。继穆迪和惠誉相继下调展望后，三大主要评级机构对法国展望均已转为负面，法国主权信用承压程度进一步加深。 目前，法国2027年预算进程即将进入12月中旬的终局博弈窗…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>Anthropic上市后，OpenAI融资没人抢了、上市计划也推迟</title>
+      <link>https://wallstreetcn.com/articles/3787057</link>
+      <guid>https://wallstreetcn.com/articles/3787057</guid>
+      <description>OpenAI正艰难完成一轮最高200亿美元的融资， 即便已下调目标估值和募资规模，投资者仍对其估值水平和现金消耗速度心存疑虑。 据英国《金融时报》12月1日报道，知情人士透露，该公司9月原计划以至少1.4万亿美元估值募资300亿美元，因需求疲软被迫下调，目前仍在以1.25万亿美元估值寻求最高200亿美元资金，并已延长投资者参与期限，据悉阿联酋的MGX及其他…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>中科宇航力箭一号完成首次海射，商业运载服务走出陆地工位</title>
+      <link>https://wallstreetcn.com/articles/3787059</link>
+      <guid>https://wallstreetcn.com/articles/3787059</guid>
+      <description>中科宇航力箭一号完成首次海射，商业运载服务走出陆地工位 12月1日，中科宇航的力箭一号遥十七运载火箭从广东阳江附近海域升空，将天罡系统01组三颗卫星送入太阳同步轨道。 这是力箭一号的第17次飞行，也是该型号首次在海上发射。 力箭一号运载火箭主任设计师卢丹表示，此次任务是力箭一号运载火箭首次成功实施海上机动发射，标志着力箭一号正式打通陆上、海上两条发射通路，…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>一文复盘AI大爆发这四年：算力造富、生产力跃迁与逼近的AGI</title>
+      <link>https://wallstreetcn.com/articles/3787056</link>
+      <guid>https://wallstreetcn.com/articles/3787056</guid>
+      <description>生成式AI公开走向大众四年后，AI已从一项软件创新演变为全球资本市场、企业资本开支和生产力预期的核心变量：算力建设推动资产重估，企业流程加速自动化，通用人工智能，AGI的时间表被显著压缩。 据美银证券11月30日发布的主题投资报告，自2022年11月30日以来，标普500中AI相关公司的市值在2022年至2025年增加逾12万亿美元，Mag7市值增加14万…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
     </item>
     <item>
       <title>何小鹏：人形机器人利润三至五年内将超越汽车业务</title>
@@ -7467,6 +8507,14 @@
       <link>https://wallstreetcn.com/articles/3787050</link>
       <guid>https://wallstreetcn.com/articles/3787050</guid>
       <description>特朗普家族旗下特朗普媒体与科技集团（TMTG，旗下拥有社交平台Truth Social）被迫抛售比特币、新增抵押借款，以偿还去年为搭建“比特币储备”策略而发行的近10亿美元可转债。债权人要求提前按面值兑付，让这家持续亏损的公司在其加密资产战略上被迫收缩。 12月1日，据英国《金融时报》报道，特朗普媒体与科技集团于本周一宣布，已回购5月发行的剩余8.835亿…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>融资盘累计撤退超3成，一半海水一半火焰</title>
+      <link>https://wallstreetcn.com/member/articles/3786750</link>
+      <guid>https://wallstreetcn.com/member/articles/3786750</guid>
+      <description>继此前对A股融资盘总量与行业结构的复盘之后，市场又经历了近一个月调整。10月底的研究 （可点击 本链接 进一步阅读） 已经显示，融资余额下降不必然意味着筹码结构同步改善，尤其是AI产业链，融资负债收缩与相对融资强度变化并不同步。 四周之后，融资盘又减少了多少？科技链的拥挤程度是否缓解？而在AI之外，是否已有其他板块先行完成筹码调整？最新数据提供了更完整的观…</description>
       <source>华尔街见闻最新资讯</source>
       <category>华尔街见闻最新资讯</category>
     </item>
@@ -7535,118 +8583,6 @@
       <category>华尔街见闻最新资讯</category>
     </item>
     <item>
-      <title>制冷剂行业：需求低谷已过，下一轮涨价潮会有多猛？</title>
-      <link>https://wallstreetcn.com/member/articles/3785632</link>
-      <guid>https://wallstreetcn.com/member/articles/3785632</guid>
-      <description>2026年，国内空调需求走弱、海外出口受阻，制冷剂销量承压，但R32、R134a等主流品种价格仍处高位，库存降至历史偏低水平。 配额制度锁定供给总量，头部企业的供给纪律改变了行业定价方式。随着出口、排产和订单出现改善，2027年需求恢复有望重新释放价格弹性；与此同时，龙头企业在高端氟材料和电子化学品领域的布局，正在形成新的盈利增长来源。 一、发生了什么？需…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>5天涨30%！Anthropic股价急涨背后：ARR超预期还是加密技术突破？</title>
-      <link>https://wallstreetcn.com/articles/3787041</link>
-      <guid>https://wallstreetcn.com/articles/3787041</guid>
-      <description>Anthropic上市不满一个月，股价却已走出了一段戏剧性的曲线。继跌破发行价后，这家AI公司的股票在短短五天内飙升约30%（11月24日收盘价81美元，11月30日收盘价106美元），重回百元上方，市场对其估值逻辑的争论也随之浮上台面：驱动这波反弹的，究竟是收入端的超预期信号，还是一项尚未证实的技术突破？ 周一，Anthropic股价盘中涨至107美元，…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>投资人回忆特斯拉生死关头：马斯克能抵押的都抵押了，能借的钱都借了</title>
-      <link>https://wallstreetcn.com/charts/41960271</link>
-      <guid>https://wallstreetcn.com/charts/41960271</guid>
-      <description>特斯拉早期投资者Steve Jurvetson称，马斯克在2008年12月只身拯救特斯拉，是他见过的创业者最英勇的行动——彼时马斯克抵押SpaceX、向朋友借钱，几乎用尽一切个人资源，才让这家公司在最危急的关头存活下来。</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>特朗普踩刹车，以色列袭伊朗计划搁浅</title>
-      <link>https://wallstreetcn.com/articles/3787036</link>
-      <guid>https://wallstreetcn.com/articles/3787036</guid>
-      <description>以色列对伊朗发动新一轮打击的前景遭到美国明确阻拦，内塔尼亚胡政府陷入内外交困的双重压力之中。 据 新华社 援引美国媒体11月30日报道， 美国总统特朗普认为，以色列在组建新政府之前不应对伊朗发动新的打击。 与此同时， 内塔尼亚胡当天与有望接任总理职位的Gadi Eisenkot进行了两小时会面，试图争取其支持对伊动武，但遭到拒绝。 以色列官员随后向媒体透露…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>出口管制引发英伟达GPU现货积压，租金价格两周内跌逾30%</title>
-      <link>https://wallstreetcn.com/articles/3787038</link>
-      <guid>https://wallstreetcn.com/articles/3787038</guid>
-      <description>英伟达高端GPU服务器市场正面临近年来罕见的供应积压压力。美国收紧出口管制，切断了海外数据中心向特定客户提供算力服务的渠道，大量此前已预定的GPU服务器库存因此被迫推向市场， 部分多年期租赁合同的报价在数周内骤降30%至40% 。 据科技媒体The Information 11月30日报道， 美国出口新规于11月19日正式生效，要求所有境外数据中心在向特定…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>AI能力逼近密码学红线，OpenAI与Anthropic划出安全边界</title>
-      <link>https://wallstreetcn.com/articles/3787037</link>
-      <guid>https://wallstreetcn.com/articles/3787037</guid>
-      <description>人工智能在数学领域的持续突破，正将其与密码学安全的潜在冲突推至台前。 据The Information报道，11月下旬，OpenAI首席研究官Mark Chen向公司研究人员发出一封内部邮件， 要求他们立即停止使用公司AI——包括仅供内部使用、尚未对外发布的模型——来研究可能攻破加密体系的数学和算法问题 。 Mark Chen在邮件中写道，公司需要“谨慎行…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>乳酸持续涨价：3D 打印到底带来了多少增量？</title>
-      <link>https://wallstreetcn.com/member/articles/3786972</link>
-      <guid>https://wallstreetcn.com/member/articles/3786972</guid>
-      <description>这一轮乳酸涨价被市场讲成了「3D 打印爆发 → PLA 短缺 → 乳酸涨价」的线性故事，但我们按吨拆完之后发现：全球PLA 有效产能312万吨、开工率仅68%——72%，PLA从来不缺；真正缺的是高光学纯度的聚合级乳酸与丙交酯。 3D打印在2024至2026年新增的PLA需求约10万吨，折算乳酸11.5万吨，而全球可动用的闲置乳酸产能只有约11万吨——边际…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>马斯克：就像上帝创造人类，对机器人来说，我们就是上帝！</title>
-      <link>https://wallstreetcn.com/charts/41960270</link>
-      <guid>https://wallstreetcn.com/charts/41960270</guid>
-      <description>马斯克认为，人类很可能是按照上帝的形象被创造的，而如今人类也在按照自己的形象创造机器人。 当被问及人类是否会崇拜AI时，他表示，即使现在没有，未来也很可能会。 在他看来，人类几乎什么都可以崇拜。</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>英伟达为芯片植入定位，董事会“清洗”在即</title>
-      <link>https://wallstreetcn.com/articles/3787039</link>
-      <guid>https://wallstreetcn.com/articles/3787039</guid>
-      <description>美国当地时间11月30日，英伟达宣布启动一项覆盖全公司的国家安全与出口管制合规升级计划。 此次调整涉及管理层架构、董事会监督、芯片部署追踪和云服务访问限制，英伟达正试图从公司治理到技术管控，全面加强对全球业务的合规管理。 过去一年，美国国会与商务部持续收紧高性能AI芯片的出口及远程云访问限制，如何核验产品的最终物理部署地与实际使用方，已成为华盛顿审查英伟达…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>高盛称对冲基金在一个月后重返美股市场</title>
-      <link>https://wallstreetcn.com/articles/3787033</link>
-      <guid>https://wallstreetcn.com/articles/3787033</guid>
-      <description>对冲基金上周重返美国股票市场，以近一个月来首次净买入的姿态，捕捉了标普500指数的强劲反弹行情，但全球层面的持续减仓揭示出市场情绪远未全面回暖。 11月30日，据高盛集团旗下大宗经纪业务台发布的报告， 截至11月26日的一周，对冲基金对美国股票实现净买入，买入规模较过去一年均值高出0.7个标准差。 推动此轮净买入的主要力量来自指数产品和ETF，这已是相关产…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>Anthropic、OpenAI掌门人罕见同声：AI发展需要更强监管缰绳</title>
-      <link>https://wallstreetcn.com/articles/3787034</link>
-      <guid>https://wallstreetcn.com/articles/3787034</guid>
-      <description>Anthropic和OpenAI两家人工智能巨头的高管相继发声，呼吁立法者和行业对AI开发加以约束，并主张赋予美国政府暂停危险模型研发的权力。 Anthropic首席执行官Dario Amodei周一表示，该公司已将一款新AI模型的预训练工作至少推迟六周，以完善安全机制。他在一篇措辞广泛的文章中明确提出AI安全立法优先议程，包括要求开发商开展风险评估、允许…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>明年1月起，美股可以周末交易了！Robinhood开启“7×24”小时交易</title>
-      <link>https://wallstreetcn.com/articles/3787035</link>
-      <guid>https://wallstreetcn.com/articles/3787035</guid>
-      <description>Robinhood Markets计划于明年1月起允许用户在周末交易美股 ，美股“7×24”交易时代即将拉开帷幕。 据华尔街日报11月30日报道，知情人士透露，Robinhood将联手另类交易系统Bruce Markets，将交易时段扩展至整个周末，即 从纽约时间周五晚8点持续至周一凌晨4点 。Bruce的周末交易系统预计于12月9日上线，Robinhoo…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>12月1日会员早报：Anthropic推迟新模型六周 亚马逊借助AI叫板微软与谷歌</title>
-      <link>https://wallstreetcn.com/member/articles/3787032</link>
-      <guid>https://wallstreetcn.com/member/articles/3787032</guid>
-      <description>1、【Anthropic推迟新模型六周】当地时间11月30日，Anthropic首席执行官达里奥·阿莫迪发表长文，宣布将下一代模型的预训练推迟至少六周、从11月延至明年1月，主要是为了加强模型权重的安全防护、提升对齐质量。他同时呼吁立法设立一个初定60至90天的等待期，其间能力显著更强的前沿模型不得被用于改进未来的前沿模型，以防AI在人类不理解的情况下自主…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>华尔街见闻早餐FM-Radio | 2026年12月1日</title>
-      <link>https://wallstreetcn.com/articles/3787030</link>
-      <guid>https://wallstreetcn.com/articles/3787030</guid>
-      <description>华见早安之声 请各位听众升级为见闻最新版APP，以便成功收听以下音频。 要闻精选 中国 中国11月官方制造业PMI升至49.4，高技术制造业PMI连续22个月扩张，综合PMI产出指数升至50。 中国商务部：对部分腿式机器人相关物项实施出口管制。 工信部等四部门部署生物制造“十五五”：到2030年产值力争翻番，培育10个超500亿元产业集群。 433亿元！中…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
       <title>Nature一篇报道RSA已被攻破 ，让全球密码圈一夜没睡</title>
       <link>https://anquanke.com/post/id/316589</link>
       <guid>https://anquanke.com/post/id/316589</guid>
@@ -7691,14 +8627,6 @@
       <link>https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days</link>
       <guid>https://sspai.com/prime/story/pumpkin-chestnut-recipes-for-cold-days</guid>
       <description>又是一年秋冬季，又到了吃南瓜和栗子的好时候。南瓜的营养价值很高，因为食材富含β-胡萝卜素、果胶和膳食纤维，所以对眼睛、血糖和胃肠道都有好处。栗子虽然属于坚果但是更像主食，因为富含碳水化合物，吃起来饱腹 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。</description>
-      <source>少数派</source>
-      <category>少数派</category>
-    </item>
-    <item>
-      <title>从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？</title>
-      <link>https://sspai.com/post/119669</link>
-      <guid>https://sspai.com/post/119669</guid>
-      <description>Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。文章代表作者个人观点 ... 查看全文</description>
       <source>少数派</source>
       <category>少数派</category>
     </item>
