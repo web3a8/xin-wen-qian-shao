@@ -1,23 +1,23 @@
 {
-  "global_brief": "过去24小时的重要动态主要集中在：OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing；Joint statement from OpenAI and Anthropic on recent advances in cryptography；Q4_K_M or Q8_0? The llama.cpp numbers I use to pick a quantization for my GPU。",
+  "global_brief": "过去24小时的重要动态主要集中在：OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing；Your AI coding agents store your.env keys in plaintext — so I built a 1.8 GB/s Rust scrubber；Joint statement from OpenAI and Anthropic on recent advances in cryptography。",
   "top_fields": [
     {
       "field_key": "ai",
       "field_name": "AI",
-      "field_score": 6043,
-      "event_count": 107
+      "field_score": 6316,
+      "event_count": 112
     },
     {
       "field_key": "domestic",
       "field_name": "Domestic",
-      "field_score": 1526,
-      "event_count": 38
+      "field_score": 1315,
+      "event_count": 33
     },
     {
       "field_key": "devtools",
       "field_name": "Devtools",
-      "field_score": 883,
-      "event_count": 18
+      "field_score": 1064,
+      "event_count": 22
     },
     {
       "field_key": "tech",
@@ -28,14 +28,19 @@
     {
       "field_key": "security",
       "field_name": "Security",
-      "field_score": 229,
-      "event_count": 5
+      "field_score": 134,
+      "event_count": 3
     }
   ],
   "highlight_facts": [
     {
       "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
-      "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing；Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government war…；In rec…",
+      "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing；Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government war…；OpenAI…",
+      "references": []
+    },
+    {
+      "title": "Your AI coding agents store your .env keys in plaintext — so I built a 1.8 GB/s Rust scrubber",
+      "summary": "Every time Claude Code, Codex CLI, Cursor, Antigravity, Windsurf, OpenCode, or Aider reads a.env file, runs env, or l…；Your AI coding agents store your.env keys in plaintext — so I built a 1.8 GB/s Rust scrubber",
       "references": []
     },
     {
@@ -44,18 +49,13 @@
       "references": []
     },
     {
-      "title": "Q4_K_M or Q8_0? The llama.cpp numbers I use to pick a quantization for my GPU",
-      "summary": "Every model page on Hugging Face or in LM Studio offers a list like Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ3_XXS. If you run mod…；Q4_K_M or Q8_0? The llama.cpp numbers I use to pick a quantization for my GPU",
-      "references": []
-    },
-    {
-      "title": "fix: authenticate image descriptions with the selected Ollama model’s…",
-      "summary": "fix: authenticate image descriptions with the selected Ollama model’s header Co-authored-by: daniel-lxs <57051444+danie…；fix: authenticate image descriptions with the selected Ollama model’s…",
-      "references": []
-    },
-    {
       "title": "datasette-llm 0.2a0",
       "summary": "datasette-llm 0.2a0；Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pull…",
+      "references": []
+    },
+    {
+      "title": "Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs",
+      "summary": "Article URL: https://github.com/fxsjy/AirMind Comments URL: https://news.ycombinator.com/item?id=50781561 Points: 2 # C…；Show HN: AirMind – Zig and Metal Qwen4-35B engine and local agent for 16GB Macs；2026-12 localLLM 的…",
       "references": []
     }
   ],
