@@ -1,41 +1,61 @@
 {
-  "global_brief": "过去24小时的重要动态主要集中在：OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing；Joint statement from OpenAI and Anthropic on recent advances in cryptography；OpenAI mcpfs Tutorial: Mount MCP Servers as Files on Linux。",
+  "global_brief": "过去24小时的重要动态主要集中在：OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing；Joint statement from OpenAI and Anthropic on recent advances in cryptography；Q4_K_M or Q8_0? The llama.cpp numbers I use to pick a quantization for my GPU。",
   "top_fields": [
     {
       "field_key": "ai",
       "field_name": "AI",
-      "field_score": 4938,
-      "event_count": 90
+      "field_score": 6043,
+      "event_count": 107
     },
     {
       "field_key": "domestic",
       "field_name": "Domestic",
-      "field_score": 1512,
+      "field_score": 1526,
       "event_count": 38
     },
     {
       "field_key": "devtools",
       "field_name": "Devtools",
-      "field_score": 751,
-      "event_count": 16
+      "field_score": 883,
+      "event_count": 18
+    },
+    {
+      "field_key": "tech",
+      "field_name": "Tech",
+      "field_score": 295,
+      "event_count": 7
     },
     {
       "field_key": "security",
       "field_name": "Security",
       "field_score": 229,
       "event_count": 5
-    },
-    {
-      "field_key": "tech",
-      "field_name": "Tech",
-      "field_score": 194,
-      "event_count": 4
     }
   ],
   "highlight_facts": [
     {
-      "title": "Anthropic 和 OpenAI 联合声明：尚未 发布 的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学",
-      "summary": "Anthropic 和 OpenAI 联合声明：尚未 发布 的模型找到互联网加密算法漏洞，强烈支持加快转向后量子密码学；时间：2026-12-05T22:48:03.000Z；证据级别：weak；置信度：0.35",
+      "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+      "summary": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing；Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government war…；In rec…",
+      "references": []
+    },
+    {
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography；OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quan…",
+      "references": []
+    },
+    {
+      "title": "Q4_K_M or Q8_0? The llama.cpp numbers I use to pick a quantization for my GPU",
+      "summary": "Every model page on Hugging Face or in LM Studio offers a list like Q4_K_M, Q5_K_M, Q6_K, Q8_0, IQ3_XXS. If you run mod…；Q4_K_M or Q8_0? The llama.cpp numbers I use to pick a quantization for my GPU",
+      "references": []
+    },
+    {
+      "title": "fix: authenticate image descriptions with the selected Ollama model’s…",
+      "summary": "fix: authenticate image descriptions with the selected Ollama model’s header Co-authored-by: daniel-lxs <57051444+danie…；fix: authenticate image descriptions with the selected Ollama model’s…",
+      "references": []
+    },
+    {
+      "title": "datasette-llm 0.2a0",
+      "summary": "datasette-llm 0.2a0；Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pull…",
       "references": []
     }
   ],
