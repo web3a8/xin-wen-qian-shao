@@ -5,7 +5,7 @@
     <link>https://web3a8.github.io/news-push-data/</link>
     <description>通用新闻引擎输出的精选资讯流，当前仍以科技与 AI 信号源为主</description>
     <language>zh-cn</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:30:41 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 09:31:41 GMT</lastBuildDate>
     <item>
       <title>Review: With Dune Part III, we have a sci-fi trilogy for the ages</title>
       <link>https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages</link>
@@ -31,100 +31,108 @@
       <category>ByteByteGo</category>
     </item>
     <item>
-      <title>Before Re-Granting a Missing Model, Check Group Membership</title>
-      <link>https://dev.to/weblab_5019/before-re-granting-a-missing-model-check-group-membership-9c4</link>
-      <guid>https://dev.to/weblab_5019/before-re-granting-a-missing-model-check-group-membership-9c4</guid>
-      <description>When a team member reports that a model is missing from their client, adding another grant looks like the quick fix. Start instead by separating two questions: is the model enable…</description>
+      <title>Group Membership Does Not Fill a Model Editor&#x27;s Member List</title>
+      <link>https://dev.to/jiwootanaka993/group-membership-does-not-fill-a-model-editors-member-list-1nde</link>
+      <guid>https://dev.to/jiwootanaka993/group-membership-does-not-fill-a-model-editors-member-list-1nde</guid>
+      <description>When a team audits a shared AI model, it is tempting to read the editor&#x27;s member list as “everyone who can use this model.” In MonkeyAI&#x27;s model editor, that list is narrower: it r…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>Permission Slip: an OpenClaw agent that asks before it reaches out, fenced by NVIDIA OpenShell</title>
-      <link>https://dev.to/brbousnguar/permission-slip-an-openclaw-agent-that-asks-before-it-reaches-out-fenced-by-nvidia-openshell-191j</link>
-      <guid>https://dev.to/brbousnguar/permission-slip-an-openclaw-agent-that-asks-before-it-reaches-out-fenced-by-nvidia-openshell-191j</guid>
-      <description>This is a submission for the OpenClaw Challenge: Round 2 . An AI agent can read a family&#x27;s mail and bank statements and tell them what needs a decision. The risk is one email that…</description>
+      <title>Our maintenance switch is one boolean, 3 route classes and a 503 that asks for 300 seconds</title>
+      <link>https://dev.to/daniel_pertu/our-maintenance-switch-is-one-boolean-3-route-classes-and-a-503-that-asks-for-300-seconds-20fk</link>
+      <guid>https://dev.to/daniel_pertu/our-maintenance-switch-is-one-boolean-3-route-classes-and-a-503-that-asks-for-300-seconds-20fk</guid>
+      <description>Munchable has a maintenance mode, and it is not a feature flag service, an env var or a dashboard toggle. It is this: export const MAINTENANCE : boolean = false ; You edit it, dep…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>MonkeyAI Billing: A Reset Row Is Not a Refund</title>
-      <link>https://dev.to/devio_2749/monkeyai-billing-a-reset-row-is-not-a-refund-3gol</link>
-      <guid>https://dev.to/devio_2749/monkeyai-billing-a-reset-row-is-not-a-refund-3gol</guid>
-      <description>A billing screen can answer which rows match a filter without answering what the net amount is. In MonkeyAI&#x27;s billing details page, category filters for model, tool, environment,…</description>
+      <title>ACP and UCP from the specs: the routes, profile and headers you&#x27;d implement</title>
+      <link>https://dev.to/axidort/acp-and-ucp-from-the-specs-the-routes-profile-and-headers-youd-implement-292j</link>
+      <guid>https://dev.to/axidort/acp-and-ucp-from-the-specs-the-routes-profile-and-headers-youd-implement-292j</guid>
+      <description>If you build or maintain an online store, you have probably seen two acronyms side by side: ACP and UCP. Both are open standards for letting AI agents buy from a merchant. They ar…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>A Missing Model Is a Two-Check Triage, Not a Grant Request</title>
-      <link>https://dev.to/codepy_1473/a-missing-model-is-a-two-check-triage-not-a-grant-request-1k8m</link>
-      <guid>https://dev.to/codepy_1473/a-missing-model-is-a-two-check-triage-not-a-grant-request-1k8m</guid>
-      <description>When a member says a team model is missing from the client, the first useful question is not which grant to add. It is whether the two checks in the self-host guide already explai…</description>
+      <title>Spring @Transactional Self-Invocation: Why Your Transaction Silently Does Not Start</title>
+      <link>https://dev.to/backendautomationlab/spring-transactional-self-invocation-why-your-transaction-silently-does-not-start-3j27</link>
+      <guid>https://dev.to/backendautomationlab/spring-transactional-self-invocation-why-your-transaction-silently-does-not-start-3j27</guid>
+      <description>You add @Transactional to a method, call it, and everything looks fine — until a failure halfway through leaves half-written rows behind. No exception about transactions, no warni…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>The fine-tune lost to its base model on the on-topic check, and both missed the bar</title>
-      <link>https://dev.to/ilya_mozerov_867dbdd91feb/the-fine-tune-lost-to-its-base-model-on-the-on-topic-check-and-both-missed-the-bar-349p</link>
-      <guid>https://dev.to/ilya_mozerov_867dbdd91feb/the-fine-tune-lost-to-its-base-model-on-the-on-topic-check-and-both-missed-the-bar-349p</guid>
-      <description>finest-tunes is a CC0 recipe for training a small language model on one person&#x27;s own chat history and serving it as a Telegram bot. Nothing private is in the public repository: it…</description>
+      <title>DQL group by: grouping with summarize and by:{}, the SQL GROUP BY equivalent</title>
+      <link>https://dev.to/spanobserver/dql-group-by-grouping-with-summarize-and-by-the-sql-group-by-equivalent-92a</link>
+      <guid>https://dev.to/spanobserver/dql-group-by-grouping-with-summarize-and-by-the-sql-group-by-equivalent-92a</guid>
+      <description>DQL group by does not exist under that name: in Dynatrace Query Language, grouping is done with the summarize command and its by:{} parameter. If you come from SQL, you are lookin…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>My balance bots fooled me four times</title>
-      <link>https://dev.to/srtohyknwumx/my-balance-bots-fooled-me-four-times-5el3</link>
-      <guid>https://dev.to/srtohyknwumx/my-balance-bots-fooled-me-four-times-5el3</guid>
-      <description>I released a small mobile game this month, and most of its numbers were set by bots. The rules run in plain C# outside Unity, so a console app can play hundreds of runs in a batch…</description>
+      <title>Nitrobase vs Coolify vs Dokploy for Self-Hosting Supabase (2026 Comparison)</title>
+      <link>https://dev.to/hoagminh/nitrobase-vs-coolify-vs-dokploy-for-self-hosting-supabase-2026-comparison-4ggb</link>
+      <guid>https://dev.to/hoagminh/nitrobase-vs-coolify-vs-dokploy-for-self-hosting-supabase-2026-comparison-4ggb</guid>
+      <description>TL;DR: Coolify and Dokploy help you deploy general-purpose applications, Nixpacks builds, and broad Docker catalogs. Nitrobase focuses on operating self-hosted backends safely — d…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>Generating 4K Seamless PBR Textures and Engine-Ready ORM Packs Locally in the Browser with WebGL2</title>
-      <link>https://dev.to/crawlslim_dev/generating-4k-seamless-pbr-textures-and-engine-ready-orm-packs-locally-in-the-browser-with-webgl2-42i3</link>
-      <guid>https://dev.to/crawlslim_dev/generating-4k-seamless-pbr-textures-and-engine-ready-orm-packs-locally-in-the-browser-with-webgl2-42i3</guid>
-      <description>Seamless PBR textures look great in a single preview tile and then fall apart the moment they repeat across a floor, wall or terrain mesh. Most of that pain comes from three check…</description>
+      <title>Upgrading past CVE-2026-153059 without breaking CAPZ certificate identities</title>
+      <link>https://dev.to/alexanderthornbury/upgrading-past-cve-2026-153059-without-breaking-capz-certificate-identities-chk</link>
+      <guid>https://dev.to/alexanderthornbury/upgrading-past-cve-2026-153059-without-breaking-capz-certificate-identities-chk</guid>
+      <description>Upgrading past CVE-2026-153059 without breaking CAPZ certificate identities Why the upgrade needs a plan CVE-2026-153059 is fixed by disabling a risky default in Cluster API Provi…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>How we measured a drop from 3.6 s to 0.34 s after clicking Play</title>
-      <link>https://dev.to/jack_chang/how-we-measured-a-drop-from-36-s-to-034-s-after-clicking-play-468i</link>
-      <guid>https://dev.to/jack_chang/how-we-measured-a-drop-from-36-s-to-034-s-after-clicking-play-468i</guid>
-      <description>Our slowest test took 4 minutes and 22 seconds to produce the first sound of a new song. In that same test, the player took 345 milliseconds to start after we clicked Play. Both n…</description>
+      <title>How to Remove Metadata From a VHD File</title>
+      <link>https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-vhd-file-2nph</link>
+      <guid>https://dev.to/rahim_ratul_53aa910f2c60e/how-to-remove-metadata-from-a-vhd-file-2nph</guid>
+      <description>To remove metadata from a VHD file, do not just rename it, convert it, or compact it and call it clean. The reliable route is to copy the files you actually need out of the guest,…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>How one invite holds multiple casual tournament cups without re-entering rosters</title>
-      <link>https://dev.to/hitesh_log8/how-one-invite-holds-multiple-casual-tournament-cups-without-re-entering-rosters-i37</link>
-      <guid>https://dev.to/hitesh_log8/how-one-invite-holds-multiple-casual-tournament-cups-without-re-entering-rosters-i37</guid>
-      <description>Most tournament brackets assume every event starts from scratch: new signup list, new check-in, new seeding, new group chat link. Casual weekend groups do not play that way. The s…</description>
+      <title>I dubbed one 13-second video into three languages with a single voice — and fit each to the original timing</title>
+      <link>https://dev.to/ashenvex/i-dubbed-one-13-second-video-into-three-languages-with-a-single-voice-and-fit-each-to-the-4195</link>
+      <guid>https://dev.to/ashenvex/i-dubbed-one-13-second-video-into-three-languages-with-a-single-voice-and-fit-each-to-the-4195</guid>
+      <description>I dubbed one 13-second video into three languages with a single voice — and fit each to the original timing &quot;Whats the easiest way to turn one video into multiple language version…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>Trust and Safety for a PIN-Code Social App: Graduated Enforcement Instead of Instant Bans</title>
-      <link>https://dev.to/ramkeshgurjar/trust-and-safety-for-a-pin-code-social-app-graduated-enforcement-instead-of-instant-bans-j58</link>
-      <guid>https://dev.to/ramkeshgurjar/trust-and-safety-for-a-pin-code-social-app-graduated-enforcement-instead-of-instant-bans-j58</guid>
-      <description>PinPok is social media based on PIN code — an India ka apna social media app where a user&#x27;s village/town feed comes before district, state and All India. Building it solo taught m…</description>
+      <title>Google Form Automation: Know Right Away When It Fails</title>
+      <link>https://dev.to/finishdev/google-form-automation-know-right-away-when-it-fails-1dd2</link>
+      <guid>https://dev.to/finishdev/google-form-automation-know-right-away-when-it-fails-1dd2</guid>
+      <description>The hard part of automation isn&#x27;t when it works. It&#x27;s who finds out when it stops, and how soon . When I built a Google Form intake automation example, I added run logging and fai…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>獨立遊戲開發實戰：用 3D 模型在瀏覽器本機直出 8 方向像素精靈圖表與法線貼圖（Godot 4 / Unity 流程）</title>
-      <link>https://dev.to/crawlslim_dev/du-li-you-xi-kai-fa-shi-zhan-yong-3d-mo-xing-zai-liu-lan-qi-ben-ji-zhi-chu-8-fang-xiang-xiang-su-jing-ling-tu-biao-yu-fa-xian-tie-tu-godot-4-unity-liu-cheng--2lfn</link>
-      <guid>https://dev.to/crawlslim_dev/du-li-you-xi-kai-fa-shi-zhan-yong-3d-mo-xing-zai-liu-lan-qi-ben-ji-zhi-chu-8-fang-xiang-xiang-su-jing-ling-tu-biao-yu-fa-xian-tie-tu-godot-4-unity-liu-cheng--2lfn</guid>
-      <description>開發俯視角（Top-down）或等角視角（Isometric）像素風獨立遊戲時，角色動畫的工作量往往會指數級膨脹：只要想做 8 個方向，每個動作 8 格、4 組基本動作，單一角色就得畫 256 張像素圖；如果遊戲裡還想加入火把、法術光球等 2D 動態打光效果，還得再配一套像素對齊的法線貼圖（Normal Map），對單人或小型團隊來說幾乎是不可能完成的任務…</description>
+      <title>WordPress Interactivity API vs jQuery &amp; Alpine.js</title>
+      <link>https://dev.to/istiakahamed/wordpress-interactivity-api-vs-jquery-alpinejs-ebj</link>
+      <guid>https://dev.to/istiakahamed/wordpress-interactivity-api-vs-jquery-alpinejs-ebj</guid>
+      <description>Legacy page‑builders still ship 90 KB of jQuery UI , Elementor’s 14‑deep &lt;div&gt; nesting, and WPBakery’s hard‑coded [vc_row] shortcodes that lock the markup into a monolithic DOM. T…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
     </item>
     <item>
-      <title>GhostShift passed all 10 tests. Then I tried 499.99.</title>
-      <link>https://dev.to/imkarthikeyan/ghostshift-passed-all-10-tests-then-i-tried-49999-2416</link>
-      <guid>https://dev.to/imkarthikeyan/ghostshift-passed-all-10-tests-then-i-tried-49999-2416</guid>
-      <description>This is a submission for the OpenClaw Challenge: Round 2 . What it does An order worth 500 qualifies for free shipping. An order worth 499.99 doesn&#x27;t. My first AI-generated fix ga…</description>
+      <title>Safely Dequeue jQuery on WordPress Frontend (PHP)</title>
+      <link>https://dev.to/istiakahamed/safely-dequeue-jquery-on-wordpress-frontend-php-34m4</link>
+      <guid>https://dev.to/istiakahamed/safely-dequeue-jquery-on-wordpress-frontend-php-34m4</guid>
+      <description>Safely remove jQuery WordPress frontend — the moment a legacy page‑builder drops a 90 KB jquery.min.js bundle on every request, the critical‑render path swells, TBT spikes, and Co…</description>
       <source>Dev.to</source>
       <category>Dev.to</category>
+    </item>
+    <item>
+      <title>TypeScript&#x27;s new Content Mapper API is a big deal</title>
+      <link>https://colinhacks.com/essays/typescript-content-mappers</link>
+      <guid>https://colinhacks.com/essays/typescript-content-mappers</guid>
+      <description>Comments</description>
+      <source>Hacker News</source>
+      <category>Hacker News</category>
     </item>
     <item>
       <title>AMD&#x27;s Venice SoC: Navigating the Data Canals</title>
@@ -170,22 +178,6 @@
       <title>Don&#x27;t pay Claude API rates</title>
       <link>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</link>
       <guid>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</guid>
-      <description>Comments</description>
-      <source>Hacker News</source>
-      <category>Hacker News</category>
-    </item>
-    <item>
-      <title>SSHush – a policy-aware SSH agent</title>
-      <link>https://sshu.sh/</link>
-      <guid>https://sshu.sh/</guid>
-      <description>Comments</description>
-      <source>Hacker News</source>
-      <category>Hacker News</category>
-    </item>
-    <item>
-      <title>Signal Desktop Retains Contact Info After You Delete a Chat</title>
-      <link>https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat</link>
-      <guid>https://resident.ngo/lab/writeups/signals-of-contact-what-signal-desktop-keeps-after-you-delete-a-chat</guid>
       <description>Comments</description>
       <source>Hacker News</source>
       <category>Hacker News</category>
@@ -253,6 +245,62 @@
       <description>Comments</description>
       <source>Hacker News</source>
       <category>Hacker News</category>
+    </item>
+    <item>
+      <title>Second Google engineer resigns publicly amid AI concerns</title>
+      <link>https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1</link>
+      <guid>https://apnews.com/article/google-engineer-resigns-neel-nanda-jeff-klingner-fd1a6e106b8c44c65e6a79ed0a0fbab1</guid>
+      <description>Second Google engineer resigns publicly amid AI concerns</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)</title>
+      <link>https://aimiracle.lushha21.workers.dev/</link>
+      <guid>https://aimiracle.lushha21.workers.dev/</guid>
+      <description>Show HN: AIMiracle – Borderless Wish Wall for AI Agents (MCP and 0% P2P USDC)</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI</title>
+      <link>https://youtube.com/watch?v=HEcgfYmVHBw</link>
+      <guid>https://youtube.com/watch?v=HEcgfYmVHBw</guid>
+      <description>2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>The state of mathematics and AI [video]</title>
+      <link>https://youtube.com/watch?v=mM-j6xI2rsk</link>
+      <guid>https://youtube.com/watch?v=mM-j6xI2rsk</guid>
+      <description>The state of mathematics and AI [video]</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>The SAIN Plan: Stop AI Now</title>
+      <link>https://sain-plan.ai/</link>
+      <guid>https://sain-plan.ai/</guid>
+      <description>The SAIN Plan: Stop AI Now</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Now thadevelopers use AI to automatically identify issues in user interactions?</title>
+      <link>https://cloud.tencent.com/developer/article/2816195</link>
+      <guid>https://cloud.tencent.com/developer/article/2816195</guid>
+      <description>Now thadevelopers use AI to automatically identify issues in user interactions?</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
+    </item>
+    <item>
+      <title>Can Archives Remain Open in the Age of AI?</title>
+      <link>https://publicseminar.org/2026/12/archives-in-the-age-of-ai</link>
+      <guid>https://publicseminar.org/2026/12/archives-in-the-age-of-ai</guid>
+      <description>Can Archives Remain Open in the Age of AI?</description>
+      <source>Hacker News AI</source>
+      <category>Hacker News AI</category>
     </item>
     <item>
       <title>SiteShield: Free 19-point website security and AI visibility scanner</title>
@@ -359,60 +407,20 @@
       <category>Hacker News AI</category>
     </item>
     <item>
-      <title>His exam results sparked suspicions of AI cheating then he was found dead</title>
-      <link>https://bbc.co.uk/news/articles/cwgklldrp8lko</link>
-      <guid>https://bbc.co.uk/news/articles/cwgklldrp8lko</guid>
-      <description>His exam results sparked suspicions of AI cheating then he was found dead</description>
-      <source>Hacker News AI</source>
-      <category>Hacker News AI</category>
+      <title>Ask HN: Shoud softwares go headless now?</title>
+      <link>https://news.ycombinator.com/item?id=50974475</link>
+      <guid>https://news.ycombinator.com/item?id=50974475</guid>
+      <description>Been thinking whether rise in agents will push interfaces to go headless. I mean in a time when your agent can connect to every software you use, would you still login to that sof…</description>
+      <source>Hacker News Ask</source>
+      <category>Hacker News Ask</category>
     </item>
     <item>
-      <title>Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft</title>
-      <link>https://tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community</link>
-      <guid>https://tomshardware.com/tech-industry/data-centers/firm-plans-to-turn-self-storage-sites-into-tiny-ai-data-centers-with-microsoft-partnership-residents-protest-proposed-sites-as-developer-says-projects-are-solely-for-that-local-community</guid>
-      <description>Firm plans to turn 347 self-storage sites to tiny AI data centers with Microsoft</description>
-      <source>Hacker News AI</source>
-      <category>Hacker News AI</category>
-    </item>
-    <item>
-      <title>Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded</title>
-      <link>https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded</link>
-      <guid>https://wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded</guid>
-      <description>Malware Iran Used on US Water Utilities Was Disruptive, Simple, Likely AI-Coded</description>
-      <source>Hacker News AI</source>
-      <category>Hacker News AI</category>
-    </item>
-    <item>
-      <title>Meta bringing in AI token budgets for employees as it tries to rein in costs</title>
-      <link>https://techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs</link>
-      <guid>https://techradar.com/pro/meta-is-bringing-in-ai-token-budgets-for-its-employees-as-it-tries-to-rein-in-huge-costs</guid>
-      <description>Meta bringing in AI token budgets for employees as it tries to rein in costs</description>
-      <source>Hacker News AI</source>
-      <category>Hacker News AI</category>
-    </item>
-    <item>
-      <title>China leaps ahead with AI-powered sewage treatment</title>
-      <link>https://ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471</link>
-      <guid>https://ft.com/content/4f040c0a-2a59-4518-9dad-fa556d015471</guid>
-      <description>China leaps ahead with AI-powered sewage treatment</description>
-      <source>Hacker News AI</source>
-      <category>Hacker News AI</category>
-    </item>
-    <item>
-      <title>Whistleblower warns FAA&#x27;s &#x27;hasty&#x27; rollout of AI tool puts flying public at risk</title>
-      <link>https://npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk</link>
-      <guid>https://npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk</guid>
-      <description>Whistleblower warns FAA&#x27;s &#x27;hasty&#x27; rollout of AI tool puts flying public at risk</description>
-      <source>Hacker News AI</source>
-      <category>Hacker News AI</category>
-    </item>
-    <item>
-      <title>A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research</title>
-      <link>https://vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities</link>
-      <guid>https://vladz.ai/buzz/a-new-kind-of-weapon-why-ai-labs-lock-down-research-and-capabilities</guid>
-      <description>A New Kind of Weapon: Why Frontier AI Labs Are Locking Down Research</description>
-      <source>Hacker News AI</source>
-      <category>Hacker News AI</category>
+      <title>How will you decide to take Universal Basic Income or not?</title>
+      <link>https://news.ycombinator.com/item?id=50974221</link>
+      <guid>https://news.ycombinator.com/item?id=50974221</guid>
+      <description>How do you decide on Universal Basic Income? Will you take it? Universal Basic Income - A basic income given to you by Govt to do nothing, when hypothetically AI does all the jobs…</description>
+      <source>Hacker News Ask</source>
+      <category>Hacker News Ask</category>
     </item>
     <item>
       <title>Ask HN: Replacing Lost State of Flow</title>
@@ -543,20 +551,12 @@
       <category>Hacker News Ask</category>
     </item>
     <item>
-      <title>Ask HN: What automation tools have you built that has made you more productive?</title>
-      <link>https://news.ycombinator.com/item?id=50967809</link>
-      <guid>https://news.ycombinator.com/item?id=50967809</guid>
-      <description>Also, I would like to know (if) any unconventional ideas you have employed that saved you time, effort, or money.</description>
-      <source>Hacker News Ask</source>
-      <category>Hacker News Ask</category>
-    </item>
-    <item>
-      <title>Ask HN: What&#x27;s the least AI-sounding AI?</title>
-      <link>https://news.ycombinator.com/item?id=50966256</link>
-      <guid>https://news.ycombinator.com/item?id=50966256</guid>
-      <description>I am losing my goddamn mind over here</description>
-      <source>Hacker News Ask</source>
-      <category>Hacker News Ask</category>
+      <title>Show HN: Priority and source tagging for long-running LLM agents</title>
+      <link>https://github.com/Rob-Rogers/priority-source-tagging</link>
+      <guid>https://github.com/Rob-Rogers/priority-source-tagging</guid>
+      <description>Show HN: Priority and source tagging for long-running LLM agents</description>
+      <source>Hacker News LLM</source>
+      <category>Hacker News LLM</category>
     </item>
     <item>
       <title>LLM Spam</title>
@@ -631,28 +631,284 @@
       <category>Hacker News LLM</category>
     </item>
     <item>
-      <title>Ask HN: LLM are quite good at producing short technical &quot;war stories&quot; fiction</title>
-      <link>https://news.ycombinator.com/item?id=50962878</link>
-      <guid>https://news.ycombinator.com/item?id=50962878</guid>
-      <description>LLMs are super competent coder and can do some prose, that fact combined make them good warstories teller. I was fascinated by stories such as the Randar/Nocom exploit in warcraft…</description>
-      <source>Hacker News LLM</source>
-      <category>Hacker News LLM</category>
+      <title>Show HN: Api2mcp-lite – OpenAPI spec to an MCP server, one stdlib file</title>
+      <link>https://github.com/cipherxsniper/api2mcp</link>
+      <guid>https://github.com/cipherxsniper/api2mcp</guid>
+      <description>Show HN: Api2mcp-lite – OpenAPI spec to an MCP server, one stdlib file</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
     </item>
     <item>
-      <title>The wastefulness of tech</title>
-      <link>https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume</link>
-      <guid>https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume</guid>
-      <description>The wastefulness of tech</description>
-      <source>Hacker News 最佳</source>
-      <category>Hacker News 最佳</category>
+      <title>Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP</title>
+      <link>https://mailclean.app/</link>
+      <guid>https://mailclean.app/</guid>
+      <description>Show HN: MailClean – Open-source inbox cleaner that runs locally over IMAP</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
     </item>
     <item>
-      <title>Wix refunded my com domain transfer, locked my account, and now claims ownership</title>
-      <link>https://news.ycombinator.com/item?id=50962809</link>
-      <guid>https://news.ycombinator.com/item?id=50962809</guid>
-      <description>I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only a…</description>
-      <source>Hacker News 最佳</source>
-      <category>Hacker News 最佳</category>
+      <title>Show HN: Smallopolis – Low poly browser city builder</title>
+      <link>https://smallopolis.com/</link>
+      <guid>https://smallopolis.com/</guid>
+      <description>Show HN: Smallopolis – Low poly browser city builder</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Why 83.6% of our 90s client-side dwell events fired in 1.6 seconds</title>
+      <link>https://stacksolutions.dev/research/safelinks-fast-forward-dwell-illusion</link>
+      <guid>https://stacksolutions.dev/research/safelinks-fast-forward-dwell-illusion</guid>
+      <description>Show HN: Why 83.6% of our 90s client-side dwell events fired in 1.6 seconds</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: A physics-based mini me you can throw around my website</title>
+      <link>https://mapuchu.com/</link>
+      <guid>https://mapuchu.com/</guid>
+      <description>Show HN: A physics-based mini me you can throw around my website</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: I built a tool to few LinkedIn profiles annonymously</title>
+      <link>https://onestoplinkedin.com/free/anonymous-linkedin-viewer</link>
+      <guid>https://onestoplinkedin.com/free/anonymous-linkedin-viewer</guid>
+      <description>Show HN: I built a tool to few LinkedIn profiles annonymously</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Torus Puzzle</title>
+      <link>https://pj-corridor.net/side-six/torus.html?type=Colors</link>
+      <guid>https://pj-corridor.net/side-six/torus.html?type=Colors</guid>
+      <description>Not your typical Rubik&#x27;s Cube, Can you shuffle the pieces and restore the original color pattern?</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: LipReading.app – Decode muted video lips without full-file upload</title>
+      <link>https://lipreading.app/</link>
+      <guid>https://lipreading.app/</guid>
+      <description>Show HN: LipReading.app – Decode muted video lips without full-file upload</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Perch – a reading app with on-device voices that works offline</title>
+      <link>https://perchreader.com/</link>
+      <guid>https://perchreader.com/</guid>
+      <description>Show HN: Perch – a reading app with on-device voices that works offline</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Page2MD – web pages to Markdown, with a completeness report</title>
+      <link>https://github.com/binbin7418-dotcom/page2md-mcp</link>
+      <guid>https://github.com/binbin7418-dotcom/page2md-mcp</guid>
+      <description>Show HN: Page2MD – web pages to Markdown, with a completeness report</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Xibe – a coding agent that starts in 47ms and uses just 21MB RAM</title>
+      <link>https://github.com/xibe-ai/xibe</link>
+      <guid>https://github.com/xibe-ai/xibe</guid>
+      <description>Hi HN! Xibe is an open-source coding agent written in C++. It focuses on speed and minimal resource usage: 47ms startup, 21MB idle RAM and a 23MB disk footprint in our benchmarks.…</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: ZipSR-AdamW – Masterless BF16 and 4-bit SR AdamW in Triton (3.23B/p)</title>
+      <link>https://github.com/a2o-labs/zipsr-adamw</link>
+      <guid>https://github.com/a2o-labs/zipsr-adamw</guid>
+      <description>Show HN: ZipSR-AdamW – Masterless BF16 and 4-bit SR AdamW in Triton (3.23B/p)</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Soundloom – Relaxing and Focus Sounds</title>
+      <link>https://apps.apple.com/us/app/soundloom-ambient-sound-mixer/id6807318809</link>
+      <guid>https://apps.apple.com/us/app/soundloom-ambient-sound-mixer/id6807318809</guid>
+      <description>I wanted an app for my coding/focus time, to play ambient sounds, that would respect my privacy, without ads, tracking links and the other invasive crap you see in all the existin…</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: CodeRAG – Ask questions about any GitHub repo with line citations</title>
+      <link>https://codrag-xi.vercel.app/</link>
+      <guid>https://codrag-xi.vercel.app/</guid>
+      <description>Guys do visit &amp; ingest a public repository :)</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Social Booster Up – 45 free creator tools</title>
+      <link>https://socialboosterup.com/tools</link>
+      <guid>https://socialboosterup.com/tools</guid>
+      <description>Show HN: Social Booster Up – 45 free creator tools</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: DeckLab – Lab for evolving roguelike cards/Jokers</title>
+      <link>https://decklab-2vs2.onrender.com/</link>
+      <guid>https://decklab-2vs2.onrender.com/</guid>
+      <description>Show HN: DeckLab – Lab for evolving roguelike cards/Jokers</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>Show HN: Harness that makes multi-agent collaboration the default</title>
+      <link>https://github.com/ringlochid/polyact-cli</link>
+      <guid>https://github.com/ringlochid/polyact-cli</guid>
+      <description>Show HN: Harness that makes multi-agent collaboration the default</description>
+      <source>Hacker News Show</source>
+      <category>Hacker News Show</category>
+    </item>
+    <item>
+      <title>比亚迪仰望 U8L 推送 OTA 升级：AI 智能体「迪迪虾」上线，新增哨兵风险分析等功能</title>
+      <link>https://ithome.com/1/044/780.htm</link>
+      <guid>https://ithome.com/1/044/780.htm</guid>
+      <description>IT之家 12 月 20 日消息，12 月 18 日，比亚迪仰望汽车官方微博宣布，仰望 U8L 鼎藏版、鼎世版 2026 款、鼎世版 2025 款推送全域 OTA 升级，AI 超级智能体「迪迪虾」随本次升级上线。 IT之家从官方公布信息获悉，「迪迪虾」覆盖导航、音视频、车控、车设、车书等智能体，可识别模糊语义与复杂意图。官方海报列出的功能如下： 人设：三重…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>DRAM、NAND 现货价下跌，SK 海力士 CEO 郭鲁正称合约价基本未变</title>
+      <link>https://ithome.com/1/044/779.htm</link>
+      <guid>https://ithome.com/1/044/779.htm</guid>
+      <description>IT之家 12 月 20 日消息，据韩国经济新闻报道，当地时间 12 月 17 日，SK 海力士首席执行官郭鲁正在一场面向员工的内部在线活动表示：“尽管近期 DRAM 和 NAND 闪存的现货价格有所下滑，但我们的合约价格并未受到影响。” 他解释称，虽然现货价格出现小幅回落， 但公司包含长期供货协议（LTA）在内的固定交易价格（合约价格）基本保持不变 。…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>《生化危机》之父三上真司自曝非常喜欢《GTA3》，曾恳求卡普空将其引进日本</title>
+      <link>https://ithome.com/1/044/778.htm</link>
+      <guid>https://ithome.com/1/044/778.htm</guid>
+      <description>IT之家 12 月 20 日消息，据游戏媒体 GamesRadar 今天报道，《GTA3》（侠盗猎车手 III）虽然不是 GTA 系列的第一部作品，也不是世界上第一款开放世界游戏，但该作于 2001 年问世后取得巨大成功，引起游戏业界广泛关注。 据报道，被誉为《生化危机》之父的三上真司也是《GTA3》的粉丝，他对这款游戏爱不释手，甚至恳求过卡普空高管将其引…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>路虎揽胜运动 20 周年版上市：全国限量 300 台，官方指导价 101.6 万元</title>
+      <link>https://ithome.com/1/044/777.htm</link>
+      <guid>https://ithome.com/1/044/777.htm</guid>
+      <description>IT之家 12 月 20 日消息，据路虎揽胜官方微信公众号消息，揽胜运动二十周年版（TWENTY Edition）今日正式上市，限量发售 300 台，稀有的暴风橙车色只有 10 台，官方指导价 101.6 万元。 新车带有 TWENTY 纪念标识，前翼子板侧鳃黑色饰条上刻有 TWENTY 字样；配备 23 寸超大铝合金轮毂；座舱内采用 SV 同款运动性能座…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>全国首列锂电池通用集装箱专列从宁德驶出，经厦门海运发往德国</title>
+      <link>https://ithome.com/1/044/776.htm</link>
+      <guid>https://ithome.com/1/044/776.htm</guid>
+      <description>IT之家 12 月 20 日消息，中国铁路南昌局集团有限公司今日宣布，12 月 20 日，一列装载 20 个锂电池通用集装箱的专列从福建宁德陆港铁路专用线驶出，前往厦门远海码头铁路专用线经海运发往德国。 官方表示，这是 全国首列锂电池通用集装箱专列 ，标志着全国锂电池通用集装箱铁路运输实现 历史性突破 。 通用集装箱作为国内多式联运的主流箱型，保有量大、调…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>Grok Build 云端智能体新增 macOS 虚拟机、安卓模拟器支持</title>
+      <link>https://ithome.com/1/044/775.htm</link>
+      <guid>https://ithome.com/1/044/775.htm</guid>
+      <description>IT之家 12 月 20 日消息，Grok Build 云端智能体功能近日迎来两项升级，新增 macOS 虚拟机及 Linux 嵌套虚拟化支持，进一步拓展移动应用开发能力。 IT之家了解到，Grok Build 云端智能体新增了 Beta 版 macOS 独立虚拟机，预装 Xcode 和 iOS 模拟器，无需 Apple 账户或代码签名即可运行 iOS 应…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>2025 年全行业新能源车险保费规模约 1900 亿元，占车险保费收入比重首次突破 20%</title>
+      <link>https://ithome.com/1/044/774.htm</link>
+      <guid>https://ithome.com/1/044/774.htm</guid>
+      <description>IT之家 12 月 20 日消息，元保集团联合清华大学五道口金融学院中国保险与养老金融研究中心发布《中国互联网保险发展报告（2025）》。 IT之家从《报告》获悉，根据中国保险行业协会数据，2025 年，全行业新能源车险保费规模达到约 1900 亿元，同比增长 34.8%， 占车险保费收入比重首次突破 20% 。 《报告》显示，2020 年新能源车险保费规…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>任天堂发布游戏《不义联盟 3》NS2 宣传片，2027 年 4 月 27 日登陆 Nintendo</title>
+      <link>https://ithome.com/1/044/773.htm</link>
+      <guid>https://ithome.com/1/044/773.htm</guid>
+      <description>IT之家 12 月 20 日消息，任天堂发布游戏《不义联盟 3》NS2 宣传片， 本作将于 2027 年 4 月 27 日登陆 Nintendo （本作还将上线 PC、PS5、XBOX Series X｜S）。 据IT之家此前报道，消息称这款作品被定位为 NetherRealm Studios 旗下 DC 格斗系列“ 电影化的最终章 ”。 超人仍深陷失去露…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>微信整治账号名称信息乱象：今年处置账号近 10 万个，涉及仿冒官方机构等</title>
+      <link>https://ithome.com/1/044/771.htm</link>
+      <guid>https://ithome.com/1/044/771.htm</guid>
+      <description>IT之家 12 月 20 日消息，据“微信珊瑚安全”公众号 12 月 18 日发文，为进一步整治账号名称信息乱象，倡导创作者主动规范账号注册和认证行为，对于 名称冒充、身份伪装、夹带违规信息、名称信息黑灰产 等问题，平台在前期假冒仿冒账号治理工作基础上，将进一步从严处置相关违规账号和内容。 近期针对相关问题平台持续开展专项治理， 今年以来，处置账号 980…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>3299 元：华硕 ROG XG27AQWMG 显示器开售，27 英寸 2K 280Hz WOLED 面板</title>
+      <link>https://ithome.com/1/044/770.htm</link>
+      <guid>https://ithome.com/1/044/770.htm</guid>
+      <description>IT之家 12 月 20 日消息，华硕 ROG XG27AQWMG 显示器现已在京东开售， 定价 3299 元 。新品采用 27 英寸第四代 WOLED 面板，最高刷新率可达 280Hz。 IT之家注意到，这款显示器采用 TANDEM OLED 串联技术，大幅提升光的发射效率，亮度提升 15%，显色体积提升 25%，面板带有零雾度光学层，可在各种光线下呈现…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>蔚来李斌：换电是解决车电不同寿的终极解决方案，非常乐于看到更多汽车厂商加入</title>
+      <link>https://ithome.com/1/044/757.htm</link>
+      <guid>https://ithome.com/1/044/757.htm</guid>
+      <description>IT之家 12 月 20 日消息，据新浪科技 12 月 20 日报道，蔚来 NIO Day 2026 期间，蔚来创始人、董事长、CEO 李斌，蔚来联合创始人、总裁秦力洪与媒体对话。 谈及换电行业的竞争，李斌表示，蔚来非常乐于看到行业里 更多汽车厂商加入到换电技术路线 ，非常开心看到换电越来越成为一个行业共识。早期大家对于换电的理解就是觉得比充电更快，更多还…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>安克推出 MagStand 风冷无线充电器：25W 磁吸、1.2 米伸缩线、USB-C 接口三合一设计，599 元</title>
+      <link>https://ithome.com/1/044/754.htm</link>
+      <guid>https://ithome.com/1/044/754.htm</guid>
+      <description>IT之家 12 月 20 日消息，安克推出 MagStand 风冷无线充电器，有黑色和米色两个颜色可选， 售价 599 元 。 该充电器采用三合一设计，将磁吸无线快充、USB-C 伸缩线与额外 USB-C 充电口集于一身； 磁吸无线端最高支持 25W 输出 ，内置离心风扇实现主动风冷散热； 内置 1.2m USB-C 伸缩线 ，单口使用时最高支持 60W…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>中国车企唯一：比亚迪入选彭博 2027 年重点关注企业名单，李云飞回应称是对长期出海路线的印证</title>
+      <link>https://ithome.com/1/044/746.htm</link>
+      <guid>https://ithome.com/1/044/746.htm</guid>
+      <description>IT之家 12 月 20 日消息，比亚迪集团-品牌及公关处总经理李云飞今日发文，回应了彭博行业研究和彭博商业周刊把比亚迪放进 2027 重点关注企业名单一事。 今天看到彭博行业研究和彭博商业周刊把比亚迪放进 2027 重点关注企业名单， 也是入选的唯一一家中国车企 。 彭博看好我们的全球化布局，认为丰富的产品矩阵、海外本地化工厂，将持续提升全球市场份额，对…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>OPPO 推出 Reno 17 F 5G 手机：5000 万像素潜望长焦、 7000mAh 电池</title>
+      <link>https://ithome.com/1/044/733.htm</link>
+      <guid>https://ithome.com/1/044/733.htm</guid>
+      <description>IT之家 12 月 20 日消息，OPPO 现已在印尼市场推出 Reno 17 F 5G 手机，新机拥有 5000 万像素三摄、7000mAh 电池，支持 80W 快充和 IP69K 级防尘防水， 售价暂未公布 。 据IT之家了解，这款手机的尺寸为 157.64 × 75.27 × 8.47mm，重量为 208g。官方暂未公布屏幕规格和处理器型号。 同时，…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>索尼 PS Blog 2026 年度游戏大奖揭晓，《GTA 6》夺得 9 项头牌</title>
+      <link>https://ithome.com/1/044/732.htm</link>
+      <guid>https://ithome.com/1/044/732.htm</guid>
+      <description>IT之家 12 月 20 日消息，当地时间 12 月 18 日，索尼公布了 PS Blog 2026 年度游戏大奖。 本次游戏大奖共有 19 个类别，所有奖项均由玩家投票产生，与往年不同，PlayStation 官方博客今年未公布具体的累计投票总数。 在象征最高荣誉的白金奖杯中，《侠盗猎车手 VI》（GTA 6）独揽 9 项头牌，加上《侠盗猎车手 Onli…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>央视曝光多电商平台销售“藏手机神器”，号称可屏蔽安检</title>
+      <link>https://ithome.com/1/044/731.htm</link>
+      <guid>https://ithome.com/1/044/731.htm</guid>
+      <description>IT之家 12 月 20 日消息，据央视新闻 12 月 20 日报道，在 2027 年全国硕士研究生招生考试期间，记者调查发现，多家电商平台存在宣称可屏蔽手机信号、逃避安检设备的商品，以“学生藏手机”等广告词销售。 据报道，此类商品价格从几十元到上百元不等，初步统计多个平台有 超过 100 家店铺销售 。商品介绍中写有“防金属探测”“安检仪绝对不响”等醒目…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>FIST 车队回应 9 月 5 日 China GT 上海站事故处理结果：尊重并认可相关行政处理结论</title>
+      <link>https://ithome.com/1/044/729.htm</link>
+      <guid>https://ithome.com/1/044/729.htm</guid>
+      <description>IT之家 12 月 20 日消息，上海市体育局 12 月 18 日发布通报， 就 2026 年 9 月 5 日 China GT 上海站 GT3 组别比赛赛车碰撞起火事故公布处理结果 。通报称，该起事故导致 2 名车手受伤，造成较大不良社会影响。赛事承办单位上海擎速赛事策划有限公司被责令改正并处罚款 50 万元。 IT之家注意到，FIST_Auto 车队官…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
+    </item>
+    <item>
+      <title>949 元起：ANBERNIC 安伯尼克 RG 47G1 竖版掌机开售，高通骁龙芯片、120Hz 屏幕</title>
+      <link>https://ithome.com/1/044/728.htm</link>
+      <guid>https://ithome.com/1/044/728.htm</guid>
+      <description>IT之家 12 月 20 日消息，ANBERNIC 安伯尼克 RG 47G1 竖版掌机现已开售，新品采用高通第二代骁龙 G1 处理器，提供多种配置， 售价 949 元起 。 据介绍，这款掌机搭载 4.7 英寸屏幕，分辨率为 1280*960，支持 120Hz 高刷。搭载骁龙 G1 Gen 2 处理器（SG4250P），采用八核（P2+E6 ）架构、4nm…</description>
+      <source>IT之家</source>
+      <category>IT之家</category>
     </item>
     <item>
       <title>维信诺 ViP 中尺寸量产，全球首条搭载无 FMM 技术第 8.6 代 AMOLED 生产线点亮</title>
@@ -991,150 +1247,6 @@
       <category>IT之家</category>
     </item>
     <item>
-      <title>特朗普说芯片不卖中国很荒唐</title>
-      <link>https://ithome.com/1/044/680.htm</link>
-      <guid>https://ithome.com/1/044/680.htm</guid>
-      <description>IT之家 12 月 20 日消息，据央视新闻报道，当地时间 18 日，美国总统特朗普在被问及美国先进半导体出口管制问题时， 多次强调芯片是在中国生产的 。 特朗普表示，美国几乎不生产芯片，准确地说，芯片是在台湾生产的，是在中国生产的。特朗普说，“ 我们在讨论不把芯片卖给那个生产芯片的地方，这种情况相当荒唐。 ” 据IT之家此前援引环球时报报道，当地时间 1…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>微星推出 MAG 274QPD27 显示器：27&quot; QHD 275Hz 三模，999 元</title>
-      <link>https://ithome.com/1/044/679.htm</link>
-      <guid>https://ithome.com/1/044/679.htm</guid>
-      <description>IT之家 12 月 20 日消息，微星 (MSI) 昨日宣布推出 MAG 274QPD27 显示器。这一型号采用 27&quot; Rapid IPS LCD 面板， 支持 QHD 275Hz / FHD 260Hz / HD 500Hz 三模 。 其 SDR 亮度 350nits、HDR 峰值亮度 400nits， 获得 VESA DisplayHDR 400 认…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>连续一个月 GPS 小数点后 14 位丝毫不差：员工虚拟定位打卡被辞退，法院判公司不构成违法解除劳动合同</title>
-      <link>https://ithome.com/1/044/678.htm</link>
-      <guid>https://ithome.com/1/044/678.htm</guid>
-      <description>IT之家 12 月 20 日消息，不少公司推出打卡考核制度以考察员工到岗情况。然而，有的员工人未到岗，定位却先“到”，企图通过打卡作弊来蒙混过关。 12 月 18 日，深圳中院便公布了一起因打卡作弊行为产生的劳动合同纠纷最终判决结果。某员工在连续一个多月的移动打卡记录中， GPS 经纬度数据小数点后 14 位完全一致 ，未发生任何变化，公司发现后认定该员工…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>惠普首款 34&quot; QD-OLED 商用显示器 734wx 上线，集成多功能扩展坞</title>
-      <link>https://ithome.com/1/044/677.htm</link>
-      <guid>https://ithome.com/1/044/677.htm</guid>
-      <description>IT之家 12 月 20 日消息，HP（惠普）本月早些时候公布了其首款 34&quot; QD-OLED 商用显示器。这一型号为 734wx 的产品现已正式上线。 其基于 34&quot; 1800R QD-OLED Penta Tandem RGB V-Stripe 面板，分辨率 UWQHD (3440×1440)，刷新率 120Hz，SDR 亮度 250nits，获得 V…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>尊界 V800 调查结果发布：网友留言“沉冤得雪”，懂车帝测试负责人东门健男回应一个字“唉”</title>
-      <link>https://ithome.com/1/044/676.htm</link>
-      <guid>https://ithome.com/1/044/676.htm</guid>
-      <description>IT之家 12 月 20 日消息，工业和信息化部、中央网信办、市场监管总局联合调查组 昨日（12 月 19 日）发布关于尊界 V800 汽车制动踏板总成支架断裂问题调查情况的通报 。 通报指出，尊界 V800 汽车制动踏板“结构强度设计”存在问题，是导致此次断裂的原因；同时，制造工艺没有问题，包括环境与老化也不是事件的成因。江淮汽车已对相关制动踏板总成支架…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>程序员就业市场出现分化，掌握 AI 智能体技能可获显著薪资溢价</title>
-      <link>https://ithome.com/1/044/675.htm</link>
-      <guid>https://ithome.com/1/044/675.htm</guid>
-      <description>IT之家 12 月 20 日消息，据英国《金融时报》报道，随着 AI 智能体在编程领域的广泛应用，软件开发人员的就业市场正加速分化。企业对具备 AI 工具使用经验的人才需求激增，而对其他开发人员的招聘需求依然低迷。 据招聘人员和求职者透露，在各行各业， 那些能够证明自己如何利用 Anthropic 的 Claude Code 或 OpenAI 的 Code…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>鑫谷推出 MU-1000PD 铂金数字全模组电源：125mm 短尺寸 ATX 设计</title>
-      <link>https://ithome.com/1/044/674.htm</link>
-      <guid>https://ithome.com/1/044/674.htm</guid>
-      <description>IT之家 12 月 20 日消息，鑫谷 (Segotep) 近日推出了山海 MU-1000PD 电源。这一型号遵循 ATX 外形规格， 长度仅 125mm ；搭配全模组布线和 盲插接口 ，随附 设计承载电流 12A 的 12V-2×6 线材 。 山海 MU-1000PD 符合 ATX12V 3.1 规范， 获得 80 PLUS 与 PPLP 铂金转换效率认…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>代码显示三星正为 Samsung Wallet 应用测试 AI 购物智能体功能，用户可用 Bixby 助手快速下单商品</title>
-      <link>https://ithome.com/1/044/673.htm</link>
-      <guid>https://ithome.com/1/044/673.htm</guid>
-      <description>IT之家 12 月 20 日消息，外媒 SammyGuru 在拆解 Samsung Wallet 7.0.22 版本应用时，发现三星正在测试一项名为“Agentic Commerce”（智能体商务）的新功能，计划让旗下 Bixby AI 助手能够代替用户在线购物并完成付款。 具体来看，Bixby 将通过一个名为 viv.spay.WalletAgentPa…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>联想拯救者 R9 68 键盘新增晶刃黑款式：搭载星瞳磁轴 Pro，799 元</title>
-      <link>https://ithome.com/1/044/672.htm</link>
-      <guid>https://ithome.com/1/044/672.htm</guid>
-      <description>IT之家 12 月 20 日消息，联想今年早些时候推出了拯救者 R9 68 磁轴电竞键盘，初始提供“碳纹黑-拿铁磁轴 Pro”“雾透灰-紫璃磁轴 Pro”两种款式，价格均为 999 元。 而在最近，联想追加推出了拯救者 R9 68 的“晶刃黑”版本。这一变体 搭载星瞳磁轴 Pro、黑色晶刃侧刻键帽 ， 售价降低至 799 元 。 拯救者 R9 68 磁轴键…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI</title>
-      <link>https://ithome.com/1/044/671.htm</link>
-      <guid>https://ithome.com/1/044/671.htm</guid>
-      <description>IT之家 12 月 20 日消息，当地时间 12 月 19 日，埃隆 · 马斯克（Elon Musk）在社交平台 X 上发文，解释了旗下 AI 智能体 Grok Bot 设置使用额度限制的原因。 马斯克表示：“关于 Grok Bot 的使用额度限制，我们遵循的原则是，要么收入至少能够覆盖成本，要么用户必须允许 Grok 使用相关数据进行训练。” “既要亏钱…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>比亚迪李云飞：方程豹钛 7 全球销量接近 40 万台，将于明年 2 月中旬在澳洲上市</title>
-      <link>https://ithome.com/1/044/670.htm</link>
-      <guid>https://ithome.com/1/044/670.htm</guid>
-      <description>IT之家 12 月 20 日消息，比亚迪集团-品牌及公关处总经理李云飞今日发文宣布， 比亚迪 Ti7 （方程豹钛 7）将于明年 2 月中旬在澳洲上市 。 据李云飞披露， 方程豹钛 7 全球销量接近 40 万台 。 据IT之家此前报道， 方程豹钛 7 于 2025 年 9 月 9 日正式上市 ，共推出四款车型，售价 17.98 万元起，全系搭载 1.5T 插…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>外媒吐槽微软 Microsoft 365 Personal 订阅计划“涨价又缩水”，所谓“独家优惠价”实为两年前标准价</title>
-      <link>https://ithome.com/1/044/669.htm</link>
-      <guid>https://ithome.com/1/044/669.htm</guid>
-      <description>IT之家 12 月 20 日消息，外媒 Windows Latest 发文，认为微软 Microsoft 365 Personal 订阅计划近年来开始出现“涨价 + 缩水”趋势。 尽管微软近期通过 Windows 11 系统向用户推送所谓 Microsoft 365 Personal“独家优惠”（Exclusive offer）首月 6.99 美元 （IT…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型</title>
-      <link>https://ithome.com/1/044/668.htm</link>
-      <guid>https://ithome.com/1/044/668.htm</guid>
-      <description>IT之家 12 月 20 日消息，岚图汽车昨日正式发布了全球发展战略，宣布其已进入全球 60 多个国家和地区， 并建成 300 多个海外销售及服务网点 。 根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立 500 个海外销售及服务网点，面向全球推出 10 余款新车型。 同时，面向 2030 年，岚图将推出 6 款原生右舵…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>自发光进入华硕主流电竞显示器产品线：首批 4 款电竞特工 26.5&quot; QHD 240Hz 发布</title>
-      <link>https://ithome.com/1/044/667.htm</link>
-      <guid>https://ithome.com/1/044/667.htm</guid>
-      <description>IT之家 12 月 20 日消息，华硕 (ASUS) 近日推出了 4 款采用三星显示 27&quot; (26.5&quot;) QD-OLED QHD 240Hz 面板的 TUF Gaming“电竞特工”显示器。 ▲ VG27AQDML5F 这是 华硕首次在其主流电竞产品线中推出采用自发光技术的显示器产品 ，显示 OLED 正加速向中端市场渗透。 ▲ VG27AQDML5A…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>苹果新任 CEO 特努斯：不会急于调整战略，iPhone 的发展远未到尽头</title>
-      <link>https://ithome.com/1/044/666.htm</link>
-      <guid>https://ithome.com/1/044/666.htm</guid>
-      <description>IT之家 12 月 20 日消息，自接替蒂姆 · 库克（Tim Cook）出任苹果 CEO 以来，约翰 · 特努斯（John Ternus）首次到访伦敦，并在巴特西发电站内新近开业的 Apple Music Hall 接受了设计媒体 Dezeen 的专访，采访内容于当地时间 12 月 15 日发布。 对于特努斯而言，要超越前任的成就并非易事。库克执掌苹果近…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>Cloudflare CEO 预警未来数年网安领域将出现大动荡，部分金融机构可能因未及时修复漏洞蒙受重大损失</title>
-      <link>https://ithome.com/1/044/665.htm</link>
-      <guid>https://ithome.com/1/044/665.htm</guid>
-      <description>IT之家 12 月 20 日消息，Cloudflare 首席执行官 Matthew Prince 于当地时间 12 月 14 日参加财经节目《Mad Money》。 在接受主持人 Jim Cramer 采访时，Matthew Prince 认为，随着 AI 技术不断提升漏洞发现能力，一些长期存在却被忽视或遗忘的软件安全缺陷可能被集中暴露，导致银行等重要机构…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置</title>
-      <link>https://ithome.com/1/044/664.htm</link>
-      <guid>https://ithome.com/1/044/664.htm</guid>
-      <description>IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Claude Code 迁移现有开发配置，方便用户在同一个应用中整…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
-      <title>斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%</title>
-      <link>https://ithome.com/1/044/663.htm</link>
-      <guid>https://ithome.com/1/044/663.htm</guid>
-      <description>IT之家 12 月 20 日消息，智能手表日益先进的监测工具究竟有多可靠？斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 94% 的患者所表现出的相关症状。 三星当地时间 12 月 17 日公布了这项研究成果。这项由三星提供资金支持的研究历时 12 个月，共有 152 名成年人参与…</description>
-      <source>IT之家</source>
-      <category>IT之家</category>
-    </item>
-    <item>
       <title>NetNewsWire 7.4.1 (7255) for iOS</title>
       <link>https://github.com/Ranchero-Software/NetNewsWire/releases/tag/iOS-7.4.1-7255</link>
       <guid>https://github.com/Ranchero-Software/NetNewsWire/releases/tag/iOS-7.4.1-7255</guid>
@@ -1151,162 +1263,162 @@
       <category>NetNewsWire Releases</category>
     </item>
     <item>
-      <title>chore(test): restore the CLI backend live pipeline check (#228641)</title>
-      <link>https://github.com/openclaw/openclaw/commit/5d7e928b52527ec39237d90cef0b26675ed27ba5</link>
-      <guid>https://github.com/openclaw/openclaw/commit/5d7e928b52527ec39237d90cef0b26675ed27ba5</guid>
-      <description>chore(test): restore the CLI backend live pipeline check (#228641) Declare explicit ownership for the two-agent CLI backend fixture so Gateway startup can reach the existing live…</description>
+      <title>fix: keep Changes available during the first message (#228665)</title>
+      <link>https://github.com/openclaw/openclaw/commit/7a0c9adcfca44dac53ffb408bd80c155f20ad592</link>
+      <guid>https://github.com/openclaw/openclaw/commit/7a0c9adcfca44dac53ffb408bd80c155f20ad592</guid>
+      <description>fix: keep Changes available during the first message (#228665) Read the latest session baseline after workspace preparation so first-turn edits appear in Changes while earlier edi…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>refactor(update): drop redundant legacy trial checks (#228619)</title>
-      <link>https://github.com/openclaw/openclaw/commit/b009dc967389f6af7eb0e98d21bd8c7a2d1b65f6</link>
-      <guid>https://github.com/openclaw/openclaw/commit/b009dc967389f6af7eb0e98d21bd8c7a2d1b65f6</guid>
-      <description>refactor(update): drop redundant legacy trial checks (#228619) ## What Problem This Solves Production code in `src/update` sits right at the updater&#x27;s 6000-line budget, so the nex…</description>
+      <title>test: remove redundant channel test setup and assertions (#228686)</title>
+      <link>https://github.com/openclaw/openclaw/commit/567b293d9b855d0e664affc081566108242061ad</link>
+      <guid>https://github.com/openclaw/openclaw/commit/567b293d9b855d0e664affc081566108242061ad</guid>
+      <description>test: remove redundant channel test setup and assertions (#228686)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: keep credential storage out of Gateway startup (#228642)</title>
-      <link>https://github.com/openclaw/openclaw/commit/64f057ade974a96af3522dc1c1af04dc2a6fed77</link>
-      <guid>https://github.com/openclaw/openclaw/commit/64f057ade974a96af3522dc1c1af04dc2a6fed77</guid>
-      <description>fix: keep credential storage out of Gateway startup (#228642)</description>
+      <title>feat(google): default new AI Ultra plan setup to Gemini Helium (#228682)</title>
+      <link>https://github.com/openclaw/openclaw/commit/8c7b7b3a1f9a5073da2d9aa80a62fab52e0f2631</link>
+      <guid>https://github.com/openclaw/openclaw/commit/8c7b7b3a1f9a5073da2d9aa80a62fab52e0f2631</guid>
+      <description>feat(google): default new AI Ultra plan setup to Gemini Helium (#228682)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(ui): show file names for queued document-only messages (#228637)</title>
-      <link>https://github.com/openclaw/openclaw/commit/8db499a3e5f11548029603fdbd85879249e55b35</link>
-      <guid>https://github.com/openclaw/openclaw/commit/8db499a3e5f11548029603fdbd85879249e55b35</guid>
-      <description>fix(ui): show file names for queued document-only messages (#228637) Co-authored-by: daniel-lxs &lt;57051444+daniel-lxs@users.noreply.github.com&gt;</description>
+      <title>fix(google): use the saved Gemini API key for decision models (#228311)</title>
+      <link>https://github.com/openclaw/openclaw/commit/32f5a4c252b8b56727920fec5542bc49cc17fce6</link>
+      <guid>https://github.com/openclaw/openclaw/commit/32f5a4c252b8b56727920fec5542bc49cc17fce6</guid>
+      <description>fix(google): use the saved Gemini API key for decision models (#228311)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>improve: open existing chats sooner after a Gateway restart (#222224)</title>
-      <link>https://github.com/openclaw/openclaw/commit/c7740d9380835cd55cda466323180559925f2e4f</link>
-      <guid>https://github.com/openclaw/openclaw/commit/c7740d9380835cd55cda466323180559925f2e4f</guid>
-      <description>improve: open existing chats sooner after a Gateway restart (#222224) Decode the two canonical participant namespaces directly and avoid capturing plugin dependencies for unpinned…</description>
+      <title>refactor(agents): share pause and early-completion checks in tests (#…</title>
+      <link>https://github.com/openclaw/openclaw/commit/a52d6afa7136078b65e2b63a70200d4dbf9c188d</link>
+      <guid>https://github.com/openclaw/openclaw/commit/a52d6afa7136078b65e2b63a70200d4dbf9c188d</guid>
+      <description>refactor(agents): share pause and early-completion checks in tests (#228679)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>test: remove redundant worker and memory fixtures (#228639)</title>
-      <link>https://github.com/openclaw/openclaw/commit/06c2daef164c711ae1d4de3a29909b76b532b2a0</link>
-      <guid>https://github.com/openclaw/openclaw/commit/06c2daef164c711ae1d4de3a29909b76b532b2a0</guid>
-      <description>test: remove redundant worker and memory fixtures (#228639)</description>
+      <title>test: remove redundant provider test setup and assertion (#228677)</title>
+      <link>https://github.com/openclaw/openclaw/commit/0a910b0e4bc8b3aa1202dd071af12b146ab84522</link>
+      <guid>https://github.com/openclaw/openclaw/commit/0a910b0e4bc8b3aa1202dd071af12b146ab84522</guid>
+      <description>test: remove redundant provider test setup and assertion (#228677)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>improve: skip image scans in other chats when updating text-only chat…</title>
-      <link>https://github.com/openclaw/openclaw/commit/cb82b471d0899c058ac934a0c1a1dc29479d6f78</link>
-      <guid>https://github.com/openclaw/openclaw/commit/cb82b471d0899c058ac934a0c1a1dc29479d6f78</guid>
-      <description>improve: skip image scans in other chats when updating text-only chats (#220010) * improve: skip image scans in other chats when updating text-only chats A snapshot without displa…</description>
+      <title>fix(ci): run manual Android CodeQL on hosted Ubuntu (#202254)</title>
+      <link>https://github.com/openclaw/openclaw/commit/768495ce8211d952cfe17956fd887195008dc4f7</link>
+      <guid>https://github.com/openclaw/openclaw/commit/768495ce8211d952cfe17956fd887195008dc4f7</guid>
+      <description>fix(ci): run manual Android CodeQL on hosted Ubuntu (#202254)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(agents): trim channel, control, and UI prompt sections for headle…</title>
-      <link>https://github.com/openclaw/openclaw/commit/d738008048cde57da23f296a02d98546e0eb1e08</link>
-      <guid>https://github.com/openclaw/openclaw/commit/d738008048cde57da23f296a02d98546e0eb1e08</guid>
-      <description>fix(agents): trim channel, control, and UI prompt sections for headless runs (#228636) ## Summary Headless `--local` and one-shot CLI runs (`openclaw agent --local` / `exec`) prev…</description>
+      <title>fix(crabbox): pace retries while a checkpoint deletion is in progress…</title>
+      <link>https://github.com/openclaw/openclaw/commit/c2fb2297a78edca237b3510f87dcb57c4b337c0b</link>
+      <guid>https://github.com/openclaw/openclaw/commit/c2fb2297a78edca237b3510f87dcb57c4b337c0b</guid>
+      <description>fix(crabbox): pace retries while a checkpoint deletion is in progress (#228668)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>refactor(gateway): share session ownership checks during project setu…</title>
-      <link>https://github.com/openclaw/openclaw/commit/742290c65ee119f3f256b1d573421ecaf4a483f4</link>
-      <guid>https://github.com/openclaw/openclaw/commit/742290c65ee119f3f256b1d573421ecaf4a483f4</guid>
-      <description>refactor(gateway): share session ownership checks during project setup (#228603) * refactor(gateway): share session ownership checks during project setup * chore(ci): tighten the…</description>
+      <title>perf(gateway): index active RPC sources by owner and make run project…</title>
+      <link>https://github.com/openclaw/openclaw/commit/3e416a9d8b753499c023ca5e34d53c5620f4bb29</link>
+      <guid>https://github.com/openclaw/openclaw/commit/3e416a9d8b753499c023ca5e34d53c5620f4bb29</guid>
+      <description>perf(gateway): index active RPC sources by owner and make run projector lazy (#228667) Maintain a secondary `rpcSourcesByOwner` index (`Map&lt;SessionControllerEntry, Map&lt;RpcSourceRe…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: keep automation failure alerts working after clearing the webhoo…</title>
-      <link>https://github.com/openclaw/openclaw/commit/f120f7d7868d52867207406768e9b96f9a9e373a</link>
-      <guid>https://github.com/openclaw/openclaw/commit/f120f7d7868d52867207406768e9b96f9a9e373a</guid>
-      <description>fix: keep automation failure alerts working after clearing the webhook URL (#228586) Use the normal failure alert and owner repair route when a saved webhook has no URL. Preserve…</description>
+      <title>fix(acpx): ask ACP agents to narrate before tool batches (#228670)</title>
+      <link>https://github.com/openclaw/openclaw/commit/591a6f8226d616f4210e2e99b4a717861f2e4d0b</link>
+      <guid>https://github.com/openclaw/openclaw/commit/591a6f8226d616f4210e2e99b4a717861f2e4d0b</guid>
+      <description>fix(acpx): ask ACP agents to narrate before tool batches (#228670) ## Problem ACP agent turns (for example Antigravity) show tool rows with no progress commentary, while other run…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(google-meet): ignore video-only streams when verifying the speake…</title>
-      <link>https://github.com/openclaw/openclaw/commit/f9f98c61aa39d15ebc9e73731d4d3af1473e89ef</link>
-      <guid>https://github.com/openclaw/openclaw/commit/f9f98c61aa39d15ebc9e73731d4d3af1473e89ef</guid>
-      <description>fix(google-meet): ignore video-only streams when verifying the speaker (#222618) Skip camera streams without audio tracks so Meet can verify the selected speaker when no audio ele…</description>
+      <title>docs: show how to draft a Template from chat (#227238)</title>
+      <link>https://github.com/openclaw/openclaw/commit/8a724803369417ae8d5ed28f470415b93fe95c23</link>
+      <guid>https://github.com/openclaw/openclaw/commit/8a724803369417ae8d5ed28f470415b93fe95c23</guid>
+      <description>docs: show how to draft a Template from chat (#227238)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>docs: clarify when failed automations stop (#228626)</title>
-      <link>https://github.com/openclaw/openclaw/commit/0198400a277af57144da07cb1e059b775de15d93</link>
-      <guid>https://github.com/openclaw/openclaw/commit/0198400a277af57144da07cb1e059b775de15d93</guid>
-      <description>docs: clarify when failed automations stop (#228626) Explain which failures disable an automation and where to look when Doctor shows no reason. Link the CLI and troubleshooting p…</description>
+      <title>fix: keep the prompt cache when a local server reuses tool-call IDs (…</title>
+      <link>https://github.com/openclaw/openclaw/commit/78139748dfc7127da60843fc7f7cc0aad2881cec</link>
+      <guid>https://github.com/openclaw/openclaw/commit/78139748dfc7127da60843fc7f7cc0aad2881cec</guid>
+      <description>fix: keep the prompt cache when a local server reuses tool-call IDs (#228643) Compare incoming tool-call IDs in the same form used for replay so a reused ID stays stable across se…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: keep Gateway restarts from waiting five minutes on queued cron r…</title>
-      <link>https://github.com/openclaw/openclaw/commit/fdf739f2eb0ab14bb0a425d72d0bd2f4094c3cbb</link>
-      <guid>https://github.com/openclaw/openclaw/commit/fdf739f2eb0ab14bb0a425d72d0bd2f4094c3cbb</guid>
-      <description>fix: keep Gateway restarts from waiting five minutes on queued cron results (#228550) Fixes #228218 ## Problem An update restart that happened while an isolated cron run had a fol…</description>
+      <title>test: remove unused helper values and redundant LINE assertions (#228…</title>
+      <link>https://github.com/openclaw/openclaw/commit/57fa28d56a6b28d358ad5d4b02e1c370a858b256</link>
+      <guid>https://github.com/openclaw/openclaw/commit/57fa28d56a6b28d358ad5d4b02e1c370a858b256</guid>
+      <description>test: remove unused helper values and redundant LINE assertions (#228666)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>perf(gateway): populate artifact file summary in one pass and raise L…</title>
-      <link>https://github.com/openclaw/openclaw/commit/e090cba3f7a4724c9fddd38c3bd9d9cb0d2d23bf</link>
-      <guid>https://github.com/openclaw/openclaw/commit/e090cba3f7a4724c9fddd38c3bd9d9cb0d2d23bf</guid>
-      <description>perf(gateway): populate artifact file summary in one pass and raise LRU entry cap (#228629) Eliminates redundant full-transcript SQLite scans on artifacts.list when switching sess…</description>
+      <title>fix: clear stale service warnings when the updated Gateway is ready (…</title>
+      <link>https://github.com/openclaw/openclaw/commit/789b10e6cb16043d22e9b5ef50a705ed9c690a5c</link>
+      <guid>https://github.com/openclaw/openclaw/commit/789b10e6cb16043d22e9b5ef50a705ed9c690a5c</guid>
+      <description>fix: clear stale service warnings when the updated Gateway is ready (#228568) Fixes #227260 ## What Problem This Solves After a successful update, `openclaw update status` can kee…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>improve(ui): reuse session lookups across team sidebar Home rows (#22…</title>
-      <link>https://github.com/openclaw/openclaw/commit/2bc7980ccc95425b8e554b669c4dc174226cc34d</link>
-      <guid>https://github.com/openclaw/openclaw/commit/2bc7980ccc95425b8e554b669c4dc174226cc34d</guid>
-      <description>improve(ui): reuse session lookups across team sidebar Home rows (#228620)</description>
+      <title>fix(ci): wait for scheduled command cancellation results (#228663)</title>
+      <link>https://github.com/openclaw/openclaw/commit/56af4c44000e04f78c0037ad370cdaf72f701900</link>
+      <guid>https://github.com/openclaw/openclaw/commit/56af4c44000e04f78c0037ad370cdaf72f701900</guid>
+      <description>fix(ci): wait for scheduled command cancellation results (#228663)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix: keep session notices in the top right when Details is open (#228…</title>
-      <link>https://github.com/openclaw/openclaw/commit/5c4347f8e3c946ff44af824a56b781d731b7c899</link>
-      <guid>https://github.com/openclaw/openclaw/commit/5c4347f8e3c946ff44af824a56b781d731b7c899</guid>
-      <description>fix: keep session notices in the top right when Details is open (#228571) * fix: keep session notices in the top right when Details is open Co-authored-by: vyctorbrzezowski &lt;51521…</description>
+      <title>fix(ci): give the Code Mode control prompt test a channel (#228664)</title>
+      <link>https://github.com/openclaw/openclaw/commit/f2a7dc711846f48a50bb919e74d452004140103d</link>
+      <guid>https://github.com/openclaw/openclaw/commit/f2a7dc711846f48a50bb919e74d452004140103d</guid>
+      <description>fix(ci): give the Code Mode control prompt test a channel (#228664)</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>chore(i18n): refresh native locales (#228635)</title>
-      <link>https://github.com/openclaw/openclaw/commit/2dfa3aba8a12bd51367ce3e6192d2e4d29a69a5c</link>
-      <guid>https://github.com/openclaw/openclaw/commit/2dfa3aba8a12bd51367ce3e6192d2e4d29a69a5c</guid>
-      <description>chore(i18n): refresh native locales (#228635) Co-authored-by: github-actions[bot] &lt;41898282+github-actions[bot]@users.noreply.github.com&gt;</description>
+      <title>fix(discord): use edited quotes in queued DM replies (#228652)</title>
+      <link>https://github.com/openclaw/openclaw/commit/32574f1d7f4d0c985cf47d02eca67217ff7ef8d6</link>
+      <guid>https://github.com/openclaw/openclaw/commit/32574f1d7f4d0c985cf47d02eca67217ff7ef8d6</guid>
+      <description>fix(discord): use edited quotes in queued DM replies (#228652) Co-authored-by: daniel-lxs &lt;57051444+daniel-lxs@users.noreply.github.com&gt;</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>test: remove entailed memory assertions (#228634)</title>
-      <link>https://github.com/openclaw/openclaw/commit/204b1a984f132c6b13447134c0d3d73949d96155</link>
-      <guid>https://github.com/openclaw/openclaw/commit/204b1a984f132c6b13447134c0d3d73949d96155</guid>
-      <description>test: remove entailed memory assertions (#228634)</description>
+      <title>fix(gateway): load earlier incognito messages after reload (#228618)</title>
+      <link>https://github.com/openclaw/openclaw/commit/8300accc6e9e6e4bee13b951d54a6fed6a5fbc9c</link>
+      <guid>https://github.com/openclaw/openclaw/commit/8300accc6e9e6e4bee13b951d54a6fed6a5fbc9c</guid>
+      <description>fix(gateway): load earlier incognito messages after reload (#228618) Check incognito history cursors and message anchors against the in-memory session owner. Keep the existing dat…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(cli): drain follow-ups admitted during child retirement (#228630)</title>
-      <link>https://github.com/openclaw/openclaw/commit/271bd2dff5d1ee9ff78e38dcf8e3ade6bdef25f5</link>
-      <guid>https://github.com/openclaw/openclaw/commit/271bd2dff5d1ee9ff78e38dcf8e3ade6bdef25f5</guid>
-      <description>fix(cli): drain follow-ups admitted during child retirement (#228630) Abort the active parent immediately, retire the run&#x27;s child continuations, and then drain the parent again in…</description>
+      <title>fix: keep prompt reuse after editing repeated headings (#228623)</title>
+      <link>https://github.com/openclaw/openclaw/commit/b4e10b5aed24f8609d272382baeb35bc92dac99b</link>
+      <guid>https://github.com/openclaw/openclaw/commit/b4e10b5aed24f8609d272382baeb35bc92dac99b</guid>
+      <description>fix: keep prompt reuse after editing repeated headings (#228623) Keep repeated sections in place when replaying instruction edits so the next tool continuation can reuse the promp…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
     <item>
-      <title>fix(ci): restore the updater size and session identity checks on main…</title>
-      <link>https://github.com/openclaw/openclaw/commit/8d3ed1802299fb47bc2b9dcfae1c2de491010154</link>
-      <guid>https://github.com/openclaw/openclaw/commit/8d3ed1802299fb47bc2b9dcfae1c2de491010154</guid>
-      <description>fix(ci): restore the updater size and session identity checks on main (#228614) * refactor(update): reuse the JSON record reader for legacy trials * fix(ci): shrink three stale Ga…</description>
+      <title>fix(signal): keep queued WebSocket messages after a receive handler e…</title>
+      <link>https://github.com/openclaw/openclaw/commit/a6775a46057bfae3a926fb91118c93f47a544ccd</link>
+      <guid>https://github.com/openclaw/openclaw/commit/a6775a46057bfae3a926fb91118c93f47a544ccd</guid>
+      <description>fix(signal): keep queued WebSocket messages after a receive handler error (#227974) Keep accepted Signal container messages in order after a receive callback fails. Drain buffered…</description>
       <source>OpenClaw Commits</source>
       <category>OpenClaw Commits</category>
     </item>
@@ -1319,12 +1431,12 @@
       <category>OpenClaw Releases</category>
     </item>
     <item>
-      <title>openclaw 2026.12.18-beta.2</title>
-      <link>https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2</link>
-      <guid>https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2</guid>
-      <description>2026.12.18-beta.2 Highlights Select Gemini Helium with google/gemini-helium using a Google API key or the Google AI Ultra plan, with thinking levels from minimal through xhigh . (…</description>
-      <source>OpenClaw Releases</source>
-      <category>OpenClaw Releases</category>
+      <title>Tarry</title>
+      <link>https://producthunt.com/products/tarry</link>
+      <guid>https://producthunt.com/products/tarry</guid>
+      <description>A personal assistant that runs the AI on your own PC Discussion | Link</description>
+      <source>Product Hunt</source>
+      <category>Product Hunt</category>
     </item>
     <item>
       <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
@@ -1413,6 +1525,46 @@
       <description>Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to…</description>
       <source>The Verge</source>
       <category>The Verge</category>
+    </item>
+    <item>
+      <title>做 FDE 精力消耗过大太疲劳怎么缓解？</title>
+      <link>https://v2ex.com/t/1266075</link>
+      <guid>https://v2ex.com/t/1266075</guid>
+      <description>做 FDE 已经 5 个月了，项目正式投产后突然感觉非常疲劳，做事提不起劲，什么事情都往坏的想，没有任何危险行为，总之就是非常疲劳，虽然感觉很累却睡不着觉。这怎么办？ 背景 过去 5 个月先后落地 2 个 AI 项目，由于没有团队和副手，一个人扮演 7 个角色：产品经理、技术总监、项目经理、开发、测试、运维、架构师，所有工作都是一人完成，还要对最终结果负责…</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>ChatGPT 合并 chat 和 work 之后，额度和接连出现低级错误</title>
+      <link>https://v2ex.com/t/1266071</link>
+      <guid>https://v2ex.com/t/1266071</guid>
+      <description>ChatGPT 一直是订阅的 Plus，主要是日常聊天分析等，合并额度之后，一是额度掉的非常厉害，只是一个会话就能消耗 10，或者十几，然后就是已经出现了几次低级错误，比如图片文字识别错误，以及出现了几次了， 以前这种情况基本上没有出现过的 模型选择的 6.3astra 高</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>收一些已盈利的出海项目 web、ios app 均可</title>
+      <link>https://v2ex.com/t/1266070</link>
+      <guid>https://v2ex.com/t/1266070</guid>
+      <description>1，需要收购出海项目。web、ios app 均可，需正规可持续的 2，每个月都有收益的，最近 6 个月月收益不低于$200 3，合适的项目我会出 最近几个月月收入平均数 * 10 的价格收购（根据项目优劣可调整系数 请提供项目介绍、MRR、用户总数、每日访客数、预期价位 发送到 email：我的个人主页签名 （base64</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>Codex 重置之后，GPT-6.3 Astra 被降智了...</title>
+      <link>https://v2ex.com/t/1266069</link>
+      <guid>https://v2ex.com/t/1266069</guid>
+      <description>知识库截止日期是 24 年 6 月.. 这是哪个版本的 luna 😂</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
+    </item>
+    <item>
+      <title>Skydive 不占用套餐额度？</title>
+      <link>https://v2ex.com/t/1266060</link>
+      <guid>https://v2ex.com/t/1266060</guid>
+      <description>用出幻觉了？Windows 下使用，狠狠噔一天了，调用一堆 2d，3d 软件做一堆设计活，套餐额度才掉了 4%</description>
+      <source>V2EX 技术</source>
+      <category>V2EX 技术</category>
     </item>
     <item>
       <title>结帖：Claude 账号无法恢复，在准备新的账号</title>
@@ -1515,30 +1667,6 @@
       <link>https://v2ex.com/t/1265933</link>
       <guid>https://v2ex.com/t/1265933</guid>
       <description>最近看到 anthropic 出了一个新的开源 repo，想让 ai 帮我了解一下，于是我把同一份提示词发给了三个模型，分别是 astra，carbon，opus，提示词是：“看下这个 https://github.com/anthropics/rattle 解释一下这是啥”，大家可以猜一下哪个模型对应哪个回答，答案在末尾，统一用的都是 claude co…</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>各位明早 GPT 重置了，你蹬完了吗？</title>
-      <link>https://v2ex.com/t/1265931</link>
-      <guid>https://v2ex.com/t/1265931</guid>
-      <description>各位明早 GPT 重置了，你蹬完了吗？</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>除了 Claude、开通那个 ai、哪种套餐最划算、用量非常大的情况下</title>
-      <link>https://v2ex.com/t/1265930</link>
-      <guid>https://v2ex.com/t/1265930</guid>
-      <description>https://artificialanalysis.ai/leaderboards/models 看了下、智商好像都差不多、有没有比较靠谱的分享下经验</description>
-      <source>V2EX 技术</source>
-      <category>V2EX 技术</category>
-    </item>
-    <item>
-      <title>「您的 Google 账号已遭停用」的解封方法</title>
-      <link>https://v2ex.com/t/1265922</link>
-      <guid>https://v2ex.com/t/1265922</guid>
-      <description>1.使用非万骑的线路登录 Google 2.进行人机身份验证 3.提示使用您的手机扫描二维码，点击「试试其他方法」 或 刷新页面，就会出现「请输入电话号码，以便通过短信接收验证码。」 4.输入能够接收短信的电话号码（实测：移动⭕️、联通⭕️，电信❌，三号码均已开通国际长途、国际短信、国际漫游） 5.输入手机上收到的 G-开头的验证码 6.填写申诉理由 7.…</description>
       <source>V2EX 技术</source>
       <category>V2EX 技术</category>
     </item>
@@ -1663,12 +1791,52 @@
       <category>shkspr.mobi</category>
     </item>
     <item>
-      <title>How Firefox&#x27;s D-Bus based remote control works (as of late 2026)</title>
-      <link>https://utcc.utoronto.ca/~cks/space/blog/unix/FirefoxDBusRemoteControlII</link>
-      <guid>https://utcc.utoronto.ca/~cks/space/blog/unix/FirefoxDBusRemoteControlII</guid>
-      <description>On Unix, Firefox has had a long standing feature where you could remote control a running Firefox instance . This has traditionally worked through X properties (with two generatio…</description>
-      <source>utcc.utoronto.ca/~cks</source>
-      <category>utcc.utoronto.ca/~cks</category>
+      <title>今年几无可能通过了！刚刚，美国参议院未能推进对国防授权法（NDAA）投票，打破65年传统</title>
+      <link>https://wallstreetcn.com/articles/3788536</link>
+      <guid>https://wallstreetcn.com/articles/3788536</guid>
+      <description>美国参议院当地时间周日凌晨否决了推进年度国防授权法案（NDAA）的程序性动议，表决结果为56比42，未达到60票门槛。由于参议院今年已没有剩余会期，这份规模1.15万亿美元的法案在今年内已几无通过可能，国会连续65年通过年度国防授权法案的纪录预计将就此中断。 12月20日，据彭博政府版报道，参议院在当地时间12月20日凌晨的表决中未能让这份法案跨过程序性门…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>等待美元反转.....</title>
+      <link>https://wallstreetcn.com/articles/3788535</link>
+      <guid>https://wallstreetcn.com/articles/3788535</guid>
+      <description>摘要 1、强美元交易的背后 当下做多美元正在成为全球市场的一种拥挤交易，而背后则在于：AI投资支撑了美国经济，而以欧洲为代表的非美经济体则震荡走弱；与此同时，海外货币政策预期也开始出现分化，美联储12月FOMC会议点阵图显示未来仍有2-3次加息，而目前市场对2027年非美央行的加息预期多数落在0-1.5次，欧央行、日央行所隐含的未来利率上调程度也不如美联储…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>机器人要降本，AI服务器要散热，为什么都看上了MIM？</title>
+      <link>https://wallstreetcn.com/member/articles/3788406</link>
+      <guid>https://wallstreetcn.com/member/articles/3788406</guid>
+      <description>韩国精密制造企业获得北美人形机器人客户首批MIM量产订单，一项已有数十年历史的金属成形工艺再次受到关注。机器人走向规模化生产，AI服务器不断提高功率密度，两类硬件正在从不同方向扩大MIM的应用边界。与机器人远期放量相比，高速互连、光模块及液冷组件可能更早贡献新增需求。 一、发生了什么？——MIM正在大举进入人形机器人产业链 1. 从样机走向量产，工艺也要重…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>美联储暂停加息暂缓危机？野村：2027是“风暴前的平静”，2028是“科技、货币和政治三重周期夹击的完美风暴”</title>
+      <link>https://wallstreetcn.com/articles/3788530</link>
+      <guid>https://wallstreetcn.com/articles/3788530</guid>
+      <description>野村证券策略师Naka Matsuzawa在12月18日发布的宏观策略周报中对2027年全球投资环境给出的概括是“大风暴前的平静”。该行认为，2027年中期前后市场会进入一段相对温和的“金发姑娘”状态，市场环境相对温和。真正的大风暴预计出现在2028年，科技周期、货币政策与信贷周期、政治周期三股力量同时转向、共同削弱经济，构成一场“完美风暴”。 “这里的风…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>付鹏：明年年中将是AI盈利生死线，一旦三季度美国经济放缓，全球将进入“比烂”游戏｜Alpha峰会</title>
+      <link>https://wallstreetcn.com/articles/3788532</link>
+      <guid>https://wallstreetcn.com/articles/3788532</guid>
+      <description>12月19日，在华尔街见闻与中欧国际工商学院联合主办的「Alpha峰会」上，著名经济学家付鹏发表了题为《AI时代的全球资产周期》的演讲。 他认为，2026年全球资本市场完成了从宏观流动性、中观产业到微观结构的教科书式切换： 随着互联网巨头自由现金流转负并开始债权、股权融资，AI投资已正式结束一级市场风投逻辑的上半场，转入二级市场追问投资回报率（ROI）的下…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>继黎曼猜想后，OpenAI宣称攻克BSD秩猜想，千禧年7大难题AI或已拿下5个！</title>
+      <link>https://wallstreetcn.com/articles/3788531</link>
+      <guid>https://wallstreetcn.com/articles/3788531</guid>
+      <description>OpenAI 12月20日宣告， 已经证明了有理数域上所有椭圆曲线的BSD秩猜想。这一猜想是克雷数学研究所2000年公布的七大千禧年大奖难题之一， 困扰数学界超过60年 。论文长达896页，署名为OpenAI，未列出作者名单，尚未经过同行评审。 CEO Sam Altman当天在社交平台公布了这一结果。与主论文同时发布的还有另外三篇数论论文，四篇合计256…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
     </item>
     <item>
       <title>以色列新总理艾森科特即将赴美会见特朗普、重点讨论伊朗，内塔尼亚胡继续号召“推翻新政府”！</title>
@@ -1683,6 +1851,14 @@
       <link>https://wallstreetcn.com/articles/3788528</link>
       <guid>https://wallstreetcn.com/articles/3788528</guid>
       <description>油价自11月初以来震荡走低，高盛认为，定价主线已经从地缘冲突升级的风险，切换到对2027年大规模供应过剩的预期。 据追风交易台消息，高盛在12月18日发布的研报中测算，全球油市10月可能处于约130万桶/日的大幅过剩，11月重新收紧至大致平衡，12月初步数据指向约80万桶/日的 温和过剩 。基准情形下，高盛预计 布伦特原油到2027年底将跌至每桶70多美元…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>中央经济工作会议罕见提及价格改革，水电气资产迎来重估契机？</title>
+      <link>https://wallstreetcn.com/member/articles/3788122</link>
+      <guid>https://wallstreetcn.com/member/articles/3788122</guid>
+      <description>今年中央经济工作会议提出“渐进稳妥推进公用事业价格改革”，这一表述值得资本市场关注。过去，水电气资产虽然坐拥相对稳定的市场需求，资本回报率却未必理想。如今，随着价格机制逐步理顺，叠加部分企业走过资本开支高峰，公用事业资产的盈利能力与股东回报有望迎来新的变化。 一、发生了什么？——公用事业价格改革正在提速 1. 中央经济工作会议为何关注水电气价格？ 12月9…</description>
       <source>华尔街见闻最新资讯</source>
       <category>华尔街见闻最新资讯</category>
     </item>
@@ -1739,6 +1915,14 @@
       <link>https://wallstreetcn.com/articles/3788521</link>
       <guid>https://wallstreetcn.com/articles/3788521</guid>
       <description>美国人工智能监管的政治风向正在转向。 据《华尔街日报》12月19日报道，在民主党掌控众议院和参议院的局面下，OpenAI与Anthropic两家公司负责人多年来要求 国会正视AI风险、尽快立法的呼吁，正接近得到回应 。特朗普在佛罗里达举行的二十国集团峰会期间表示， AI可能需要一些监管 ，这与一年前他支持基本不干预的立场相比变化明显。 本周的密集表态给出了…</description>
+      <source>华尔街见闻最新资讯</source>
+      <category>华尔街见闻最新资讯</category>
+    </item>
+    <item>
+      <title>π1机器人登场：10倍长程任务能力，离商业化还有多远？</title>
+      <link>https://wallstreetcn.com/member/articles/3788321</link>
+      <guid>https://wallstreetcn.com/member/articles/3788321</guid>
+      <description>12月16日，Physical Intelligence 发布 π₁，把物理任务时间跨度从39秒推到6分53秒。同一天，公司以206亿美元投后估值完成15亿美元融资，而公开收入为零。 π₁ 证明的是长程能力的坡度，按“进度达50%”反推，π₁ 隐含的每个子目标可靠度为99.66%；要在206个子目标的任务上达到工业级99.99%的整任务成功率，单子目标失败…</description>
       <source>华尔街见闻最新资讯</source>
       <category>华尔街见闻最新资讯</category>
     </item>
@@ -1847,70 +2031,6 @@
       <category>华尔街见闻最新资讯</category>
     </item>
     <item>
-      <title>美民主党，拟在新一届国会优先推动AI监管立法</title>
-      <link>https://wallstreetcn.com/articles/3788515</link>
-      <guid>https://wallstreetcn.com/articles/3788515</guid>
-      <description>据新华社，美国国会参议院民主党领袖查克·舒默18日表示， 为人工智能（AI）设置监管护栏将是民主党在美新一届国会的“最高优先事项”，民主党计划在新一届国会履职初期推动相关立法。 舒默当天在介绍民主党新一届国会工作计划时说，民主党的参议院委员会负责人已开始研究相关立法方案， 拟在新一届国会履职后的前6个月内推动为AI设置有力的监管护栏 ，并推动限制数据中心扩…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>美国住房短缺是个伪命题？两年盖出了够745万人住的房子，人口只增162万</title>
-      <link>https://wallstreetcn.com/articles/3788511</link>
-      <guid>https://wallstreetcn.com/articles/3788511</guid>
-      <description>美国房地产行业多年来一直宣称“住房短缺”，但这一说法正面临一组数字的反驳：2025至2026两年间，美国住房存量净增近300万套，按平均每套2.5人计算，足以容纳约745万人；而同期美国人口只增加了162万。 美国人口普查局12月17日公布的估计显示，截至2026年7月1日的12个月里，美国人口仅增长0.15%，即50.79万人，至3.4229亿人；净国际…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>华尔街最准分析师Yardeni：AI泡沫正在“漏气”而非破裂</title>
-      <link>https://wallstreetcn.com/charts/41960396</link>
-      <guid>https://wallstreetcn.com/charts/41960396</guid>
-      <description>在2026年Alpha峰会上，被誉为华尔街最准分析师Yardeni称，“现在AI泡沫发生的情况是空气正在漏出，我不认为它真的破裂了。” 他指出，尽管近期有数据中心公司融资受挫，但全美仍有2000个数据中心正在建设中。 他将当前局面比作高速公路上的“减速带”：“减速带是为了避免事故。放缓AI的建设步伐是一件好事。”</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>历史8轮复盘：A股市场底还有多远？</title>
-      <link>https://wallstreetcn.com/articles/3788510</link>
-      <guid>https://wallstreetcn.com/articles/3788510</guid>
-      <description>A股政策底已经成共识，市场底还有多远？ 招商证券策略团队（李昊阳、陈星宇）的最新专题报告系统复盘了2005年以来万得全A的八次市场底部。报告的核心判断是： 本轮调整的跌幅与时间均已走完历史中位数约七成，交易降温、主线超跌与宽基ETF承接等信号陆续兑现，市场已进入底部区域的下沿；但估值消化与持仓结构改善仍待推进，修复的持续性最终取决于政策与盈利能否接续。 本…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>广发证券刘晨明：AI不是传统周期，走熊也别急着抛弃</title>
-      <link>https://wallstreetcn.com/charts/41960395</link>
-      <guid>https://wallstreetcn.com/charts/41960395</guid>
-      <description>12月19日，在华尔街见闻和中欧国际商学院联合主办的Alpha峰会上，广发证券首席策略分析师刘晨明表示，AI并非传统周期，而是由需求与技术突变驱动。因此即便图形走熊，2027年也不能完全放弃AI与海外算力；一旦需求或技术再度突破，估值修复弹性仍不容小觑。</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>华尔街旧交易法则集体失灵！逢低买入股票、追科技不赚钱，黄金、美债避险也失灵了</title>
-      <link>https://wallstreetcn.com/articles/3788509</link>
-      <guid>https://wallstreetcn.com/articles/3788509</guid>
-      <description>华尔街正以一波强劲反弹为动荡的一周收尾，但这并没有消除笼罩2027年前景的疑问：在一个旧规则接连失效的市场里，收益该从哪里来。 本周美股先连续两个交易日下跌，随后三个交易日反弹，创2025年4月以来最佳三日表现。甲骨文与美光的财报给AI交易发出相互矛盾的信号；黏性通胀数据强化了美联储进一步加息的理由，消费者信心跳升则指向对经济前景的乐观。 全年来看，标普5…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>AI助攻黑客全球围猎企业！CEO们慌了：囤物资、雇谈判专家、打印关键文件</title>
-      <link>https://wallstreetcn.com/articles/3788504</link>
-      <guid>https://wallstreetcn.com/articles/3788504</guid>
-      <description>过去数周席卷全球的一轮网络攻击，正在把网络安全从技术部门的议题推上CEO的办公桌。 据《华尔街日报》周六报道，从科技到专业服务业的众多企业掌门人正忙于交换应对经验： 留聘勒索谈判专家、审查网络保险条款、囤积罐头和瓶装水，甚至把关键记录打印成纸质文件。攻击的频率与烈度已超出多数企业的防御准备。 据网络安全公司CrowdStrike近期报告，由人工智能辅助的入…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
-      <title>Anthropic开源编程语言Rattle！Rust危？</title>
-      <link>https://wallstreetcn.com/articles/3788508</link>
-      <guid>https://wallstreetcn.com/articles/3788508</guid>
-      <description>今天凌晨，Anthropic 在 GitHub 上放出了开源仓库 anthropics/rattle，并迅速引爆开发者社区。 上线几个小时，这个仓库就已斩获 7000 star，冲上 Hacker News 热榜并引发超过 300 条长评。 正如开发者账号 LuminaBench 所概括的，Rattle 瞄准的是 LLM 编写绝大多数代码的未来：它要让 A…</description>
-      <source>华尔街见闻最新资讯</source>
-      <category>华尔街见闻最新资讯</category>
-    </item>
-    <item>
       <title>从一个人的创新，到一群人的共创：鸿蒙开发者的 1 亿台新起点</title>
       <link>https://sspai.com/post/121048</link>
       <guid>https://sspai.com/post/121048</guid>
@@ -1919,20 +2039,12 @@
       <category>少数派</category>
     </item>
     <item>
-      <title>装了啥：少数派编辑部的年度应用</title>
-      <link>https://sspai.com/prime/story/zhuanglesha-261219</link>
-      <guid>https://sspai.com/prime/story/zhuanglesha-261219</guid>
-      <description>按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。</description>
-      <source>少数派</source>
-      <category>少数派</category>
-    </item>
-    <item>
-      <title>中国古代寺庙认神指南</title>
-      <link>https://sspai.com/post/119975</link>
-      <guid>https://sspai.com/post/119975</guid>
-      <description>说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ... 查看全文</description>
-      <source>少数派</source>
-      <category>少数派</category>
+      <title>MarkText 回来了：停更四年后，在 AI 与 Obsidian 的夹击下还有机会吗？</title>
+      <link>https://xlrocket.blog/2026/12/20/marktext-comeback</link>
+      <guid>https://xlrocket.blog/2026/12/20/marktext-comeback</guid>
+      <description>最近，曾经备受欢迎、却沉寂了四年多的 开源 Markdown 编辑器 MarkText 正式恢复了活跃更新。 我很久以前用 Typora 编辑 Markdown。后来发现了开源免费的 MarkText，就一直用它编辑单个 Markdown 文件。 直到后来，大量 Markdown 文件汇总进几个文件夹，形成了资料库，几乎都被 Obsidian 接管了。再往…</description>
+      <source>效率火箭</source>
+      <category>效率火箭</category>
     </item>
   </channel>
 </rss>
